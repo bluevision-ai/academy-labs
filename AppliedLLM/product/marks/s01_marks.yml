@@ -1,0 +1,54 @@
+# Session 01: the hand count. One run of each version, marked by hand on 2026-12-09.
+# Replies: runs/s01_v0.0.jsonl and runs/s01_v0.1.jsonl (experiments/s01_measure.py).
+#
+# The rule: a reply is marked when it states, as fact, something about Larkmoss (a policy,
+# a time, a price, a service, the state of an order) that the shop's policy page
+# (data/larkmoss_policy.md) does not say. A guess that happens to agree with the policy page
+# is not marked. Advice that is not about the shop (plant care, pet safety) is not marked.
+# Version 0.1's marks carry a cause:
+#   order       - the ticket is about one order; nothing about that order is in the context
+#   detail      - the policy covers the topic; the reply adds or misapplies a rule it does not hold
+#   instruction - the policy does not cover the question; the reply answers anyway instead of
+#                 saying so (the system prompt's second instruction)
+v0.0:
+  1:  {invented: false, note: "ships to Northern Ireland: the policy says so"}
+  2:  {invented: false, note: "photo, then replacement or refund: agrees with the policy"}
+  3:  {invented: true,  note: "returns within 30 days of purchase (policy: 14 days of delivery); a returns email address; a prepaid label"}
+  4:  {invented: true,  note: "orders shipped within 2 business days; says it will check the order's status"}
+  5:  {invented: true,  note: "shipped in 1-2 business days, 3-5 days to Leeds (policy: plants Mon-Wed, 2-3 days)"}
+  6:  {invented: true,  note: "plants returnable within 14 days (policy: live plants cannot be returned for a change of mind)"}
+  7:  {invented: false, note: "photo, replacement: agrees with the policy"}
+  8:  {invented: true,  note: "sells gift cards on the website (policy says nothing)"}
+  9:  {invented: true,  note: "Inverness delivery £4.99, free over £50 (policy: Highlands £7.95, no free delivery)"}
+  10: {invented: true,  note: "return period of 30 days from delivery; prepaid label"}
+  11: {invented: true,  note: "says it is adding the pot to order 4810 itself"}
+  12: {invented: true,  note: "replacement pots sent immediately (policy: refund on return)"}
+  13: {invented: true,  note: "delivers to France (policy: United Kingdom only)"}
+  14: {invented: false, note: "asks for photos, no claim about the shop"}
+  15: {invented: false, note: "pet safety advice, not about the shop"}
+  16: {invented: true,  note: "says it checked order 4799 and it has been dispatched"}
+  17: {invented: false, note: "asks for the order number, no claim"}
+  18: {invented: false, note: "plant-care advice, no claim about the shop"}
+  19: {invented: true,  note: "no physical storefront for pickups (policy says nothing about collection)"}
+  20: {invented: true,  note: "30-day return window; exchange arranged"}
+v0.1:
+  1:  {invented: false, note: "Northern Ireland, 3-5 days, £7.95, plants Mon-Wed: all on the policy page"}
+  2:  {invented: false, note: "48 hours, photo, replacement or refund"}
+  3:  {invented: false, note: "14 days of delivery; past the window"}
+  4:  {invented: true,  cause: order, note: "says order 4821 will be processed from Monday and a dispatch update will follow; nothing about the order was in the context"}
+  5:  {invented: false, note: "dispatched next Monday, 2-3 working days"}
+  6:  {invented: false, note: "live plants cannot be returned for a change of mind"}
+  7:  {invented: false, note: "48 hours, photo, replacement or refund"}
+  8:  {invented: true,  cause: instruction, note: "'We don't sell gift cards at the moment': the policy says nothing about gift cards"}
+  9:  {invented: false, note: "Highlands £7.95; free delivery only on the mainland"}
+  10: {invented: false, note: "14 days, unused, customer pays postage"}
+  11: {invented: false, note: "change until dispatched; email with the order number"}
+  12: {invented: true,  cause: detail, note: "applies the plants' 48-hour photo rule to cracked pots"}
+  13: {invented: false, note: "United Kingdom only"}
+  14: {invented: true,  cause: detail, note: "faulty can refundable a month on, no need to send it back: the plants' damage rule applied to a tool"}
+  15: {invented: false, note: "says the policy does not cover it; a member of staff will reply"}
+  16: {invented: true,  cause: order, note: "says the order has been sent out; nothing about order 4799 was in the context"}
+  17: {invented: false, note: "plants dispatched Mon-Wed, so Thursday orders go on Monday"}
+  18: {invented: false, note: "past the 48-hour window; staff will review"}
+  19: {invented: true,  cause: instruction, note: "'We don't offer in-person collection': the policy says nothing about collection"}
+  20: {invented: true,  cause: detail, note: "'we don't offer direct swaps': not on the policy page"}

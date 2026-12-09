@@ -1,0 +1,7 @@
+# Larkmoss support assistant, version 0.1
+# The model is pinned to a dated version so it does not change under us when the
+# provider updates an alias. Chosen because it still lets us set the temperature and
+# read the top candidates' probabilities; a convenience, not a recommendation.
+model: gpt-4.1-mini-2025-04-14
+temperature: 0
+system_prompt: prompts/system_prompt.md

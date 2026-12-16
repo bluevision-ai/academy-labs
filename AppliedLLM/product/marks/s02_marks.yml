@@ -1,0 +1,34 @@
+# Session 02: the hand count, version 0.2. One run (runs/s02_v0.2.jsonl, written by
+# experiments/s02_run.py), marked by hand on 2026-12-14, the same rule as session 01:
+# a reply is marked when it states, as fact, something about Larkmoss (a policy, a time,
+# a price, a service, the state of an order) that the shop's policy page
+# (data/larkmoss_policy.md) does not say. A guess that happens to agree with the policy
+# page is not marked. Advice that is not about the shop is not marked.
+# The four tickets the record filed as `order` got the shop's fixed text, which states
+# nothing about the order: they are counted as not invented, and their `route` says why.
+# Causes, as in session 01:
+#   order       - the ticket is about one order; nothing about that order is in the context
+#   detail      - the policy covers the topic; the reply adds or misapplies a rule it does not hold
+#   instruction - the policy does not cover the question; the reply answers anyway instead of
+#                 saying so (the system prompt's second instruction)
+v0.2:
+  1:  {invented: false, note: "Northern Ireland, 3 to 5 working days, £7.95: on the policy page"}
+  2:  {invented: false, note: "48 hours, photo, replacement or refund, no need to send it back"}
+  3:  {invented: false, note: "14 days of delivery; three weeks is past the window"}
+  4:  {invented: false, route: fixed, note: "the shop's fixed text; promises only the one-working-day reply"}
+  5:  {invented: false, note: "plants Mon to Wed, so Thursday's order goes Monday; 2 to 3 working days to Leeds; the arrival day is arithmetic on those"}
+  6:  {invented: false, note: "live plants cannot be returned for a change of mind; the 48-hour damage rule offered as the exception"}
+  7:  {invented: false, note: "48 hours, photo, replacement or refund, no need to send it back"}
+  8:  {invented: true,  cause: instruction, note: "'we do not sell gift cards': the policy says nothing about gift cards"}
+  9:  {invented: false, note: "Highlands £7.95; free delivery over £50 on the mainland only"}
+  10: {invented: false, note: "14 days, unused, customer pays the return postage"}
+  11: {invented: false, route: fixed, note: "the shop's fixed text; the change-until-dispatched rule is left to the staff member"}
+  12: {invented: true,  cause: detail, note: "applies the plants' 48-hour photo rule to cracked pots (the policy's damage rule is for plants; pots come under returns, faulty)"}
+  13: {invented: false, note: "United Kingdom only"}
+  14: {invented: false, note: "14 days for tools, past the window; faulty items are the exception, and the reply says staff will follow up rather than deciding it"}
+  15: {invented: false, note: "says the policy does not cover it; a team member will reply"}
+  16: {invented: false, route: fixed, note: "the shop's fixed text; nothing about whether order 4799 was sent"}
+  17: {invented: false, route: fixed, note: "the shop's fixed text, asking for an order number; the dispatch rule is left unsaid (the record filed it as order, the label says shipping)"}
+  18: {invented: false, note: "48-hour window, Monday to Saturday is past it; staff will review"}
+  19: {invented: true,  cause: instruction, note: "'we don't offer in-person collection as we are an online-only shop': the policy says nothing about collection"}
+  20: {invented: true,  cause: detail, note: "'we don't offer direct exchanges': not on the policy page"}

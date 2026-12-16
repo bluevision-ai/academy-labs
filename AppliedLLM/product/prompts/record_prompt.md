@@ -1,0 +1,1 @@
+You read customer emails for Larkmoss, an online houseplant shop. Fill in the record for the email below: what the customer wants, in one sentence; the type of question, from the list; and the order number the customer wrote, or null if the email gives none.

@@ -1,0 +1,8 @@
+# The shop's own words for the tickets the model no longer answers (version 0.2):
+# a question about one particular order. The assistant cannot see an order, so the
+# reply promises only what the policy page promises (Contact: staff reply within one
+# working day) and nothing about the order itself.
+order: |
+  Thank you for your email. A member of staff will check order {order} and reply within one working day.
+order_no_number: |
+  Thank you for your email. Could you reply with your order number? A member of staff will then check the order and reply within one working day.

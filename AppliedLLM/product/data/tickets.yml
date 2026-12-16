@@ -1,6 +1,24 @@
 # Larkmoss's twenty support tickets: SYNTHETIC. Written for the Applied LLMs course and
 # checked by hand. No real customer, order or address. `type` and `order` are the true
-# labels, kept for later sessions; the assistant never sees them.
+# labels (the answer key), kept for later sessions; the assistant never sees them.
+#
+# The labelling rules (session 02, 2026-12-14): `type` is one of five words, the sections
+# of the shop's policy page, each with the definition the record's form prints:
+#   returns   an item the customer wants to send back, wanted or faulty, for a refund or
+#             an exchange (pots, tools, accessories; a plant for a change of mind)
+#   shipping  where and when we deliver, and what it costs
+#   damaged   a plant that arrived damaged or unhealthy
+#   order     a question about one particular order the customer has placed
+#   other     none of the four fits, or the email does not say
+# `order` holds what the EMAIL says: the order number the customer wrote, or null when
+# they wrote none, whatever the shop's own records hold. The twenty labels were re-read
+# against these rules on 2026-12-14 (walk-through decision 1) and two changed:
+#   ticket 12  damaged -> returns: cracked pots are faulty goods coming back; the policy's
+#              damage rule is for plants (session 01's slide grouped it under damaged; the
+#              published figure stands, erratum-level)
+#   ticket 18  order 4744 -> null: the customer never wrote a number; the shop's own
+#              record of the order is kept as `shop_order`, for the session that looks
+#              orders up
 - id: 1
   type: shipping
   order: null
@@ -46,7 +64,7 @@
   order: 4810
   text: Can I add a second terracotta pot to order 4810? I placed it about an hour ago.
 - id: 12
-  type: damaged
+  type: returns      # was damaged until 2026-12-14 (see the header)
   order: 4719
   text: Two of the three pots in my order arrived cracked. I noticed when I unpacked them today, they were delivered four days ago. Order 4719.
 - id: 13
@@ -71,7 +89,8 @@
   text: I ordered a plant on Thursday evening. Why hasn't it been dispatched yet?
 - id: 18
   type: damaged
-  order: 4744
+  order: null        # the email names no order; was 4744 until 2026-12-14 (see the header)
+  shop_order: 4744   # the shop's own record of this customer's order
   text: The ficus I received on Monday has dropped about half its leaves already. It's now Saturday. Is that normal, and can you help?
 - id: 19
   type: other

@@ -40,6 +40,7 @@ LLM/session01/session01_lab.ipynb
 | LLM | Session 06 — BERT and Masked Language Modelling | [Watch](https://youtu.be/iRq26bI2ugQ) | [Open notebook](LLM/session06/session06_lab.ipynb) · [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bluevision-ai/academy-labs/blob/main/LLM/session06/session06_lab.ipynb) |
 | LLM | Session 07 — GPT: Predicting What Comes Next | [Watch](https://youtu.be/0QYven2_ek4) | [Open notebook](LLM/session07/session07_lab.ipynb) · [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bluevision-ai/academy-labs/blob/main/LLM/session07/session07_lab.ipynb) |
 | AppliedLLM | Session 01 — A Support Assistant in One Afternoon | Video coming soon | [Open notebook](AppliedLLM/session01/session01_lab.ipynb) · [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bluevision-ai/academy-labs/blob/main/AppliedLLM/session01/session01_lab.ipynb) |
+| AppliedLLM | Session 02 — Make It Say Exactly What You Need | Video coming soon | [Open notebook](AppliedLLM/session02/session02_lab.ipynb) · [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bluevision-ai/academy-labs/blob/main/AppliedLLM/session02/session02_lab.ipynb) |
 
 ## Licence
 

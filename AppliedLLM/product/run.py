@@ -27,7 +27,7 @@ def failed(text, error):
              "content": f"That record failed a check: {error}"}]
 
 
-def checked_record(ticket):
+def checked_record(ticket, Record=Record):
     """The record, checked; one retry; then hand over (None)."""
     retry = []
     for attempt in (1, 2):                # one try, one retry

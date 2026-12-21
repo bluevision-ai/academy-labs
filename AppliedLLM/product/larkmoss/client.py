@@ -2,16 +2,22 @@
 
 Swapping providers means rewriting this file and nothing else in the product.
 """
+import threading
 import time
 from openai import OpenAI
 
 client = OpenAI()   # reads OPENAI_API_KEY from the environment
 calls = []          # one entry per call made: what, tokens in and out, seconds
+local = threading.local()   # local.log: the calls of the ticket this thread runs
 
 
 def _note(kind, response, t0):
-    calls.append({"call": kind, "in": response.usage.prompt_tokens,
-                  "out": response.usage.completion_tokens, "seconds": time.time() - t0})
+    entry = {"call": kind, "in": response.usage.prompt_tokens,
+             "out": response.usage.completion_tokens, "seconds": time.time() - t0,
+             "model": response.model}
+    calls.append(entry)
+    if hasattr(local, "log"):
+        local.log.append(entry)
 
 
 def reply(system_prompt, ticket, model, temperature=None):
@@ -26,7 +32,7 @@ def reply(system_prompt, ticket, model, temperature=None):
     return response.choices[0].message.content
 
 
-def extract(instruction, ticket, model, schema, history=()):
+def extract(instruction, ticket, model, schema, history=(), kind="record"):
     """Ask for a record, not a reply: the form goes with the request, and the
     provider enforces it at every draw. Returns the record's text (JSON), or
     None when no record came back (the model declined, or ran out of room).
@@ -37,7 +43,7 @@ def extract(instruction, ticket, model, schema, history=()):
         messages=[{"role": "system", "content": instruction},
                   {"role": "user", "content": ticket}, *history],
         response_format=schema)
-    _note("record", response, t0)
+    _note(kind, response, t0)
     choice = response.choices[0]
     if choice.message.refusal or choice.finish_reason != "stop":
         return None   # declined, or cut off: no record

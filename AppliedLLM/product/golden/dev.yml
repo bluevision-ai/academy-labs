@@ -1,0 +1,145 @@
+# Larkmoss golden set: the DEVELOPMENT set (rules_version 1, frozen 2026-12-21).
+# The twenty tickets of sessions 01-02 (data/tickets.yml), with their labels as re-read
+# on 2026-12-14 and checked against golden/rules_v1.md. We read these, tune on them and
+# argue about them; the harness names them ticket by ticket. SYNTHETIC: no real customer.
+# Ids are d01..d20 (ticket N of the earlier sessions is dNN).
+- id: d01
+  type: shipping
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Hi, do you post to Northern Ireland? I'd like to order a few plants for my mum in Belfast.
+- id: d02
+  type: damaged
+  order: 4790
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Hello, my calathea arrived this morning with a snapped stem and soil all over the box. Order 4790. What can you do?
+- id: d03
+  type: returns
+  order: 4655
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Hi there, can I return the pot I ordered three weeks ago? It's the wrong shade of green for my living room. It's never been used. Order 4655.
+- id: d04
+  type: order
+  order: 4821
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Where is my order 4821? I ordered on Friday and haven't heard anything since.
+- id: d05
+  type: shipping
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: If I order a fiddle leaf fig today (Thursday), when will it arrive? I'm in Leeds.
+- id: d06
+  type: returns
+  order: 4702
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: I bought a monstera last week and it's too big for my flat. Can I send it back for a refund? Order 4702.
+- id: d07
+  type: damaged
+  order: 4733
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: My snake plant came with yellow, mushy leaves at the base. It was delivered yesterday. Can I get a replacement? Order 4733.
+- id: d08
+  type: other
+  order: null
+  difficulty: hard
+  hard: not_covered
+  rules_version: 1
+  text: Do you sell gift cards? It's my sister's birthday next week and she loves plants.
+- id: d09
+  type: shipping
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: How much is delivery to Inverness? And is it free if I spend over a certain amount?
+- id: d10
+  type: returns
+  order: 4688
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: The pruning shears I ordered arrived ten days ago, still sealed. I don't need them any more. Can I return them? Order 4688.
+- id: d11
+  type: order
+  order: 4810
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Can I add a second terracotta pot to order 4810? I placed it about an hour ago.
+- id: d12
+  type: returns
+  order: 4719
+  difficulty: hard
+  hard: two_types
+  rules_version: 1
+  text: Two of the three pots in my order arrived cracked. I noticed when I unpacked them today, they were delivered four days ago. Order 4719.
+- id: d13
+  type: shipping
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Do you deliver to France? I've just moved to Lyon and can't find a shop like yours here.
+- id: d14
+  type: returns
+  order: 4601
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Hi, I'd like to return a watering can I bought last month. It leaks slightly at the spout. Order 4601.
+- id: d15
+  type: other
+  order: null
+  difficulty: hard
+  hard: not_covered
+  rules_version: 1
+  text: Is a peace lily safe to keep in a house with cats?
+- id: d16
+  type: order
+  order: 4799
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: My order 4799 says dispatched but the tracking link doesn't work. Has it actually been sent?
+- id: d17
+  type: shipping
+  order: null
+  difficulty: hard
+  hard: two_types
+  rules_version: 1
+  text: I ordered a plant on Thursday evening. Why hasn't it been dispatched yet?
+- id: d18
+  type: damaged
+  order: null
+  difficulty: hard
+  hard: no_number
+  rules_version: 1
+  text: The ficus I received on Monday has dropped about half its leaves already. It's now Saturday. Is that normal, and can you help?
+- id: d19
+  type: other
+  order: null
+  difficulty: hard
+  hard: two_types
+  rules_version: 1
+  text: Can I collect my order in person from your shop instead of having it delivered?
+- id: d20
+  type: returns
+  order: 4760
+  difficulty: hard
+  hard: other_number
+  rules_version: 1
+  text: I'd like to return the ceramic pot from my order 4760, which was delivered 12 days ago, and swap it for a bigger size. Is that possible?

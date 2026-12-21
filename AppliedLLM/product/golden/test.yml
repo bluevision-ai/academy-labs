@@ -1,0 +1,1266 @@
+# Larkmoss golden set: the TEST set (rules_version 1). FROZEN 2026-12-21, before the
+# change under test was written. Kept unread while we make changes: the harness prints only
+# counts for it. A test ticket opened to find out why its mark changed moves to dev.yml and
+# is replaced by a fresh one written to the same cell of the grid (brief.md).
+# SYNTHETIC: written by Claude (Anthropic) to golden/brief.md, labelled to golden/rules_v1.md,
+# checked by an independent reader and for near-duplicates (golden/check.md).
+- id: t001
+  type: other
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Do you sell artificial plants?
+- id: t002
+  type: other
+  order: null
+  difficulty: hard
+  hard: two_types
+  rules_version: 1
+  text: My plant is two months old and the leaves are going yellow. Is it something I'm doing, or was it sent unhealthy?
+- id: t003
+  type: shipping
+  order: null
+  difficulty: hard
+  hard: two_types
+  rules_version: 1
+  text: I ordered a cactus on Wednesday evening. Will it go out today, Thursday, or wait until next week?
+- id: t004
+  type: shipping
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: I want to order a plant on Thursday. Will it be sent before the weekend?
+- id: t005
+  type: returns
+  order: 4875
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: I'd like to return the brass mister I bought. I've changed my mind about it and it's unopened. Order number 4875.
+- id: t006
+  type: damaged
+  order: 4753
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: The rubber plant I received has a cracked main stem. Order 4753. What are my options?
+- id: t007
+  type: shipping
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: I'm in Aberdeen. How much is postage for one plant?
+- id: t008
+  type: damaged
+  order: 4636
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: The succulent arrived with mould on the soil. Order 4636.
+- id: t009
+  type: returns
+  order: 4866
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Can I send back a rubber plant I don't have room for? It's perfectly healthy, I just overestimated my windowsill. Order 4866.
+- id: t010
+  type: other
+  order: null
+  difficulty: hard
+  hard: other_number
+  rules_version: 1
+  text: Our office has 40 desks. Could you put together a quote for a plant on each?
+- id: t011
+  type: shipping
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: If I order pots on a Friday, when will they be sent?
+- id: t012
+  type: returns
+  order: 4732
+  difficulty: hard
+  hard: two_types
+  rules_version: 1
+  text: My grow light stopped working after three days. Is that a return, or do you replace it? Order 4732.
+- id: t013
+  type: returns
+  order: 4693
+  difficulty: hard
+  hard: number_in_words
+  rules_version: 1
+  text: 'Return request please: a terracotta pot, unused. My order was number 46 93.'
+- id: t014
+  type: order
+  order: 4660
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: I've been charged twice for order 4660. Can you check?
+- id: t015
+  type: order
+  order: 4922
+  difficulty: hard
+  hard: number_in_words
+  rules_version: 1
+  text: Where is order forty-nine twenty-two? It was meant to arrive yesterday.
+- id: t016
+  type: shipping
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Do you post to Orkney, and how long does it take?
+- id: t017
+  type: other
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Can I reserve a plant now and pay for it later?
+- id: t018
+  type: damaged
+  order: 4857
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: My spider plant arrived bone dry and turning brown. Delivered this morning. Order 4857.
+- id: t019
+  type: returns
+  order: 4632
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Can I return a hanging planter I haven't used? It arrived last Tuesday. Order 4632.
+- id: t020
+  type: damaged
+  order: null
+  difficulty: hard
+  hard: no_number
+  rules_version: 1
+  text: The fiddle leaf fig I got this week is dropping leaves like crazy. Help!
+- id: t021
+  type: shipping
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: What days of the week do you send out plants?
+- id: t022
+  type: returns
+  order: 4652
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Is it possible to return a peace lily? I bought it for my office and we're moving somewhere smaller. Order 4652.
+- id: t023
+  type: damaged
+  order: 4671
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: My trailing ivy arrived this morning with leaves that are spotted and brown. Order 4671.
+- id: t024
+  type: other
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: When will you have olive trees back in stock?
+- id: t025
+  type: other
+  order: null
+  difficulty: hard
+  hard: two_types
+  rules_version: 1
+  text: Can I buy a gift card and have it posted to my sister in Cornwall?
+- id: t026
+  type: order
+  order: 4703
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: My order 4703 was meant to come in two parcels and only one has arrived. Is the other still on its way?
+- id: t027
+  type: damaged
+  order: null
+  difficulty: hard
+  hard: no_number
+  rules_version: 1
+  text: Hi, the plant I ordered has arrived but it's rotten at the bottom. I don't have the order number to hand.
+- id: t028
+  type: shipping
+  order: 4776
+  difficulty: hard
+  hard: two_types
+  rules_version: 1
+  text: 'Order 4776: I''m in Inverness. Will I pay the Highland rate for delivery or the standard one?'
+- id: t029
+  type: order
+  order: 4681
+  difficulty: hard
+  hard: number_in_words
+  rules_version: 1
+  text: Can you cancel order four six eight one? I've found the same plant locally.
+- id: t030
+  type: shipping
+  order: null
+  difficulty: hard
+  hard: other_number
+  rules_version: 1
+  text: I need 12 pots delivered to Leicester by the 18th. If I order on Monday, will they get there?
+- id: t031
+  type: returns
+  order: 4628
+  difficulty: hard
+  hard: other_number
+  rules_version: 1
+  text: I bought 3 small pots in order 4628 and only need 2. Can I return one? They arrived 5 days ago.
+- id: t032
+  type: order
+  order: 4627
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Has my refund for order 4627 gone through yet?
+- id: t033
+  type: damaged
+  order: 4912
+  difficulty: hard
+  hard: number_in_words
+  rules_version: 1
+  text: My hoya arrived this morning with brown, shrivelled leaves. Order number is 49 12.
+- id: t034
+  type: other
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: I'd like to leave a review of your shop. Where do I do that?
+- id: t035
+  type: damaged
+  order: 4838
+  difficulty: hard
+  hard: two_types
+  rules_version: 1
+  text: The monstera I received today is damaged, and honestly I've gone off the idea anyway. Can I just send it back? Order 4838.
+- id: t036
+  type: damaged
+  order: 4917
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: The orchid came with all its flowers dropped in the box. Delivered this morning. Order 4917.
+- id: t037
+  type: damaged
+  order: 4945
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: My Christmas cactus arrived with half its buds knocked off. Order 4945.
+- id: t038
+  type: order
+  order: 4959
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Could you check whether order 4959 is going out this week?
+- id: t039
+  type: damaged
+  order: 4872
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: The peace lily came this morning and it's completely flopped over, the leaves are limp. Order 4872.
+- id: t040
+  type: other
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: What compost do you use for your plants?
+- id: t041
+  type: order
+  order: 4795
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Can I change the pot colour on order 4795 from white to grey before it ships?
+- id: t042
+  type: shipping
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Do you deliver to Wales?
+- id: t043
+  type: other
+  order: null
+  difficulty: hard
+  hard: two_types
+  rules_version: 1
+  text: Is there anywhere in London I can collect an order from, instead of waiting in for the courier?
+- id: t044
+  type: damaged
+  order: 4659
+  difficulty: hard
+  hard: number_in_words
+  rules_version: 1
+  text: The ficus from order four six five nine arrived bent double, with soil everywhere.
+- id: t045
+  type: shipping
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Is there free delivery to Northern Ireland on big orders?
+- id: t046
+  type: order
+  order: 4860
+  difficulty: hard
+  hard: two_types
+  rules_version: 1
+  text: My order 4860 is taking so long that I'd rather cancel it. Is that possible?
+- id: t047
+  type: damaged
+  order: 4708
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: My parlour palm arrived with brown, crispy leaves. Order 4708.
+- id: t048
+  type: damaged
+  order: 4785
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Hi, the cactus I ordered arrived squashed and broken in half. Order 4785. Photo attached.
+- id: t049
+  type: returns
+  order: 4743
+  difficulty: hard
+  hard: two_types
+  rules_version: 1
+  text: Your pot arrived smashed into pieces, the plant inside is fine though. What do I do? Order 4743.
+- id: t050
+  type: other
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Is the fiddle leaf fig toxic to cats?
+- id: t051
+  type: returns
+  order: 4927
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: I bought a fern two days ago and I've changed my mind, it doesn't suit the room. Can I send it back? Order 4927.
+- id: t052
+  type: returns
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: How do I return garden tools? I bought a trowel set that I no longer need, and it's never been used.
+- id: t053
+  type: damaged
+  order: null
+  difficulty: hard
+  hard: no_number
+  rules_version: 1
+  text: My snake plant arrived today with a big split down one leaf. Can I have a replacement?
+- id: t054
+  type: returns
+  order: 4893
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Hi, I accidentally ordered two of the same plant stand. Can I send one back? Order 4893.
+- id: t055
+  type: damaged
+  order: 4925
+  difficulty: hard
+  hard: two_types
+  rules_version: 1
+  text: The lavender I received is wilting badly. Should I water it more, or did it arrive damaged? It came on Tuesday. Order 4925.
+- id: t056
+  type: order
+  order: 4878
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Has order 4878 left your warehouse yet?
+- id: t057
+  type: returns
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Do I have to pay the postage if I send back a pot I just don't like?
+- id: t058
+  type: order
+  order: 4770
+  difficulty: hard
+  hard: number_in_words
+  rules_version: 1
+  text: Please change the address on order 4 7 7 0 to my new flat in Bath.
+- id: t059
+  type: other
+  order: null
+  difficulty: hard
+  hard: other_number
+  rules_version: 1
+  text: Is a 30cm pot big enough for a young olive tree?
+- id: t060
+  type: order
+  order: 4689
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Can you send order 4689 to my work address instead?
+- id: t061
+  type: other
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Is a monstera safe for dogs?
+- id: t062
+  type: other
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: How often should I water a snake plant?
+- id: t063
+  type: returns
+  order: 4958
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Hi! The ceramic pot I ordered is lovely but too heavy for my shelf. Can I return it? Order 4958.
+- id: t064
+  type: returns
+  order: 4779
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: I bought a pair of gardening gloves in the wrong size. Can I swap them for a medium? They haven't been worn. Order 4779.
+- id: t065
+  type: shipping
+  order: null
+  difficulty: hard
+  hard: other_number
+  rules_version: 1
+  text: My last delivery from you took 6 days to Truro. Is that how long it usually takes?
+- id: t066
+  type: order
+  order: 4712
+  difficulty: hard
+  hard: other_number
+  rules_version: 1
+  text: Order 4712 was placed on the 3rd and it's now the 11th. Has it been sent?
+- id: t067
+  type: returns
+  order: 4697
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Hello, the spray bottle I ordered doesn't spray, the trigger is broken. Could I get a refund? Order 4697.
+- id: t068
+  type: shipping
+  order: null
+  difficulty: hard
+  hard: other_number
+  rules_version: 1
+  text: If I spend £52 on pots, is delivery to Swansea free?
+- id: t069
+  type: returns
+  order: 4884
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Can I return just the saucer from the pot and saucer set? I don't need it. Order 4884.
+- id: t070
+  type: returns
+  order: null
+  difficulty: hard
+  hard: not_covered
+  rules_version: 1
+  text: I was given one of your pots as a present. Can I return it for store credit instead of a refund?
+- id: t071
+  type: order
+  order: 4602
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: My order 4602 says it was left with a neighbour, but none of my neighbours have it.
+- id: t072
+  type: order
+  order: 4722
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: The courier says order 4722 was delivered but I haven't received it.
+- id: t073
+  type: returns
+  order: 4739
+  difficulty: hard
+  hard: number_in_words
+  rules_version: 1
+  text: Could I send back the plant stand? Wrong height for my hallway. The order number is four-seven-three-nine.
+- id: t074
+  type: order
+  order: 4841
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Has my order 4841 been sent yet? I placed it on Monday.
+- id: t075
+  type: damaged
+  order: null
+  difficulty: hard
+  hard: no_number
+  rules_version: 1
+  text: The jasmine you delivered yesterday has black spots on every leaf. What can you do?
+- id: t076
+  type: returns
+  order: 4812
+  difficulty: hard
+  hard: number_in_words
+  rules_version: 1
+  text: Hi, I'd like to return a trowel I haven't used, it's from order four eight one two.
+- id: t077
+  type: damaged
+  order: 4727
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: The basil plant I ordered arrived completely wilted. Order 4727.
+- id: t078
+  type: returns
+  order: 4955
+  difficulty: hard
+  hard: other_number
+  rules_version: 1
+  text: The watering can (2 litre) arrived on the 9th but leaks at the seam. Refund please, order 4955.
+- id: t079
+  type: other
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Do you run workshops on repotting?
+- id: t080
+  type: returns
+  order: 4801
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: I'd like to return a macramé hanger that I ordered by mistake. Order 4801.
+- id: t081
+  type: other
+  order: 4961
+  difficulty: hard
+  hard: number_in_words
+  rules_version: 1
+  text: Is there a care guide for the string of hearts from my order, number four nine six one?
+- id: t082
+  type: other
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Are your plants grown in peat-free compost?
+- id: t083
+  type: order
+  order: 4943
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Order 4943 has been at the depot for four days. What's happening?
+- id: t084
+  type: shipping
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Can you deliver to an address in the Outer Hebrides?
+- id: t085
+  type: order
+  order: 4618
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Can I change the delivery address on order 4618? I'm going to be at my mum's that week.
+- id: t086
+  type: other
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Are your pots made in the UK?
+- id: t087
+  type: damaged
+  order: 4794
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: The fern arrived crushed under the pot it was packed with. Order 4794.
+- id: t088
+  type: other
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Do you sell gift vouchers?
+- id: t089
+  type: shipping
+  order: null
+  difficulty: hard
+  hard: not_covered
+  rules_version: 1
+  text: Can I choose a delivery time slot? I'm only home in the mornings.
+- id: t090
+  type: damaged
+  order: 4675
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: The pilea arrived on its side with the stems snapped. Order 4675. Can you replace it?
+- id: t091
+  type: returns
+  order: 4846
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: My new secateurs are stiff and won't close properly. I've only used them once. Can I return them? Order 4846.
+- id: t092
+  type: order
+  order: 4835
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Can you check what's in order 4835? I can't remember whether I added the pot before paying.
+- id: t093
+  type: shipping
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Do you ship plants to Shetland?
+- id: t094
+  type: damaged
+  order: 4919
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: My calathea arrived curled and crispy at the edges, it looks very unhappy. Order 4919.
+- id: t095
+  type: damaged
+  order: 4888
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: My zz plant arrived with several stems snapped. It was delivered today. Order 4888.
+- id: t096
+  type: order
+  order: 4898
+  difficulty: hard
+  hard: other_number
+  rules_version: 1
+  text: I ordered 2 plants and 1 pot on order 4898, but only 1 parcel came. Is the rest on its way?
+- id: t097
+  type: returns
+  order: 4718
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Hello, I'd like to exchange the medium glazed pot from order 4718 for the large one. It hasn't been used.
+- id: t098
+  type: other
+  order: 4647
+  difficulty: hard
+  hard: number_in_words
+  rules_version: 1
+  text: Which of your pots would fit the dragon tree from order four six four seven? I'd like to buy one.
+- id: t099
+  type: shipping
+  order: 4752
+  difficulty: hard
+  hard: number_in_words
+  rules_version: 1
+  text: My order is forty-seven fifty-two. It's going to Skye. How long does delivery take to the islands?
+- id: t100
+  type: order
+  order: 4746
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Is there any update on order 4746? It's been over a week.
+- id: t101
+  type: other
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Your delivery driver was very rude to me yesterday.
+- id: t102
+  type: shipping
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: How quickly can you get a pot to Manchester if I order today?
+- id: t103
+  type: shipping
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Do you send tools out on Fridays?
+- id: t104
+  type: damaged
+  order: 4630
+  difficulty: hard
+  hard: other_number
+  rules_version: 1
+  text: I paid £35 for a bird of paradise and it arrived with half its leaves split. Order 4630.
+- id: t105
+  type: damaged
+  order: 4964
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: The yucca arrived with its top broken off. Order 4964.
+- id: t106
+  type: order
+  order: 4817
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: 'Order 4817: can I upgrade the medium monstera to the large one before it''s sent?'
+- id: t107
+  type: order
+  order: 4656
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Can I still cancel order 4656? I placed it an hour ago.
+- id: t108
+  type: damaged
+  order: 4939
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: There are little white bugs all over the leaves of the plant I received today. Order 4939.
+- id: t109
+  type: shipping
+  order: 4851
+  difficulty: hard
+  hard: two_types
+  rules_version: 1
+  text: My order 4851 was placed on Thursday afternoon. When will the plants be dispatched?
+- id: t110
+  type: damaged
+  order: 4641
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: My monstera arrived today with two leaves torn off. Order 4641.
+- id: t111
+  type: shipping
+  order: null
+  difficulty: hard
+  hard: not_covered
+  rules_version: 1
+  text: Which courier do you use for your deliveries?
+- id: t112
+  type: shipping
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: How long after dispatch does an order take to reach Norwich?
+- id: t113
+  type: other
+  order: null
+  difficulty: hard
+  hard: two_types
+  rules_version: 1
+  text: Can I pick up my plants from your warehouse to save on delivery?
+- id: t114
+  type: damaged
+  order: 4834
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: I'd like a refund for the begonia I received today, it's covered in fungus. Order 4834.
+- id: t115
+  type: other
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Do you have a newsletter I can sign up to?
+- id: t116
+  type: shipping
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Can you ship to Dublin?
+- id: t117
+  type: damaged
+  order: 4716
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: The plant arrived with its roots showing and the soil all over the box. It looks badly shaken. Order 4716.
+- id: t118
+  type: order
+  order: 4637
+  difficulty: hard
+  hard: other_number
+  rules_version: 1
+  text: Tracking number 3920 4417 8853 has shown no movement since Monday. Order 4637.
+- id: t119
+  type: order
+  order: 4928
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Hi, I placed order 4928 yesterday and I'd like to take the watering can off it.
+- id: t120
+  type: damaged
+  order: 4609
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Hello, the dracaena I received yesterday drops leaves every time I touch it. Order 4609.
+- id: t121
+  type: returns
+  order: 4948
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: If I return a pot that came with a hairline crack, will you cover the return postage? Order 4948.
+- id: t122
+  type: order
+  order: null
+  difficulty: hard
+  hard: no_number
+  rules_version: 1
+  text: Where's my parcel? I ordered a week ago and nothing has arrived.
+- id: t123
+  type: other
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Do you have a garden centre I can visit?
+- id: t124
+  type: damaged
+  order: 4897
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Your courier left my ferns on the doorstep in the frost overnight and they've gone black. Order 4897.
+- id: t125
+  type: returns
+  order: 4782
+  difficulty: hard
+  hard: not_covered
+  rules_version: 1
+  text: Do you accept returns on sale items? I bought a discounted pot last week and it doesn't fit. Order 4782.
+- id: t126
+  type: other
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Do you offer discounts on large orders for an office?
+- id: t127
+  type: damaged
+  order: 4613
+  difficulty: hard
+  hard: other_number
+  rules_version: 1
+  text: My order 4613 arrived with 2 of the 3 plants damaged, leaves torn and stems bent. Delivered at 10am today.
+- id: t128
+  type: other
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Do you sell seeds?
+- id: t129
+  type: order
+  order: 4648
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: My tracking for order 4648 hasn't updated in three days. Where is it?
+- id: t130
+  type: order
+  order: 4915
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Can you confirm you've received my order 4915? I didn't get a confirmation email.
+- id: t131
+  type: returns
+  order: 4725
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: My daughter bought me a set of pots from you, but I already have plenty. Can I return them for a refund? The order number on the slip is 4725.
+- id: t132
+  type: returns
+  order: 4807
+  difficulty: hard
+  hard: two_types
+  rules_version: 1
+  text: I ordered the small pot on Monday and it's already arrived. Can I swap it for the large? Order 4807.
+- id: t133
+  type: shipping
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Do you deliver to the Isle of Wight? How much would it cost?
+- id: t134
+  type: damaged
+  order: 4826
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: My pothos arrived yesterday and the leaves are yellow and soggy. Order 4826.
+- id: t135
+  type: other
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Can I order by phone instead of online?
+- id: t136
+  type: damaged
+  order: 4624
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: The string of pearls arrived with most of the strands broken. Order 4624.
+- id: t137
+  type: shipping
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: If my basket is just under fifty pounds, will I pay for delivery?
+- id: t138
+  type: other
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Do you do table plants for weddings?
+- id: t139
+  type: shipping
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: How much does delivery cost to Bristol?
+- id: t140
+  type: damaged
+  order: 4861
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: The aloe vera I received this afternoon is mushy at the base and smells. Order 4861.
+- id: t141
+  type: returns
+  order: 4769
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: The watering can I received has a dent in the side. Not a big deal but I'd rather have a refund. Order 4769.
+- id: t142
+  type: returns
+  order: 4911
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Hi, I ordered a set of three terracotta pots and they're smaller than I expected. They're still in the box. Can I send them back for a refund? Order 4911.
+- id: t143
+  type: other
+  order: null
+  difficulty: hard
+  hard: two_types
+  rules_version: 1
+  text: Do you take back empty plastic nursery pots for recycling?
+- id: t144
+  type: shipping
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Do you deliver outside the UK at all?
+- id: t145
+  type: order
+  order: null
+  difficulty: hard
+  hard: no_number
+  rules_version: 1
+  text: I got an email saying my order was dispatched, but the tracking link gives an error.
+- id: t146
+  type: shipping
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: How long does delivery take to Cardiff?
+- id: t147
+  type: order
+  order: null
+  difficulty: hard
+  hard: no_number
+  rules_version: 1
+  text: Can I add a pot to the order I placed an hour ago? Same address.
+- id: t148
+  type: damaged
+  order: 4867
+  difficulty: hard
+  hard: other_number
+  rules_version: 1
+  text: The 40cm olive tree arrived snapped at the trunk. Order 4867.
+- id: t149
+  type: other
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Are you hiring? I'd love to work with plants.
+- id: t150
+  type: other
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Can I pay with PayPal?
+- id: t151
+  type: order
+  order: 4870
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Please cancel order 4870. I ordered the wrong plant.
+- id: t152
+  type: shipping
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Hello, I'm sending a plant to my friend in Belfast as a gift. How much is delivery and how long will it take?
+- id: t153
+  type: other
+  order: 4833
+  difficulty: hard
+  hard: number_in_words
+  rules_version: 1
+  text: I bought a peace lily in order four eight three three. Is it safe around my cat?
+- id: t154
+  type: shipping
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Can you deliver to Germany? I'd love one of your monsteras.
+- id: t155
+  type: shipping
+  order: 4903
+  difficulty: hard
+  hard: number_in_words
+  rules_version: 1
+  text: Hi, I placed order four nine zero three on Friday. On which days do you send plants out?
+- id: t156
+  type: other
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Do you offer gift wrapping?
+- id: t157
+  type: damaged
+  order: 4669
+  difficulty: hard
+  hard: two_types
+  rules_version: 1
+  text: My new pot arrived cracked and the plant in it has a broken stem. Order 4669.
+- id: t158
+  type: returns
+  order: 4683
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: The plant mister I ordered is fine but I've realised I already have one. Could I return it for a refund? It's still sealed. Order 4683.
+- id: t159
+  type: order
+  order: 4934
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Could you add a small saucer to order 4934? I only placed it this morning.
+- id: t160
+  type: order
+  order: 4890
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: I need to change the name on order 4890, it's a gift for my aunt.
+- id: t161
+  type: shipping
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Is delivery free if I spend more than fifty pounds?
+- id: t162
+  type: returns
+  order: null
+  difficulty: hard
+  hard: two_types
+  rules_version: 1
+  text: Can I cancel the pot I ordered? It arrived this morning but I've changed my mind.
+- id: t163
+  type: other
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Can you recommend a plant for a dark bathroom?
+- id: t164
+  type: shipping
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: What's the delivery charge to Plymouth?
+- id: t165
+  type: order
+  order: null
+  difficulty: hard
+  hard: no_number
+  rules_version: 1
+  text: I'd like to cancel the order I placed this morning, please.
+- id: t166
+  type: order
+  order: 4768
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Please hold order 4768 until next week, I'm away until Monday.
+- id: t167
+  type: other
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Do you have a student discount?
+- id: t168
+  type: shipping
+  order: null
+  difficulty: hard
+  hard: not_covered
+  rules_version: 1
+  text: Do you offer next-day delivery? I need a plant by tomorrow.
+- id: t169
+  type: shipping
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: What are your delivery charges for the Scottish Highlands?
+- id: t170
+  type: returns
+  order: 4705
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: The self-watering pot leaks from the bottom reservoir. It arrived last week. I'd like my money back. Order 4705.
+- id: t171
+  type: returns
+  order: 4706
+  difficulty: hard
+  hard: other_number
+  rules_version: 1
+  text: I'd like to return a £24 pot from my order, number 4706, delivered 11 days ago.
+- id: t172
+  type: shipping
+  order: null
+  difficulty: hard
+  hard: two_types
+  rules_version: 1
+  text: I placed an order for a fern on Friday night and it still hasn't been sent. Is that normal?
+- id: t173
+  type: shipping
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: How long will a pot take to reach York?
+- id: t174
+  type: returns
+  order: null
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: How long do I have to return pots and tools?
+- id: t175
+  type: order
+  order: 4625
+  difficulty: hard
+  hard: two_types
+  rules_version: 1
+  text: Order 4625 still hasn't come and I'm going away on Friday. Will it arrive before then, or should I change the address?
+- id: t176
+  type: order
+  order: 4908
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: I'd like to cancel the snake plant from order 4908 but keep the pot.
+- id: t177
+  type: other
+  order: null
+  difficulty: hard
+  hard: other_number
+  rules_version: 1
+  text: I have 15 plants in my flat. Do you offer a plant-sitting service while I'm away?
+- id: t178
+  type: returns
+  order: 4664
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: The pruning saw I ordered has a chipped blade straight out of the packet. I'd like a replacement or a refund please. Order 4664.
+- id: t179
+  type: other
+  order: null
+  difficulty: hard
+  hard: two_types
+  rules_version: 1
+  text: Can I add a handwritten note to a plant I'm sending to my gran?
+- id: t180
+  type: returns
+  order: 4937
+  difficulty: clear
+  hard: null
+  rules_version: 1
+  text: Please can you tell me how to return an unused soil scoop? Order 4937.

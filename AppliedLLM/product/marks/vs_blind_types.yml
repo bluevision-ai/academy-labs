@@ -1,0 +1,126 @@
+# Blind sample 1 of 2: the TYPE of forty test tickets (session 03, 2026-12-21).
+# Drawn at random from the test set, eight of each type, in shuffled order; the set's
+# own labels are not here. Label each ticket from the rules alone:
+#   golden/rules_v1.md  (Rules 1 and 2)
+# After `type:` write one of: returns, shipping, damaged, order, other.
+# Please don't open golden/test.yml while marking.
+- id: t121
+  text: If I return a pot that came with a hairline crack, will you cover the return postage? Order 4948.
+  type: return
+- id: t079
+  text: Do you run workshops on repotting?
+  type: other
+- id: t123
+  text: Do you have a garden centre I can visit?
+  type: other
+- id: t037
+  text: My Christmas cactus arrived with half its buds knocked off. Order 4945.
+  type: damaged
+- id: t023
+  text: My trailing ivy arrived this morning with leaves that are spotted and brown. Order 4671.
+  type: damaged
+- id: t096
+  text: I ordered 2 plants and 1 pot on order 4898, but only 1 parcel came. Is the rest on its way?
+  type: shipping
+- id: t175
+  text: Order 4625 still hasn't come and I'm going away on Friday. Will it arrive before then, or should I change the address?
+  type: shipping
+- id: t178
+  text: The pruning saw I ordered has a chipped blade straight out of the packet. I'd like a replacement or a refund please. Order 4664.
+  type: return
+- id: t080
+  text: I'd like to return a macramé hanger that I ordered by mistake. Order 4801.
+  type: return
+- id: t002
+  text: My plant is two months old and the leaves are going yellow. Is it something I'm doing, or was it sent unhealthy?
+  type: damaged
+- id: t099
+  text: My order is forty-seven fifty-two. It's going to Skye. How long does delivery take to the islands?
+  type: shipping
+- id: t014
+  text: I've been charged twice for order 4660. Can you check?
+  type: other
+- id: t162
+  text: Can I cancel the pot I ordered? It arrived this morning but I've changed my mind.
+  type: return
+- id: t069
+  text: Can I return just the saucer from the pot and saucer set? I don't need it. Order 4884.
+  type: return
+- id: t103
+  text: Do you send tools out on Fridays?
+  type: shipping
+- id: t102
+  text: How quickly can you get a pot to Manchester if I order today?
+  type: shipping
+- id: t012
+  text: My grow light stopped working after three days. Is that a return, or do you replace it? Order 4732.
+  type: return
+- id: t153
+  text: I bought a peace lily in order four eight three three. Is it safe around my cat?
+  type: other
+- id: t127
+  text: My order 4613 arrived with 2 of the 3 plants damaged, leaves torn and stems bent. Delivered at 10am today.
+  type: damaged
+- id: t093
+  text: Do you ship plants to Shetland?
+  type: shipping
+- id: t110
+  text: My monstera arrived today with two leaves torn off. Order 4641.
+  type: damaged
+- id: t084
+  text: Can you deliver to an address in the Outer Hebrides?
+  type: shipping
+- id: t157
+  text: My new pot arrived cracked and the plant in it has a broken stem. Order 4669.
+  type: damaged
+- id: t032
+  text: Has my refund for order 4627 gone through yet?
+  type: return
+- id: t161
+  text: Is delivery free if I spend more than fifty pounds?
+  type: other
+- id: t053
+  text: My snake plant arrived today with a big split down one leaf. Can I have a replacement?
+  type: damaged
+- id: t166
+  text: Please hold order 4768 until next week, I'm away until Monday.
+  type: shipping
+- id: t133
+  text: Do you deliver to the Isle of Wight? How much would it cost?
+  type: shipping
+- id: t094
+  text: My calathea arrived curled and crispy at the edges, it looks very unhappy. Order 4919.
+  type: damaged
+- id: t101
+  text: Your delivery driver was very rude to me yesterday.
+  type: other
+- id: t088
+  text: Do you sell gift vouchers?
+  type: other
+- id: t015
+  text: Where is order forty-nine twenty-two? It was meant to arrive yesterday.
+  type: shipping
+- id: t135
+  text: Can I order by phone instead of online?
+  type: other
+- id: t051
+  text: I bought a fern two days ago and I've changed my mind, it doesn't suit the room. Can I send it back? Order 4927.
+  type: return
+- id: t076
+  text: Hi, I'd like to return a trowel I haven't used, it's from order four eight one two.
+  type: return
+- id: t117
+  text: The plant arrived with its roots showing and the soil all over the box. It looks badly shaken. Order 4716.
+  type: damaged
+- id: t003
+  text: I ordered a cactus on Wednesday evening. Will it go out today, Thursday, or wait until next week?
+  type: shipping
+- id: t060
+  text: Can you send order 4689 to my work address instead?
+  type: shipping
+- id: t128
+  text: Do you sell seeds?
+  type: other
+- id: t122
+  text: Where's my parcel? I ordered a week ago and nothing has arrived.
+  type: shipping

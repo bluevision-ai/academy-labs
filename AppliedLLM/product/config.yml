@@ -1,9 +1,14 @@
-# Larkmoss support assistant, version 0.2
-# The model is pinned to a dated version so it does not change under us when the
-# provider updates an alias. Chosen because it still lets us set the temperature and
-# read the top candidates' probabilities; a convenience, not a recommendation.
-model: gpt-4.1-mini-2025-04-14
+# Larkmoss support assistant, version 0.4
+# The provider retires gpt-4.1-mini and gpt-4.1 on 14 January 2027 and names gpt-6-luna as the
+# replacement for both (deprecations page, read 2026-12-26). gpt-6-luna has no dated snapshot,
+# so the pin is the name, and every stored call records the model the provider says answered
+# (response.model). Its temperature can be set only with reasoning switched off, which is how
+# the product runs: one pass, no hidden reasoning, as with the model it replaces.
+# A convenience, not a recommendation.
+model: gpt-6-luna
+reasoning_effort: none
 temperature: 0
+judge_model: gpt-6.1-terra                   # the marker: larger than the assistant
 system_prompt: prompts/system_prompt.md      # the reply call: the policy page and the instructions
 record_prompt: prompts/record_prompt.md      # the record call: classify and extract, nothing else
 fixed_replies: prompts/fixed_replies.yml     # the shop's own words for the order tickets

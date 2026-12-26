@@ -28,8 +28,10 @@ def load(name):
                                encoding="utf-8"))
 
 
-def path(kind, name, f):
-    return f"{kind}/h03_{name}_form{f}.jsonl"
+def path(kind, name, f, tag="h03"):
+    """h03: session 03's runs (gpt-4.1-mini); s04v03: version 0.3 again
+    on the model the product now uses (config.yml)."""
+    return f"{kind}/{tag}_{name}_form{f}.jsonl"
 
 
 def produce(ticket, f, repeat):
@@ -47,9 +49,9 @@ def produce(ticket, f, repeat):
             "calls": client.local.log}
 
 
-def run(name, f, repeats=3, workers=8):
+def run(name, f, repeats=3, workers=8, tag="h03"):
     """Produce: every ticket, three times; every row stored."""
-    out = path("runs", name, f)
+    out = path("runs", name, f, tag)
     done = set()
     if os.path.exists(out):
         done = {(r["ticket"], r["repeat"]) for r in rows(out)}
@@ -92,14 +94,14 @@ def mark_exact(row, ticket):
             "order": order_outcome(ticket["order"], row)}
 
 
-def mark(name, f, workers=8):
+def mark(name, f, workers=8, tag="h03", out_tag=None):
     """Mark what was stored: exact marks, then the judge."""
     tickets = {t["id"]: t for t in load(name)}
-    out = path("marks", name, f)
+    out = path("marks", name, f, out_tag or tag)
     done = set()
     if os.path.exists(out):
         done = {(m["ticket"], m["repeat"]) for m in rows(out)}
-    todo = [r for r in rows(path("runs", name, f))
+    todo = [r for r in rows(path("runs", name, f, tag))
             if (r["ticket"], r["repeat"]) not in done]
 
     def one(row):
@@ -153,5 +155,6 @@ def majority(marks, key):
 
 if __name__ == "__main__":
     what, name, f = sys.argv[1], sys.argv[2], int(sys.argv[3])
-    rs = run(name, f) if what == "run" else mark(name, f)
+    tag = sys.argv[4] if len(sys.argv) > 4 else "h03"
+    rs = run(name, f, tag=tag) if what == "run" else mark(name, f, tag=tag)
     print(what, name, f, len(rs), "rows")

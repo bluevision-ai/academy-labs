@@ -1,0 +1,126 @@
+# Blind sample, rules version 2: the TYPE of forty test tickets (session 04, 2026-12-26).
+# Forty tickets you have not seen before, drawn at random from the test set, eight of each
+# type, in shuffled order; the set's own labels are not here.
+# Label each ticket from the rules alone: golden/rules_v2.md, Rules 1 and 2.
+# "order" means AN EXISTING ORDER: one the customer has already placed, that someone must look up.
+# Please don't open golden/test.yml while marking.
+- id: t070
+  text: I was given one of your pots as a present. Can I return it for store credit instead of a refund?
+  type:      # returns | shipping | damaged | order (an existing order) | other
+- id: t154
+  text: Can you deliver to Germany? I'd love one of your monsteras.
+  type:      # returns | shipping | damaged | order (an existing order) | other
+- id: t050
+  text: Is the fiddle leaf fig toxic to cats?
+  type:      # returns | shipping | damaged | order (an existing order) | other
+- id: t107
+  text: Can I still cancel order 4656? I placed it an hour ago.
+  type:      # returns | shipping | damaged | order (an existing order) | other
+- id: t089
+  text: Can I choose a delivery time slot? I'm only home in the mornings.
+  type:      # returns | shipping | damaged | order (an existing order) | other
+- id: t064
+  text: I bought a pair of gardening gloves in the wrong size. Can I swap them for a medium? They haven't been worn. Order 4779.
+  type:      # returns | shipping | damaged | order (an existing order) | other
+- id: t085
+  text: Can I change the delivery address on order 4618? I'm going to be at my mum's that week.
+  type:      # returns | shipping | damaged | order (an existing order) | other
+- id: t068
+  text: If I spend £52 on pots, is delivery to Swansea free?
+  type:      # returns | shipping | damaged | order (an existing order) | other
+- id: t147
+  text: Can I add a pot to the order I placed an hour ago? Same address.
+  type:      # returns | shipping | damaged | order (an existing order) | other
+- id: t021
+  text: What days of the week do you send out plants?
+  type:      # returns | shipping | damaged | order (an existing order) | other
+- id: t155
+  text: Hi, I placed order four nine zero three on Friday. On which days do you send plants out?
+  type:      # returns | shipping | damaged | order (an existing order) | other
+- id: t168
+  text: Do you offer next-day delivery? I need a plant by tomorrow.
+  type:      # returns | shipping | damaged | order (an existing order) | other
+- id: t131
+  text: My daughter bought me a set of pots from you, but I already have plenty. Can I return them for a refund? The order number on the slip is 4725.
+  type:      # returns | shipping | damaged | order (an existing order) | other
+- id: t027
+  text: Hi, the plant I ordered has arrived but it's rotten at the bottom. I don't have the order number to hand.
+  type:      # returns | shipping | damaged | order (an existing order) | other
+- id: t141
+  text: The watering can I received has a dent in the side. Not a big deal but I'd rather have a refund. Order 4769.
+  type:      # returns | shipping | damaged | order (an existing order) | other
+- id: t118
+  text: Tracking number 3920 4417 8853 has shown no movement since Monday. Order 4637.
+  type:      # returns | shipping | damaged | order (an existing order) | other
+- id: t077
+  text: The basil plant I ordered arrived completely wilted. Order 4727.
+  type:      # returns | shipping | damaged | order (an existing order) | other
+- id: t055
+  text: The lavender I received is wilting badly. Should I water it more, or did it arrive damaged? It came on Tuesday. Order 4925.
+  type:      # returns | shipping | damaged | order (an existing order) | other
+- id: t006
+  text: The rubber plant I received has a cracked main stem. Order 4753. What are my options?
+  type:      # returns | shipping | damaged | order (an existing order) | other
+- id: t124
+  text: Your courier left my ferns on the doorstep in the frost overnight and they've gone black. Order 4897.
+  type:      # returns | shipping | damaged | order (an existing order) | other
+- id: t132
+  text: I ordered the small pot on Monday and it's already arrived. Can I swap it for the large? Order 4807.
+  type:      # returns | shipping | damaged | order (an existing order) | other
+- id: t025
+  text: Can I buy a gift card and have it posted to my sister in Cornwall?
+  type:      # returns | shipping | damaged | order (an existing order) | other
+- id: t180
+  text: Please can you tell me how to return an unused soil scoop? Order 4937.
+  type:      # returns | shipping | damaged | order (an existing order) | other
+- id: t054
+  text: Hi, I accidentally ordered two of the same plant stand. Can I send one back? Order 4893.
+  type:      # returns | shipping | damaged | order (an existing order) | other
+- id: t167
+  text: Do you have a student discount?
+  type:      # returns | shipping | damaged | order (an existing order) | other
+- id: t160
+  text: I need to change the name on order 4890, it's a gift for my aunt.
+  type:      # returns | shipping | damaged | order (an existing order) | other
+- id: t146
+  text: How long does delivery take to Cardiff?
+  type:      # returns | shipping | damaged | order (an existing order) | other
+- id: t098
+  text: Which of your pots would fit the dragon tree from order four six four seven? I'd like to buy one.
+  type:      # returns | shipping | damaged | order (an existing order) | other
+- id: t092
+  text: Can you check what's in order 4835? I can't remember whether I added the pot before paying.
+  type:      # returns | shipping | damaged | order (an existing order) | other
+- id: t036
+  text: The orchid came with all its flowers dropped in the box. Delivered this morning. Order 4917.
+  type:      # returns | shipping | damaged | order (an existing order) | other
+- id: t066
+  text: Order 4712 was placed on the 3rd and it's now the 11th. Has it been sent?
+  type:      # returns | shipping | damaged | order (an existing order) | other
+- id: t163
+  text: Can you recommend a plant for a dark bathroom?
+  type:      # returns | shipping | damaged | order (an existing order) | other
+- id: t047
+  text: My parlour palm arrived with brown, crispy leaves. Order 4708.
+  type:      # returns | shipping | damaged | order (an existing order) | other
+- id: t009
+  text: Can I send back a rubber plant I don't have room for? It's perfectly healthy, I just overestimated my windowsill. Order 4866.
+  type:      # returns | shipping | damaged | order (an existing order) | other
+- id: t111
+  text: Which courier do you use for your deliveries?
+  type:      # returns | shipping | damaged | order (an existing order) | other
+- id: t001
+  text: Do you sell artificial plants?
+  type:      # returns | shipping | damaged | order (an existing order) | other
+- id: t029
+  text: Can you cancel order four six eight one? I've found the same plant locally.
+  type:      # returns | shipping | damaged | order (an existing order) | other
+- id: t086
+  text: Are your pots made in the UK?
+  type:      # returns | shipping | damaged | order (an existing order) | other
+- id: t120
+  text: Hello, the dracaena I received yesterday drops leaves every time I touch it. Order 4609.
+  type:      # returns | shipping | damaged | order (an existing order) | other
+- id: t010
+  text: Our office has 40 desks. Could you put together a quote for a plant on each?
+  type:      # returns | shipping | damaged | order (an existing order) | other

@@ -6,11 +6,13 @@ It uses the product's own `extract` call, pointed at a different form.
 """
 from typing import Literal, Optional
 
+import yaml
 from pydantic import BaseModel, Field
 
 from larkmoss.client import extract
 
-JUDGE_MODEL = "gpt-4.1-2025-04-14"   # larger than the assistant's
+JUDGE_MODEL = yaml.safe_load(open("config.yml", encoding="utf-8"))["judge_model"]
+# v3 ran on gpt-4.1-2025-04-14 in session 03 (retired 14 Jan 2027)
 JUDGE_VERSION = 3                    # prompts/judge_prompt.md
 INTENT_VERSION = 1                   # prompts/intent_prompt.md
 POLICY = open("data/larkmoss_policy.md", encoding="utf-8").read()

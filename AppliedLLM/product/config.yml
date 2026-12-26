@@ -12,3 +12,8 @@ judge_model: gpt-6.1-terra                   # the marker: larger than the assis
 system_prompt: prompts/system_prompt.md      # the reply call: the policy page and the instructions
 record_prompt: prompts/record_prompt.md      # the record call: classify and extract, nothing else
 fixed_replies: prompts/fixed_replies.yml     # the shop's own words for the order tickets
+# version 0.4 (session 04): what the shop knows; none = version 0.3's policy page
+knowledge: none
+fetch: 7
+system_prompt_everything: prompts/system_prompt_v4_everything.md
+system_prompt_retrieval: prompts/system_prompt_v4_retrieval.md

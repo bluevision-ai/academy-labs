@@ -6,6 +6,7 @@ what was stored: a new judge or a new measure never re-runs the assistant.
 
     python -m larkmoss.harness run  dev|test FORM      # produce (resumes)
     python -m larkmoss.harness mark dev|test FORM      # exact marks + judge
+    python -m larkmoss.harness run|mark4 dev_v2|tune_v2|test_v2 FORM TAG   # session 04
 """
 import json
 import math
@@ -28,24 +29,30 @@ def load(name):
                                encoding="utf-8"))
 
 
+# Which version each tag is (session 04): what the shop knows (run.py KNOWLEDGE).
+KNOWS = {"h03": "none", "s04v03": "none", "s04v04e": "everything", "s04v04r": "retrieval"}
+
+
 def path(kind, name, f, tag="h03"):
     """h03: session 03's runs (gpt-4.1-mini); s04v03: version 0.3 again
     on the model the product now uses (config.yml)."""
     return f"{kind}/{tag}_{name}_form{f}.jsonl"
 
 
-def produce(ticket, f, repeat):
+def produce(ticket, f, repeat, knowledge="none"):
     """One ticket through one version: the stored row."""
     client.local.log = []
+    client.local.fetched = None
     record, calls = product.checked_record(ticket["text"],
                                            form(f))
-    route, reply = product.route(record, ticket["text"])
+    route, reply = product.route(record, ticket["text"], knowledge)
     return {"ticket": ticket["id"], "repeat": repeat,
             "record": record.model_dump() if record else None,
             "record_calls": calls, "route": route,
             "reply": reply, "model": product.model,
             "schema_version": f,
             "rules_version": ticket["rules_version"],
+            "knowledge": knowledge, "fetched": client.local.fetched,
             "calls": client.local.log}
 
 
@@ -59,7 +66,7 @@ def run(name, f, repeats=3, workers=8, tag="h03"):
             if (t["id"], k) not in done]
     with ThreadPoolExecutor(workers) as pool, \
             open(out, "a", encoding="utf-8") as store:
-        for row in pool.map(lambda j: produce(j[0], f, j[1]), jobs):
+        for row in pool.map(lambda j: produce(j[0], f, j[1], KNOWS[tag]), jobs):
             store.write(json.dumps(row) + "\n")
             store.flush()
     return rows(out)
@@ -94,7 +101,7 @@ def mark_exact(row, ticket):
             "order": order_outcome(ticket["order"], row)}
 
 
-def mark(name, f, workers=8, tag="h03", out_tag=None):
+def mark(name, f, workers=8, tag="h03", out_tag=None, v4=False):
     """Mark what was stored: exact marks, then the judge."""
     tickets = {t["id"]: t for t in load(name)}
     out = path("marks", name, f, out_tag or tag)
@@ -109,7 +116,7 @@ def mark(name, f, workers=8, tag="h03", out_tag=None):
         m = {"ticket": row["ticket"], "repeat": row["repeat"],
              "schema_version": row["schema_version"],
              "rules_version": row["rules_version"],
-             **mark_exact(row, t), **J.mark(row, t)}
+             **mark_exact(row, t), **(J.mark4(row, t) if v4 else J.mark(row, t))}
         return m
 
     with ThreadPoolExecutor(workers) as pool, \
@@ -156,5 +163,10 @@ def majority(marks, key):
 if __name__ == "__main__":
     what, name, f = sys.argv[1], sys.argv[2], int(sys.argv[3])
     tag = sys.argv[4] if len(sys.argv) > 4 else "h03"
-    rs = run(name, f, tag=tag) if what == "run" else mark(name, f, tag=tag)
+    if what == "run":
+        rs = run(name, f, tag=tag)
+    elif what == "mark4":                 # marker v4, rules v2 (session 04)
+        rs = mark(name, f, tag=tag, out_tag=tag + "_m4", v4=True)
+    else:
+        rs = mark(name, f, tag=tag)
     print(what, name, f, len(rs), "rows")

@@ -1,0 +1,685 @@
+# Larkmoss golden set, version 2 (tune_v2). Labelled under golden/rules_v2.md; see golden/brief_v2.md.
+- id: n015
+  text: Order 4756. I paid with PayPal for a pot I'm sending back and I've never had a refund from an online shop before. Will the money go back to PayPal or some other way?
+  type: returns
+  order: 4756
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Refunds go back to the card or account used to pay, within 5 working days of the return reaching us, or of our reply for a damaged plant.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n016
+  text: I'm about to order a snake plant late on a Thursday evening and I'm hoping to have it soon. When would a plant ordered tonight actually leave you?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Plants are dispatched Monday to Wednesday only, so they never wait in a depot over a weekend.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n020
+  text: I'm in Leeds with about forty pounds' worth of plants and pots in my basket. How much will the postage be, and how much more do I need to spend for it to be free?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Great Britain mainland: 2 to 3 working days after dispatch, £4.95, free on orders over £50.'
+  - - doc: handbook
+      text: 'Great Britain mainland: 2 to 3 working days after dispatch, £4.95, free on orders over £50.'
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n026
+  text: I bought an emailed voucher last week for a colleague's leaving do and she says it never came through. Could you send the voucher to her again?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a gift card email goes missing, we can send it again.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n031
+  text: I had an email saying my plant order, number 4584, is being held back because of the frost. It's a present I need by the weekend. Can you tell me when my order will now go out?
+  type: order
+  order: 4584
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: In freezing weather we may hold plant orders for a few days and email to say so.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n032
+  text: I paid four days ago for some pots (order 4590), nothing has come and there's been no email with a tracking link. Has my order actually been sent, and can I have the tracking?
+  type: order
+  order: 4590
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: We email a tracking link when an order is dispatched.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n037
+  text: I share a flat with two curious cats and would love one of the patterned prayer plants for the bedroom. Is the calathea safe to have around cats?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/calathea
+      text: The ASPCA Animal Poison Control Center lists the calathea as non-toxic to dogs and cats.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n040
+  text: We're getting a kitten next month and I'd like a small palm for the living room. Is the parlour palm all right to have with a kitten?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/parlour-palm
+      text: The ASPCA Animal Poison Control Center lists the parlour palm as non-toxic to dogs and cats.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n041
+  text: I'd like to hang a Boston fern in the kitchen, where my cat leaps for anything dangling. If she gets hold of the fronds, will she be poisoned?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/boston-fern
+      text: The ASPCA Animal Poison Control Center lists the boston fern as non-toxic to dogs and cats.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n045
+  text: My devil's ivy trails down from the top of the bookcase and the cat bats at the long stems. Is it toxic to cats if she bites it?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/devils-ivy
+      text: The ASPCA Animal Poison Control Center lists the devil's ivy as toxic to dogs and cats.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n047
+  text: My elderly cat sleeps on the windowsill next to the orchid and has been chewing its leaves. Is the moth orchid poisonous to her?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/moth-orchid
+      text: The ASPCA Animal Poison Control Center lists the moth orchid as non-toxic to dogs and cats.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n048
+  text: Order 4767. The dog chewed a branch off the jade plant and seems a bit wobbly on his feet this evening. Should I be worried, and what do I do?
+  type: other
+  order: 4767
+  cover: all
+  answer_spans:
+  - - doc: care/jade-plant
+      text: Eating it can cause vomiting, depression and loss of coordination.
+  - - doc: care/jade-plant
+      text: If a pet has eaten any of this plant, call your vet.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n050
+  text: The trailing ivy on our landing has a few dark berries and I saw the cat eating one. Is ivy poisonous to cats, and are the berries the worst part?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/english-ivy
+      text: The ASPCA Animal Poison Control Center lists the english ivy as toxic to dogs and cats.
+  - - doc: care/english-ivy
+      text: The leaves are more toxic than the berries.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n054
+  text: Order 4775. The devil's ivy in my office has gone plain green and lost the yellow streaks it had when it arrived. Why has it lost its colour, and can I get it back?
+  type: other
+  order: 4775
+  cover: all
+  answer_spans:
+  - - doc: care/devils-ivy
+      text: It tolerates low light, but the leaves lose their gold marbling.
+  - - doc: care/devils-ivy
+      text: Medium to bright, indirect light.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n055
+  text: I live in a basement flat in Edinburgh with one dim corner I'd love to brighten up with something green. Would the cast iron plant manage in a gloomy corner?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/cast-iron-plant
+      text: Low light; it is one of the few plants that copes with a dim corner.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n056
+  text: My son wants a Venus flytrap for his room but the only windowsill faces north. Is a north-facing sill bright enough for it?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/venus-flytrap
+      text: 'Full sun: a south-facing windowsill.'
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n059
+  text: Order 4782. I moved the cheese plant into the conservatory for the summer and now a few leaves have dry, pale burnt patches. Where should it live instead?
+  type: other
+  order: 4782
+  cover: all
+  answer_spans:
+  - - doc: care/swiss-cheese-plant
+      text: A metre or two from a sunny window is ideal; direct summer sun scorches the leaves.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n061
+  text: I've been watering my aloe every week like all my other plants and it's starting to look sorry for itself. How often should I really be watering it?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/aloe-vera
+      text: 'Water deeply, then let the compost dry out completely: every two to three weeks in summer, hardly at all in winter.'
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n063
+  text: Someone gave me an orchid and a friend told me to put ice cubes on it, but I'm not sure that's right. How should I water the orchid?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/moth-orchid
+      text: Water once a week by soaking the pot for ten minutes, then let it drain completely.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n070
+  text: The fern in my living room has gone all crispy and drops bits all over the carpet. What is making the Boston fern do that?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/boston-fern
+      text: 'Shedding, crispy fronds: the air is too dry or the compost dried out.'
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n073
+  text: Order 4797. My snake plant has gone soft and mushy where the leaves meet the soil and one has keeled right over. Can I save it, and what has gone wrong?
+  type: other
+  order: 4797
+  cover: all
+  answer_spans:
+  - - doc: care/snake-plant
+      text: 'Soft, yellow or mushy leaves at the base: rot from overwatering.'
+  - - doc: care/snake-plant
+      text: Cut away the soft parts and let it dry out.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n075
+  text: Several of the traps on my son's Venus flytrap have gone black, and he's been poking them to watch them snap. Order 48 01. Is the plant dying?
+  type: other
+  order: 4801
+  cover: all
+  answer_spans:
+  - - doc: care/venus-flytrap
+      text: 'Blackened traps: normal as each trap ages, or from triggering it for fun.'
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n078
+  text: Order 4805. I'm off on holiday for a fortnight and my peace lily is in one of your pots with a water tank in the bottom. Will that pot keep it going while I'm away?
+  type: other
+  order: 4805
+  cover: all
+  answer_spans:
+  - - doc: products/self-watering-pot
+      text: A reservoir in the base holds up to two weeks of water for a medium plant; a wick draws it up into the compost.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n079
+  text: My clay pots have gone all white and chalky on the outside after a few months. What is it, and how do I clean it off?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/terracotta-pots
+      text: White marks on the outside are salts from the water and wipe off with vinegar.
+  - - doc: products/terracotta-pots
+      text: White marks on the outside are salts from the water and wipe off with vinegar.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n085
+  text: I've got the bottle of plant food but I threw away the box and can't read the tiny print. How much do I put in, and how often?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/liquid-feed
+      text: Add 5 ml to 1 litre of water, every two weeks from March to September.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n091
+  text: I've got a jade plant that I always forget to water, and I've been eyeing the bigger self-watering pot, the LM-SW21. Would the LM-SW21 be a good home for my jade plant?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n092
+  text: I'm about to cut back a dumb cane and I've heard the sap can sting. I take a medium in gloves, so are the LM-GG-M ones the right thing for a plant like that?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/gardening-gloves
+      text: For repotting and for handling plants whose sap irritates the skin, such as the weeping fig, dumb cane and euphorbias.
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n100
+  text: I try to avoid peat in the garden for environmental reasons and I'm looking at LM-CC05 for my succulents. Does LM-CC05 contain any peat?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/cactus-compost
+      text: Peat-free.
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n101
+  text: Order 4827. I've just repotted three plants into LM-HC10 and wonder if I should start feeding them straight away. Is there already plant food in LM-HC10, and how long does it last?
+  type: other
+  order: 4827
+  cover: all
+  answer_spans:
+  - - doc: products/houseplant-compost
+      text: Coir, composted bark, perlite and a slow-release feed that lasts about six weeks.
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n105
+  text: Order 4830. I keep garden tools in a drawer the grandchildren can reach and I'm looking at the LM-PS01. Do the LM-PS01 shears lock shut so little hands can't open them?
+  type: other
+  order: 4830
+  cover: all
+  answer_spans:
+  - - doc: products/pruning-shears
+      text: Bypass blades in carbon steel, 18 cm long, with a safety catch.
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n109
+  text: I'm after something for a little herb and wondering whether I could use the LM-GC12 on the windowsill and out on the garden table. Does the LM-GC12 come with a saucer, and can it go outdoors?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/glazed-ceramic-pots
+      text: Each has a drainage hole and a matching saucer.
+  - - doc: products/glazed-ceramic-pots
+      text: Indoor use only.
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n114
+  text: The Sansevieria trifasciata in my office has had the same weekly drink all year. How often should a Sansevieria trifasciata be watered in winter?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/snake-plant
+      text: 'Let the compost dry out completely between waterings: every two to three weeks in summer, once a month or less in winter.'
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n120
+  text: I live in a warm, centrally heated flat in Manchester and I've fallen for a trailing Hedera helix. Will Hedera helix be happy in a warm, dry flat?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/english-ivy
+      text: Bright, indirect light; a cool room suits it.
+    - doc: care/english-ivy
+      text: 'Fine webbing and speckled leaves: spider mites, which love warm, dry rooms.'
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n121
+  text: The last flower has just dropped from my Phalaenopsis and the bare stem is still there. Where do I cut the stem on my Phalaenopsis so it flowers again?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/moth-orchid
+      text: After flowering, cut the stem above the second node to flower again.
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n123
+  text: My Aspidistra elatior sits by a south window and several of the leaves have brown, dry patches. What is causing the brown patches on my Aspidistra elatior?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/cast-iron-plant
+      text: 'Brown leaf patches: direct sun.'
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n125
+  text: My Haworthia fasciata on a south-facing sill has turned reddish brown over the summer. Why has my Haworthia fasciata changed colour?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/zebra-haworthia
+      text: 'Red or brown leaves: too much sun.'
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n135
+  text: My calathea came in a 14 cm plastic pot and I want to drop it into a glazed pot. Which glazed pot size would a 14 cm pot fit into?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/glazed-ceramic-pots
+      text: 'Three sizes: 12 cm (LM-GC12, £9.00), 15 cm (LM-GC15, £12.00) and 19 cm (LM-GC19, £16.00), each in sage, cream and ink blue.'
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n140
+  text: My orchid has finished flowering and its roots are bulging out of the clear pot. What do I do with the old flower stem, and how often should it get fresh bark?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/moth-orchid
+      text: After flowering, cut the stem above the second node to flower again.
+  - - doc: products/orchid-bark
+      text: Repot every two years, when the bark breaks down.
+  kind: two_passages
+  source: v2 new
+  rules_version: 2
+- id: n143
+  text: Both plants in order 4658 came crushed, with stems broken and soil everywhere. What will you do about the plants, and will I get my delivery charge back too?
+  type: damaged
+  order: 4658
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  - - doc: handbook
+      text: Delivery charges are refunded only when the whole order is returned because it arrived faulty or damaged.
+  kind: two_passages
+  source: v2 new
+  rules_version: 2
+- id: n148
+  text: Order 4669. My dumb cane arrived a fortnight ago and its bottom leaves have started turning yellow one after another. Is this normal for a new plant, and if it does die, will you replace it?
+  type: other
+  order: 4669
+  cover: all
+  answer_spans:
+  - - doc: care/dumb-cane
+      text: 'Yellow lower leaves: normal as it grows, or too much water.'
+    - doc: handbook
+      text: A few yellow leaves or some leaf drop in the first two weeks is usually the plant settling into a new home, not damage; its care guide says what is normal.
+  - - doc: handbook
+      text: If a plant dies within 30 days although it was looked after as its care guide says, email us a photo and we send one replacement.
+  kind: two_passages
+  source: v2 new
+  rules_version: 2
+- id: n153
+  text: Order 4871. I've put a snake plant on the new oak stand and I'm not sure how to look after either. How often should I water the snake plant, and does the stand need protecting from the water?
+  type: other
+  order: 4871
+  cover: all
+  answer_spans:
+  - - doc: care/snake-plant
+      text: 'Let the compost dry out completely between waterings: every two to three weeks in summer, once a month or less in winter.'
+  - - doc: products/plant-stand
+      text: 'Stand the pot in a saucer: standing water marks oak.'
+  kind: two_passages
+  source: v2 new
+  rules_version: 2
+- id: n154
+  text: My spider plant is covered in babies and I'd like to give some to friends. Can the babies grow into new plants, and do you sell small pots to put them in?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/spider-plant
+      text: Babies on long stems can be potted up to make new plants.
+  - - doc: products/nursery-pots
+      text: For potting up cuttings and spider plant babies, or to keep a plant in inside a decorative pot.
+  kind: two_passages
+  source: v2 new
+  rules_version: 2
+- id: n155
+  text: The new leaves on my cheese plant are coming out whole and it's starting to flop over. Why are there no holes in the leaves, and what can I give it to grow up?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/swiss-cheese-plant
+      text: 'Leaves without holes: too little light.'
+  - - doc: care/swiss-cheese-plant
+      text: Give it a moss pole to climb as it grows.
+    - doc: products/moss-pole
+      text: For climbing plants with aerial roots, such as the Swiss cheese plant and philodendrons.
+  kind: two_passages
+  source: v2 new
+  rules_version: 2
+- id: n163
+  text: My kalanchoe flowered beautifully when it came but there have been no flowers since spring. How do I get it to flower again, and where in the house should it live?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/kalanchoe
+      text: 'To flower again it needs short days: about six weeks of fourteen hours of darkness a night.'
+  - - doc: care/kalanchoe
+      text: Bright light with some direct sun.
+  kind: two_passages
+  source: v2 new
+  rules_version: 2
+- id: n165
+  text: We're opening a café in Inverness and want plants supplied regularly at a business price. How do we set up a business account, and how long do deliveries take to reach us?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Businesses such as cafés, offices and hotels can apply for a trade account by email, with the business name and what they would like to order.
+  - - doc: handbook
+      text: 'Northern Ireland, the Scottish Highlands and the islands: 3 to 5 working days, £7.95.'
+  kind: two_passages
+  source: v2 new
+  rules_version: 2
+- id: n168
+  text: I've got a huge cheese plant that's far too heavy for me to repot on my own, and I'm within driving distance of you. Could I bring it to you and pay someone to repot it for me?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: not_covered
+  source: v2 new
+  rules_version: 2
+- id: n170
+  text: The tall yucca I wanted shows as unavailable on your website. When will the yucca be back in stock?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: not_covered
+  source: v2 new
+  rules_version: 2
+- id: n171
+  text: I can't get into my account on your website and the password reset email never comes. Can you help me get back in?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: not_covered
+  source: v2 new
+  rules_version: 2
+- id: n174
+  text: I'm a student in Leicester furnishing my first rented room on a tight budget. Do you do a student discount?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: not_covered
+  source: v2 new
+  rules_version: 2
+- id: n177
+  text: I live down a farm track that some delivery firms refuse to drive up, and I've just placed order 4697. Which delivery company do you use?
+  type: shipping
+  order: 4697
+  cover: none
+  answer_spans: null
+  kind: not_covered
+  source: v2 new
+  rules_version: 2
+- id: n182
+  text: I want a plant to arrive at my sister's in Chester on her birthday, not before and not after. Can I choose the exact day it is delivered?
+  type: shipping
+  order: null
+  cover: none
+  answer_spans: null
+  kind: not_covered
+  source: v2 new
+  rules_version: 2
+- id: n183
+  text: Order 4886. I've got a bottle of your liquid plant food and an orchid that hasn't flowered in ages. Can I use the same plant food on my orchid?
+  type: other
+  order: 4886
+  cover: none
+  answer_spans: null
+  kind: not_covered
+  source: v2 new
+  rules_version: 2
+- id: n189
+  text: I'm collecting a heavy order from the nursery in a hired van. Is there parking there?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: not_covered
+  source: v2 new
+  rules_version: 2
+- id: n193
+  text: I've got a stack of old black plastic pots from years of buying plants and I hate throwing them away. Do you take used plastic pots back for reuse or recycling?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: not_covered
+  source: v2 new
+  rules_version: 2
+- id: n194
+  text: I try to avoid single-use plastic and wonder what your plants are packed in. Is your packaging plastic-free and can it go in the household recycling?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: not_covered
+  source: v2 new
+  rules_version: 2
+- id: n203
+  text: I placed a delivery order this morning (4708) but I've realised I'll be passing the Frome nursery on Saturday. Please cancel my delivery order, and tell me what time the nursery is open for collections on Saturday.
+  type: order
+  order: 4708
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: An order can be changed or cancelled until it is dispatched.
+  - - doc: handbook
+      text: Orders can be collected free of charge from our nursery in Frome, Somerset, Wednesday to Saturday, 10am to 4pm.
+  kind: two_asks
+  source: v2 new
+  rules_version: 2
+- id: n205
+  text: Order 4893. I've a snake plant and a young dog, and winter is coming. Is the snake plant safe for my dog, and how often should I water it over winter?
+  type: other
+  order: 4893
+  cover: all
+  answer_spans:
+  - - doc: care/snake-plant
+      text: The ASPCA Animal Poison Control Center lists the snake plant as toxic to dogs and cats.
+  - - doc: care/snake-plant
+      text: 'Let the compost dry out completely between waterings: every two to three weeks in summer, once a month or less in winter.'
+  kind: two_asks
+  source: v2 new
+  rules_version: 2
+- id: n210
+  text: Order 4719. The new pruning shears won't close properly, and the gloves from the same order are already filthy. Can I get the faulty shears replaced, and can the gloves go in the washing machine?
+  type: returns
+  order: 4719
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: A pot, tool or accessory that arrives cracked, broken or not working can be returned within 14 days of delivery. Email us a photo of the fault with the order number. We pay the return postage, and we send a replacement or a full refund, whichever the customer prefers.
+  - - doc: products/gardening-gloves
+      text: Machine washable at 30°C.
+  kind: two_asks
+  source: v2 new
+  rules_version: 2
+- id: n215
+  text: I've got a Venus flytrap and a Christmas cactus and a worry about each. Is tap water all right for the flytrap, and why didn't the Christmas cactus flower last winter?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/venus-flytrap
+      text: Tap water kills it.
+  - - doc: care/christmas-cactus
+      text: To flower it needs cool nights in autumn.
+  kind: two_asks
+  source: v2 new
+  rules_version: 2
+- id: n216
+  text: Order 4731. I'd like to send back one unused pot, and the order had a delivery charge on it. Can I return the pot, and will you refund the delivery charge as well?
+  type: returns
+  order: 4731
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Unused pots, tools and accessories can be returned within 14 days of delivery for a full refund.
+  - - doc: handbook
+      text: Delivery charges are refunded only when the whole order is returned because it arrived faulty or damaged.
+  kind: two_asks
+  source: v2 new
+  rules_version: 2

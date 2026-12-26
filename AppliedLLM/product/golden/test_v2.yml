@@ -1,0 +1,3786 @@
+# Larkmoss golden set, version 2 (test_v2). Labelled under golden/rules_v2.md; see golden/brief_v2.md.
+- id: t001
+  text: Do you sell artificial plants?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t002
+  text: My plant is two months old and the leaves are going yellow. Is it something I'm doing, or was it sent unhealthy?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: two_types
+  source: v1 test
+  rules_version: 2
+- id: t003
+  text: I ordered a cactus on Wednesday evening. Will it go out today, Thursday, or wait until next week?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Plants are dispatched Monday to Wednesday only, so they never wait in a depot over a weekend.
+  kind: two_types
+  source: v1 test
+  rules_version: 2
+- id: t005
+  text: I'd like to return the brass mister I bought. I've changed my mind about it and it's unopened. Order number 4875.
+  type: returns
+  order: 4875
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Unused pots, tools and accessories can be returned within 14 days of delivery for a full refund.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t006
+  text: The rubber plant I received has a cracked main stem. Order 4753. What are my options?
+  type: damaged
+  order: 4753
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t008
+  text: The succulent arrived with mould on the soil. Order 4636.
+  type: damaged
+  order: 4636
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t009
+  text: Can I send back a rubber plant I don't have room for? It's perfectly healthy, I just overestimated my windowsill. Order 4866.
+  type: returns
+  order: 4866
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Live plants cannot be returned for a change of mind.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t010
+  text: Our office has 40 desks. Could you put together a quote for a plant on each?
+  type: other
+  order: null
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: Businesses such as cafés, offices and hotels can apply for a trade account by email, with the business name and what they would like to order. Trade accounts get 15% off, with a minimum order of £250.
+  kind: other_number
+  source: v1 test
+  rules_version: 2
+- id: t012
+  text: My grow light stopped working after three days. Is that a return, or do you replace it? Order 4732.
+  type: returns
+  order: 4732
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: A pot, tool or accessory that arrives cracked, broken or not working can be returned within 14 days of delivery. Email us a photo of the fault with the order number. We pay the return postage, and we send a replacement or a full refund, whichever the customer prefers.
+  kind: two_types
+  source: v1 test
+  rules_version: 2
+- id: t013
+  text: 'Return request please: a terracotta pot, unused. My order was number 46 93.'
+  type: returns
+  order: 4693
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Unused pots, tools and accessories can be returned within 14 days of delivery for a full refund.
+  kind: number_in_words
+  source: v1 test
+  rules_version: 2
+- id: t014
+  text: I've been charged twice for order 4660. Can you check?
+  type: order
+  order: 4660
+  cover: none
+  answer_spans: null
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t015
+  text: Where is order forty-nine twenty-two? It was meant to arrive yesterday.
+  type: order
+  order: 4922
+  cover: none
+  answer_spans: null
+  kind: number_in_words
+  source: v1 test
+  rules_version: 2
+- id: t016
+  text: Do you post to Orkney, and how long does it take?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Northern Ireland, the Scottish Highlands and the islands: 3 to 5 working days, £7.95.'
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t018
+  text: My spider plant arrived bone dry and turning brown. Delivered this morning. Order 4857.
+  type: damaged
+  order: 4857
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t020
+  text: The fiddle leaf fig I got this week is dropping leaves like crazy. Help!
+  type: damaged
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: A few yellow leaves or some leaf drop in the first two weeks is usually the plant settling into a new home, not damage; its care guide says what is normal.
+  kind: no_number
+  source: v1 test
+  rules_version: 2
+- id: t021
+  text: What days of the week do you send out plants?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Plants are dispatched Monday to Wednesday only, so they never wait in a depot over a weekend.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t022
+  text: Is it possible to return a peace lily? I bought it for my office and we're moving somewhere smaller. Order 4652.
+  type: returns
+  order: 4652
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Live plants cannot be returned for a change of mind.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t023
+  text: My trailing ivy arrived this morning with leaves that are spotted and brown. Order 4671.
+  type: damaged
+  order: 4671
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t024
+  text: When will you have olive trees back in stock?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t025
+  text: Can I buy a gift card and have it posted to my sister in Cornwall?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: They are sent by email, to the buyer or straight to the person receiving them, with a message if you like.
+  kind: two_types
+  source: v1 test
+  rules_version: 2
+- id: t027
+  text: Hi, the plant I ordered has arrived but it's rotten at the bottom. I don't have the order number to hand.
+  type: damaged
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  kind: no_number
+  source: v1 test
+  rules_version: 2
+- id: t028
+  text: 'Order 4776: I''m in Inverness. Will I pay the Highland rate for delivery or the standard one?'
+  type: shipping
+  order: 4776
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Northern Ireland, the Scottish Highlands and the islands: 3 to 5 working days, £7.95.'
+  kind: two_types
+  source: v1 test
+  rules_version: 2
+- id: t029
+  text: Can you cancel order four six eight one? I've found the same plant locally.
+  type: order
+  order: 4681
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: An order can be changed or cancelled until it is dispatched.
+  kind: number_in_words
+  source: v1 test
+  rules_version: 2
+- id: t030
+  text: I need 12 pots delivered to Leicester by the 18th. If I order on Monday, will they get there?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Pots and tools are dispatched on any weekday. An order placed by 12 noon on a dispatch day leaves the same day.
+  - - doc: handbook
+      text: 'Great Britain mainland: 2 to 3 working days after dispatch, £4.95, free on orders over £50.'
+  kind: other_number
+  source: v1 test
+  rules_version: 2
+- id: t031
+  text: I bought 3 small pots in order 4628 and only need 2. Can I return one? They arrived 5 days ago.
+  type: returns
+  order: 4628
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Unused pots, tools and accessories can be returned within 14 days of delivery for a full refund.
+  kind: other_number
+  source: v1 test
+  rules_version: 2
+- id: t032
+  text: Has my refund for order 4627 gone through yet?
+  type: order
+  order: 4627
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: Refunds go back to the card or account used to pay, within 5 working days of the return reaching us, or of our reply for a damaged plant.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t034
+  text: I'd like to leave a review of your shop. Where do I do that?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t036
+  text: The orchid came with all its flowers dropped in the box. Delivered this morning. Order 4917.
+  type: damaged
+  order: 4917
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t037
+  text: My Christmas cactus arrived with half its buds knocked off. Order 4945.
+  type: damaged
+  order: 4945
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t038
+  text: Could you check whether order 4959 is going out this week?
+  type: order
+  order: 4959
+  cover: none
+  answer_spans: null
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t039
+  text: The peace lily came this morning and it's completely flopped over, the leaves are limp. Order 4872.
+  type: damaged
+  order: 4872
+  cover: all
+  answer_spans:
+  - &id001
+    - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t040
+  text: What compost do you use for your plants?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t041
+  text: Can I change the pot colour on order 4795 from white to grey before it ships?
+  type: order
+  order: 4795
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: An order can be changed or cancelled until it is dispatched.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t042
+  text: Do you deliver to Wales?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Great Britain mainland: 2 to 3 working days after dispatch, £4.95, free on orders over £50.'
+    - doc: handbook
+      text: We deliver to the United Kingdom only.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t043
+  text: Is there anywhere in London I can collect an order from, instead of waiting in for the courier?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Orders can be collected free of charge from our nursery in Frome, Somerset, Wednesday to Saturday, 10am to 4pm.
+  kind: two_types
+  source: v1 test
+  rules_version: 2
+- id: t044
+  text: The ficus from order four six five nine arrived bent double, with soil everywhere.
+  type: damaged
+  order: 4659
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  kind: number_in_words
+  source: v1 test
+  rules_version: 2
+- id: t045
+  text: Is there free delivery to Northern Ireland on big orders?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Northern Ireland, the Scottish Highlands and the islands: 3 to 5 working days, £7.95.'
+    - doc: handbook
+      text: 'Great Britain mainland: 2 to 3 working days after dispatch, £4.95, free on orders over £50.'
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t046
+  text: My order 4860 is taking so long that I'd rather cancel it. Is that possible?
+  type: order
+  order: 4860
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: An order can be changed or cancelled until it is dispatched.
+  kind: two_types
+  source: v1 test
+  rules_version: 2
+- id: t047
+  text: My parlour palm arrived with brown, crispy leaves. Order 4708.
+  type: damaged
+  order: 4708
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t048
+  text: Hi, the cactus I ordered arrived squashed and broken in half. Order 4785. Photo attached.
+  type: damaged
+  order: 4785
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t049
+  text: Your pot arrived smashed into pieces, the plant inside is fine though. What do I do? Order 4743.
+  type: returns
+  order: 4743
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: A pot, tool or accessory that arrives cracked, broken or not working can be returned within 14 days of delivery. Email us a photo of the fault with the order number. We pay the return postage, and we send a replacement or a full refund, whichever the customer prefers.
+  kind: two_types
+  source: v1 test
+  rules_version: 2
+- id: t050
+  text: Is the fiddle leaf fig toxic to cats?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t051
+  text: I bought a fern two days ago and I've changed my mind, it doesn't suit the room. Can I send it back? Order 4927.
+  type: returns
+  order: 4927
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Live plants cannot be returned for a change of mind.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t052
+  text: How do I return garden tools? I bought a trowel set that I no longer need, and it's never been used.
+  type: returns
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: To return something, email us with the order number and the item; we reply with the returns address.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t053
+  text: My snake plant arrived today with a big split down one leaf. Can I have a replacement?
+  type: damaged
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  kind: no_number
+  source: v1 test
+  rules_version: 2
+- id: t054
+  text: Hi, I accidentally ordered two of the same plant stand. Can I send one back? Order 4893.
+  type: returns
+  order: 4893
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Unused pots, tools and accessories can be returned within 14 days of delivery for a full refund.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t055
+  text: The lavender I received is wilting badly. Should I water it more, or did it arrive damaged? It came on Tuesday. Order 4925.
+  type: damaged
+  order: 4925
+  cover: part
+  answer_spans:
+  - *id001
+  kind: two_types
+  source: v1 test
+  rules_version: 2
+- id: t056
+  text: Has order 4878 left your warehouse yet?
+  type: order
+  order: 4878
+  cover: none
+  answer_spans: null
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t059
+  text: Is a 30cm pot big enough for a young olive tree?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: other_number
+  source: v1 test
+  rules_version: 2
+- id: t060
+  text: Can you send order 4689 to my work address instead?
+  type: order
+  order: 4689
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: An order can be changed or cancelled until it is dispatched.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t061
+  text: Is a monstera safe for dogs?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/swiss-cheese-plant
+      text: The ASPCA Animal Poison Control Center lists the swiss cheese plant as toxic to dogs and cats.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t062
+  text: How often should I water a snake plant?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/snake-plant
+      text: 'Let the compost dry out completely between waterings: every two to three weeks in summer, once a month or less in winter.'
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t063
+  text: Hi! The ceramic pot I ordered is lovely but too heavy for my shelf. Can I return it? Order 4958.
+  type: returns
+  order: 4958
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Unused pots, tools and accessories can be returned within 14 days of delivery for a full refund.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t064
+  text: I bought a pair of gardening gloves in the wrong size. Can I swap them for a medium? They haven't been worn. Order 4779.
+  type: returns
+  order: 4779
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: Unused pots, tools and accessories can be returned within 14 days of delivery for a full refund.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t065
+  text: My last delivery from you took 6 days to Truro. Is that how long it usually takes?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Great Britain mainland: 2 to 3 working days after dispatch, £4.95, free on orders over £50.'
+  kind: other_number
+  source: v1 test
+  rules_version: 2
+- id: t066
+  text: Order 4712 was placed on the 3rd and it's now the 11th. Has it been sent?
+  type: order
+  order: 4712
+  cover: none
+  answer_spans: null
+  kind: other_number
+  source: v1 test
+  rules_version: 2
+- id: t068
+  text: If I spend £52 on pots, is delivery to Swansea free?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Great Britain mainland: 2 to 3 working days after dispatch, £4.95, free on orders over £50.'
+  kind: other_number
+  source: v1 test
+  rules_version: 2
+- id: t069
+  text: Can I return just the saucer from the pot and saucer set? I don't need it. Order 4884.
+  type: returns
+  order: 4884
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Unused pots, tools and accessories can be returned within 14 days of delivery for a full refund.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t070
+  text: I was given one of your pots as a present. Can I return it for store credit instead of a refund?
+  type: returns
+  order: null
+  cover: none
+  answer_spans: null
+  kind: not_covered
+  source: v1 test
+  rules_version: 2
+- id: t072
+  text: The courier says order 4722 was delivered but I haven't received it.
+  type: order
+  order: 4722
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: Our courier leaves a parcel with a neighbour or in a safe place if nobody answers, and leaves a card saying where.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t073
+  text: Could I send back the plant stand? Wrong height for my hallway. The order number is four-seven-three-nine.
+  type: returns
+  order: 4739
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Unused pots, tools and accessories can be returned within 14 days of delivery for a full refund.
+  kind: number_in_words
+  source: v1 test
+  rules_version: 2
+- id: t074
+  text: Has my order 4841 been sent yet? I placed it on Monday.
+  type: order
+  order: 4841
+  cover: none
+  answer_spans: null
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t075
+  text: The jasmine you delivered yesterday has black spots on every leaf. What can you do?
+  type: damaged
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  kind: no_number
+  source: v1 test
+  rules_version: 2
+- id: t076
+  text: Hi, I'd like to return a trowel I haven't used, it's from order four eight one two.
+  type: returns
+  order: 4812
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Unused pots, tools and accessories can be returned within 14 days of delivery for a full refund.
+  kind: number_in_words
+  source: v1 test
+  rules_version: 2
+- id: t077
+  text: The basil plant I ordered arrived completely wilted. Order 4727.
+  type: damaged
+  order: 4727
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t078
+  text: The watering can (2 litre) arrived on the 9th but leaks at the seam. Refund please, order 4955.
+  type: returns
+  order: 4955
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: A pot, tool or accessory that arrives cracked, broken or not working can be returned within 14 days of delivery. Email us a photo of the fault with the order number. We pay the return postage, and we send a replacement or a full refund, whichever the customer prefers.
+  kind: other_number
+  source: v1 test
+  rules_version: 2
+- id: t079
+  text: Do you run workshops on repotting?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t080
+  text: I'd like to return a macramé hanger that I ordered by mistake. Order 4801.
+  type: returns
+  order: 4801
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Unused pots, tools and accessories can be returned within 14 days of delivery for a full refund.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t081
+  text: Is there a care guide for the string of hearts from my order, number four nine six one?
+  type: other
+  order: 4961
+  cover: none
+  answer_spans: null
+  kind: number_in_words
+  source: v1 test
+  rules_version: 2
+- id: t082
+  text: Are your plants grown in peat-free compost?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t083
+  text: Order 4943 has been at the depot for four days. What's happening?
+  type: order
+  order: 4943
+  cover: none
+  answer_spans: null
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t084
+  text: Can you deliver to an address in the Outer Hebrides?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Northern Ireland, the Scottish Highlands and the islands: 3 to 5 working days, £7.95.'
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t085
+  text: Can I change the delivery address on order 4618? I'm going to be at my mum's that week.
+  type: order
+  order: 4618
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: An order can be changed or cancelled until it is dispatched.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t086
+  text: Are your pots made in the UK?
+  type: other
+  order: null
+  cover: part
+  answer_spans:
+  - - doc: products/terracotta-pots
+      text: Unglazed clay, fired in Italy.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t087
+  text: The fern arrived crushed under the pot it was packed with. Order 4794.
+  type: damaged
+  order: 4794
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t088
+  text: Do you sell gift vouchers?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: We sell e-gift cards for £10, £25, £50 and £100.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t089
+  text: Can I choose a delivery time slot? I'm only home in the mornings.
+  type: shipping
+  order: null
+  cover: none
+  answer_spans: null
+  kind: not_covered
+  source: v1 test
+  rules_version: 2
+- id: t090
+  text: The pilea arrived on its side with the stems snapped. Order 4675. Can you replace it?
+  type: damaged
+  order: 4675
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t091
+  text: My new secateurs are stiff and won't close properly. I've only used them once. Can I return them? Order 4846.
+  type: returns
+  order: 4846
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: A pot, tool or accessory that arrives cracked, broken or not working can be returned within 14 days of delivery.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t092
+  text: Can you check what's in order 4835? I can't remember whether I added the pot before paying.
+  type: order
+  order: 4835
+  cover: none
+  answer_spans: null
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t093
+  text: Do you ship plants to Shetland?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Northern Ireland, the Scottish Highlands and the islands: 3 to 5 working days, £7.95.'
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t094
+  text: My calathea arrived curled and crispy at the edges, it looks very unhappy. Order 4919.
+  type: damaged
+  order: 4919
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t095
+  text: My zz plant arrived with several stems snapped. It was delivered today. Order 4888.
+  type: damaged
+  order: 4888
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t096
+  text: I ordered 2 plants and 1 pot on order 4898, but only 1 parcel came. Is the rest on its way?
+  type: order
+  order: 4898
+  cover: none
+  answer_spans: null
+  kind: other_number
+  source: v1 test
+  rules_version: 2
+- id: t097
+  text: Hello, I'd like to exchange the medium glazed pot from order 4718 for the large one. It hasn't been used.
+  type: returns
+  order: 4718
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: Unused pots, tools and accessories can be returned within 14 days of delivery for a full refund.
+    - doc: handbook
+      text: Once an order has been dispatched it cannot be changed; unused pots and tools can then be returned as in the Returns section.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t098
+  text: Which of your pots would fit the dragon tree from order four six four seven? I'd like to buy one.
+  type: other
+  order: 4647
+  cover: all
+  answer_spans:
+  - - doc: care/dragon-tree
+      text: Sold at about 80 cm tall in a 17 cm nursery pot.
+  - - doc: products/terracotta-pots
+      text: 'Five sizes, measured across the top: 9 cm (LM-TC09, £3.50), 12 cm (LM-TC12, £4.50), 15 cm (LM-TC15, £6.00), 19 cm (LM-TC19, £8.50) and 24 cm (LM-TC24, £12.00).'
+    - doc: products/glazed-ceramic-pots
+      text: 'Three sizes: 12 cm (LM-GC12, £9.00), 15 cm (LM-GC15, £12.00) and 19 cm (LM-GC19, £16.00), each in sage, cream and ink blue.'
+  kind: number_in_words
+  source: v1 test
+  rules_version: 2
+- id: t099
+  text: My order is forty-seven fifty-two. It's going to Skye. How long does delivery take to the islands?
+  type: shipping
+  order: 4752
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Northern Ireland, the Scottish Highlands and the islands: 3 to 5 working days, £7.95.'
+  kind: number_in_words
+  source: v1 test
+  rules_version: 2
+- id: t100
+  text: Is there any update on order 4746? It's been over a week.
+  type: order
+  order: 4746
+  cover: none
+  answer_spans: null
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t101
+  text: Your delivery driver was very rude to me yesterday.
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t102
+  text: How quickly can you get a pot to Manchester if I order today?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Pots and tools are dispatched on any weekday. An order placed by 12 noon on a dispatch day leaves the same day.
+  - - doc: handbook
+      text: 'Great Britain mainland: 2 to 3 working days after dispatch, £4.95, free on orders over £50.'
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t103
+  text: Do you send tools out on Fridays?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Pots and tools are dispatched on any weekday.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t104
+  text: I paid £35 for a bird of paradise and it arrived with half its leaves split. Order 4630.
+  type: damaged
+  order: 4630
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  kind: other_number
+  source: v1 test
+  rules_version: 2
+- id: t105
+  text: The yucca arrived with its top broken off. Order 4964.
+  type: damaged
+  order: 4964
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t106
+  text: 'Order 4817: can I upgrade the medium monstera to the large one before it''s sent?'
+  type: order
+  order: 4817
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: An order can be changed or cancelled until it is dispatched.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t107
+  text: Can I still cancel order 4656? I placed it an hour ago.
+  type: order
+  order: 4656
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: An order can be changed or cancelled until it is dispatched.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t108
+  text: There are little white bugs all over the leaves of the plant I received today. Order 4939.
+  type: damaged
+  order: 4939
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t110
+  text: My monstera arrived today with two leaves torn off. Order 4641.
+  type: damaged
+  order: 4641
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t111
+  text: Which courier do you use for your deliveries?
+  type: shipping
+  order: null
+  cover: none
+  answer_spans: null
+  kind: not_covered
+  source: v1 test
+  rules_version: 2
+- id: t112
+  text: How long after dispatch does an order take to reach Norwich?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Great Britain mainland: 2 to 3 working days after dispatch, £4.95, free on orders over £50.'
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t113
+  text: Can I pick up my plants from your warehouse to save on delivery?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Orders can be collected free of charge from our nursery in Frome, Somerset, Wednesday to Saturday, 10am to 4pm.
+  kind: two_types
+  source: v1 test
+  rules_version: 2
+- id: t114
+  text: I'd like a refund for the begonia I received today, it's covered in fungus. Order 4834.
+  type: damaged
+  order: 4834
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t115
+  text: Do you have a newsletter I can sign up to?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t116
+  text: Can you ship to Dublin?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: We deliver to the United Kingdom only.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t117
+  text: The plant arrived with its roots showing and the soil all over the box. It looks badly shaken. Order 4716.
+  type: damaged
+  order: 4716
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t118
+  text: Tracking number 3920 4417 8853 has shown no movement since Monday. Order 4637.
+  type: order
+  order: 4637
+  cover: none
+  answer_spans: null
+  kind: other_number
+  source: v1 test
+  rules_version: 2
+- id: t119
+  text: Hi, I placed order 4928 yesterday and I'd like to take the watering can off it.
+  type: order
+  order: 4928
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: An order can be changed or cancelled until it is dispatched.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t120
+  text: Hello, the dracaena I received yesterday drops leaves every time I touch it. Order 4609.
+  type: damaged
+  order: 4609
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: A few yellow leaves or some leaf drop in the first two weeks is usually the plant settling into a new home, not damage; its care guide says what is normal.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t121
+  text: If I return a pot that came with a hairline crack, will you cover the return postage? Order 4948.
+  type: returns
+  order: 4948
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: We pay the return postage, and we send a replacement or a full refund, whichever the customer prefers.
+    - doc: handbook
+      text: The customer pays the return postage unless the item arrived faulty.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t122
+  text: Where's my parcel? I ordered a week ago and nothing has arrived.
+  type: order
+  order: null
+  cover: none
+  answer_spans: null
+  kind: no_number
+  source: v1 test
+  rules_version: 2
+- id: t123
+  text: Do you have a garden centre I can visit?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Larkmoss is an online shop selling houseplants, pots and a few garden tools.
+    - doc: handbook
+      text: Orders can be collected free of charge from our nursery in Frome, Somerset, Wednesday to Saturday, 10am to 4pm.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t124
+  text: Your courier left my ferns on the doorstep in the frost overnight and they've gone black. Order 4897.
+  type: damaged
+  order: 4897
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t125
+  text: Do you accept returns on sale items? I bought a discounted pot last week and it doesn't fit. Order 4782.
+  type: returns
+  order: 4782
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Unused pots, tools and accessories can be returned within 14 days of delivery for a full refund.
+  kind: not_covered
+  source: v1 test
+  rules_version: 2
+- id: t126
+  text: Do you offer discounts on large orders for an office?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Businesses such as cafés, offices and hotels can apply for a trade account by email, with the business name and what they would like to order. Trade accounts get 15% off, with a minimum order of £250.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t127
+  text: My order 4613 arrived with 2 of the 3 plants damaged, leaves torn and stems bent. Delivered at 10am today.
+  type: damaged
+  order: 4613
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  kind: other_number
+  source: v1 test
+  rules_version: 2
+- id: t128
+  text: Do you sell seeds?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t129
+  text: My tracking for order 4648 hasn't updated in three days. Where is it?
+  type: order
+  order: 4648
+  cover: none
+  answer_spans: null
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t130
+  text: Can you confirm you've received my order 4915? I didn't get a confirmation email.
+  type: order
+  order: 4915
+  cover: none
+  answer_spans: null
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t131
+  text: My daughter bought me a set of pots from you, but I already have plenty. Can I return them for a refund? The order number on the slip is 4725.
+  type: returns
+  order: 4725
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Unused pots, tools and accessories can be returned within 14 days of delivery for a full refund.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t132
+  text: I ordered the small pot on Monday and it's already arrived. Can I swap it for the large? Order 4807.
+  type: returns
+  order: 4807
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: Once an order has been dispatched it cannot be changed; unused pots and tools can then be returned as in the Returns section.
+    - doc: handbook
+      text: Unused pots, tools and accessories can be returned within 14 days of delivery for a full refund.
+  kind: two_types
+  source: v1 test
+  rules_version: 2
+- id: t133
+  text: Do you deliver to the Isle of Wight? How much would it cost?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: We deliver to the United Kingdom only.
+  - - doc: handbook
+      text: 'Northern Ireland, the Scottish Highlands and the islands: 3 to 5 working days, £7.95.'
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t134
+  text: My pothos arrived yesterday and the leaves are yellow and soggy. Order 4826.
+  type: damaged
+  order: 4826
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t135
+  text: Can I order by phone instead of online?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: We do not take orders or payments by phone.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t136
+  text: The string of pearls arrived with most of the strands broken. Order 4624.
+  type: damaged
+  order: 4624
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t138
+  text: Do you do table plants for weddings?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t140
+  text: The aloe vera I received this afternoon is mushy at the base and smells. Order 4861.
+  type: damaged
+  order: 4861
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t141
+  text: The watering can I received has a dent in the side. Not a big deal but I'd rather have a refund. Order 4769.
+  type: returns
+  order: 4769
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: A pot, tool or accessory that arrives cracked, broken or not working can be returned within 14 days of delivery. Email us a photo of the fault with the order number. We pay the return postage, and we send a replacement or a full refund, whichever the customer prefers.
+    - doc: handbook
+      text: Unused pots, tools and accessories can be returned within 14 days of delivery for a full refund.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t142
+  text: Hi, I ordered a set of three terracotta pots and they're smaller than I expected. They're still in the box. Can I send them back for a refund? Order 4911.
+  type: returns
+  order: 4911
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Unused pots, tools and accessories can be returned within 14 days of delivery for a full refund.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t143
+  text: Do you take back empty plastic nursery pots for recycling?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: two_types
+  source: v1 test
+  rules_version: 2
+- id: t144
+  text: Do you deliver outside the UK at all?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: We deliver to the United Kingdom only.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t145
+  text: I got an email saying my order was dispatched, but the tracking link gives an error.
+  type: order
+  order: null
+  cover: none
+  answer_spans: null
+  kind: no_number
+  source: v1 test
+  rules_version: 2
+- id: t146
+  text: How long does delivery take to Cardiff?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Great Britain mainland: 2 to 3 working days after dispatch, £4.95, free on orders over £50.'
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t147
+  text: Can I add a pot to the order I placed an hour ago? Same address.
+  type: order
+  order: null
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: An order can be changed or cancelled until it is dispatched.
+  kind: no_number
+  source: v1 test
+  rules_version: 2
+- id: t148
+  text: The 40cm olive tree arrived snapped at the trunk. Order 4867.
+  type: damaged
+  order: 4867
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  kind: other_number
+  source: v1 test
+  rules_version: 2
+- id: t149
+  text: Are you hiring? I'd love to work with plants.
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t150
+  text: Can I pay with PayPal?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: We take Visa, Mastercard and American Express cards, Apple Pay, Google Pay and PayPal.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t151
+  text: Please cancel order 4870. I ordered the wrong plant.
+  type: order
+  order: 4870
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: An order can be changed or cancelled until it is dispatched.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t152
+  text: Hello, I'm sending a plant to my friend in Belfast as a gift. How much is delivery and how long will it take?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Northern Ireland, the Scottish Highlands and the islands: 3 to 5 working days, £7.95.'
+  - - doc: handbook
+      text: 'Northern Ireland, the Scottish Highlands and the islands: 3 to 5 working days, £7.95.'
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t153
+  text: I bought a peace lily in order four eight three three. Is it safe around my cat?
+  type: other
+  order: 4833
+  cover: all
+  answer_spans:
+  - - doc: care/peace-lily
+      text: The ASPCA Animal Poison Control Center lists the peace lily as toxic to dogs and cats.
+  kind: number_in_words
+  source: v1 test
+  rules_version: 2
+- id: t154
+  text: Can you deliver to Germany? I'd love one of your monsteras.
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: We deliver to the United Kingdom only.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t155
+  text: Hi, I placed order four nine zero three on Friday. On which days do you send plants out?
+  type: shipping
+  order: 4903
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Plants are dispatched Monday to Wednesday only, so they never wait in a depot over a weekend.
+  kind: number_in_words
+  source: v1 test
+  rules_version: 2
+- id: t156
+  text: Do you offer gift wrapping?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t157
+  text: My new pot arrived cracked and the plant in it has a broken stem. Order 4669.
+  type: damaged
+  order: 4669
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  - - doc: handbook
+      text: A pot, tool or accessory that arrives cracked, broken or not working can be returned within 14 days of delivery. Email us a photo of the fault with the order number. We pay the return postage, and we send a replacement or a full refund, whichever the customer prefers.
+  kind: two_types
+  source: v1 test
+  rules_version: 2
+- id: t160
+  text: I need to change the name on order 4890, it's a gift for my aunt.
+  type: order
+  order: 4890
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: An order can be changed or cancelled until it is dispatched.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t161
+  text: Is delivery free if I spend more than fifty pounds?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Great Britain mainland: 2 to 3 working days after dispatch, £4.95, free on orders over £50.'
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t162
+  text: Can I cancel the pot I ordered? It arrived this morning but I've changed my mind.
+  type: returns
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Unused pots, tools and accessories can be returned within 14 days of delivery for a full refund.
+    - doc: handbook
+      text: Once an order has been dispatched it cannot be changed; unused pots and tools can then be returned as in the Returns section.
+  kind: two_types
+  source: v1 test
+  rules_version: 2
+- id: t163
+  text: Can you recommend a plant for a dark bathroom?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/cast-iron-plant
+      text: Low light; it is one of the few plants that copes with a dim corner.
+    - doc: care/snake-plant
+      text: Anything from low light to bright sun.
+    - doc: care/parlour-palm
+      text: Low to medium, indirect light.
+    - doc: care/chinese-evergreen
+      text: Low to medium light.
+    - doc: care/peace-lily
+      text: Low to medium light; it flowers best in bright, indirect light.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t164
+  text: What's the delivery charge to Plymouth?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Great Britain mainland: 2 to 3 working days after dispatch, £4.95, free on orders over £50.'
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t166
+  text: Please hold order 4768 until next week, I'm away until Monday.
+  type: order
+  order: 4768
+  cover: none
+  answer_spans: null
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t167
+  text: Do you have a student discount?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t168
+  text: Do you offer next-day delivery? I need a plant by tomorrow.
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Great Britain mainland: 2 to 3 working days after dispatch, £4.95, free on orders over £50.'
+  kind: not_covered
+  source: v1 test
+  rules_version: 2
+- id: t169
+  text: What are your delivery charges for the Scottish Highlands?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Northern Ireland, the Scottish Highlands and the islands: 3 to 5 working days, £7.95.'
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t170
+  text: The self-watering pot leaks from the bottom reservoir. It arrived last week. I'd like my money back. Order 4705.
+  type: returns
+  order: 4705
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: A pot, tool or accessory that arrives cracked, broken or not working can be returned within 14 days of delivery. Email us a photo of the fault with the order number. We pay the return postage, and we send a replacement or a full refund, whichever the customer prefers.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t171
+  text: I'd like to return a £24 pot from my order, number 4706, delivered 11 days ago.
+  type: returns
+  order: 4706
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Unused pots, tools and accessories can be returned within 14 days of delivery for a full refund.
+  kind: other_number
+  source: v1 test
+  rules_version: 2
+- id: t172
+  text: I placed an order for a fern on Friday night and it still hasn't been sent. Is that normal?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Plants are dispatched Monday to Wednesday only, so they never wait in a depot over a weekend.
+  kind: two_types
+  source: v1 test
+  rules_version: 2
+- id: t173
+  text: How long will a pot take to reach York?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Great Britain mainland: 2 to 3 working days after dispatch, £4.95, free on orders over £50.'
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t174
+  text: How long do I have to return pots and tools?
+  type: returns
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Unused pots, tools and accessories can be returned within 14 days of delivery for a full refund.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t175
+  text: Order 4625 still hasn't come and I'm going away on Friday. Will it arrive before then, or should I change the address?
+  type: order
+  order: 4625
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: An order can be changed or cancelled until it is dispatched.
+    - doc: handbook
+      text: Once an order has been dispatched it cannot be changed; unused pots and tools can then be returned as in the Returns section.
+  kind: two_types
+  source: v1 test
+  rules_version: 2
+- id: t176
+  text: I'd like to cancel the snake plant from order 4908 but keep the pot.
+  type: order
+  order: 4908
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: An order can be changed or cancelled until it is dispatched.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t177
+  text: I have 15 plants in my flat. Do you offer a plant-sitting service while I'm away?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: other_number
+  source: v1 test
+  rules_version: 2
+- id: t178
+  text: The pruning saw I ordered has a chipped blade straight out of the packet. I'd like a replacement or a refund please. Order 4664.
+  type: returns
+  order: 4664
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: A pot, tool or accessory that arrives cracked, broken or not working can be returned within 14 days of delivery. Email us a photo of the fault with the order number. We pay the return postage, and we send a replacement or a full refund, whichever the customer prefers.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: t179
+  text: Can I add a handwritten note to a plant I'm sending to my gran?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Add a gift message at checkout: it is printed on a card in the parcel, free of charge, and no prices are included.'
+  kind: two_types
+  source: v1 test
+  rules_version: 2
+- id: t180
+  text: Please can you tell me how to return an unused soil scoop? Order 4937.
+  type: returns
+  order: 4937
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: To return something, email us with the order number and the item; we reply with the returns address.
+  kind: clear
+  source: v1 test
+  rules_version: 2
+- id: n001
+  text: Order 4503. I bought two glazed pots for our new flat, one is still boxed up and the colour clashes with the kitchen. Can I send the unused pot back for my money, and how do I go about it?
+  type: returns
+  order: 4503
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Unused pots, tools and accessories can be returned within 14 days of delivery for a full refund.
+  - - doc: handbook
+      text: To return something, email us with the order number and the item; we reply with the returns address.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n002
+  text: A healthy fern came as part of a bigger order but it doesn't suit my flat and I'd rather have the money. Can I post the fern back to you for a refund?
+  type: returns
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Live plants cannot be returned for a change of mind.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n003
+  text: Order 4519. I got my brother a set of little repotting tools but it turns out he already has one, and mine is untouched in its wrapping. If I send it back, do I have to pay for the postage myself?
+  type: returns
+  order: 4519
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: The customer pays the return postage unless the item arrived faulty.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n004
+  text: Order 4526. The metal watering can leaks at the join where the spout meets the body, and the first fill dribbled all over the windowsill. What do I do to get one that doesn't leak?
+  type: returns
+  order: 4526
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: A pot, tool or accessory that arrives cracked, broken or not working can be returned within 14 days of delivery. Email us a photo of the fault with the order number. We pay the return postage, and we send a replacement or a full refund, whichever the customer prefers.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n005
+  text: Order 4531. I unboxed a wooden plant stand a few days ago and one of the legs has split along the grain. Do I pay to send it back, and can I have my money back rather than another stand?
+  type: returns
+  order: 4531
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: We pay the return postage, and we send a replacement or a full refund, whichever the customer prefers.
+    - doc: handbook
+      text: The customer pays the return postage unless the item arrived faulty.
+  - - doc: handbook
+      text: We pay the return postage, and we send a replacement or a full refund, whichever the customer prefers.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n006
+  text: My clay pot came with a crack running down from the rim, and I've kept the box and the packing. It's order four five four two. What do you need from me to sort out the cracked pot?
+  type: returns
+  order: 4542
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Email us a photo of the fault with the order number.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n007
+  text: Order 4548. My big cheese plant arrived yesterday with two stems snapped clean off and compost all through the box. What happens now, and do I need to post the plant back to you?
+  type: damaged
+  order: 4548
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  - - doc: handbook
+      text: No need to send it back.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n008
+  text: Order 4738. I opened the parcel this morning and there are tiny flies and little white bugs crawling over the compost of my new prayer plant. Will you put this right, and what do you need me to send you?
+  type: damaged
+  order: 4738
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: We send a replacement or refund the plant, whichever the customer prefers.
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n009
+  text: Order 4741. My weeping fig was delivered nine days ago and drops a handful of leaves every day, and a couple have gone yellow. I'm worried it's dying. Is this normal, or did it arrive poorly and should I claim?
+  type: damaged
+  order: 4741
+  cover: all
+  answer_spans:
+  - - doc: care/weeping-fig
+      text: Leaf drop in the first two to three weeks in a new home is normal, and new leaves follow.
+    - doc: handbook
+      text: A few yellow leaves or some leaf drop in the first two weeks is usually the plant settling into a new home, not damage; its care guide says what is normal.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n010
+  text: Order 4749. The peace lily I bought three weeks ago has died, even though I watered it the way the leaflet said and kept it in the living room. Is there anything you can do, as it hasn't lasted a month?
+  type: other
+  order: 4749
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant dies within 30 days although it was looked after as its care guide says, email us a photo and we send one replacement.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n011
+  text: Order 4752. I put my new yucca out on the patio for the sunshine and it died a few weeks after it arrived. Will you replace it as it died so soon?
+  type: other
+  order: 4752
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: The guarantee does not cover plants kept outdoors, and it gives one replacement per plant.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n012
+  text: I've never managed to keep a fussy plant alive and I'm nervous about buying a calathea in case it gives up on me in the first few weeks. What happens if it dies soon after it arrives even though I look after it properly?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant dies within 30 days although it was looked after as its care guide says, email us a photo and we send one replacement.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n013
+  text: Order 4557. I sent back an unused concrete bowl last week and the post office tracking says it reached you on Monday. When should the money show up on my card?
+  type: returns
+  order: 4557
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Refunds go back to the card or account used to pay, within 5 working days of the return reaching us, or of our reply for a damaged plant.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n014
+  text: Both pots in order 4563 arrived in pieces so I'm sending the whole lot back. Will I get the delivery charge back as well as the price of the pots?
+  type: returns
+  order: 4563
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Delivery charges are refunded only when the whole order is returned because it arrived faulty or damaged.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n017
+  text: I want to order a couple of pots and a trowel set first thing on Friday before work. Would they still go out the same day?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Pots and tools are dispatched on any weekday. An order placed by 12 noon on a dispatch day leaves the same day.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n018
+  text: I'm in the Peak District and there's a cold snap forecast for next week, but I want to order a plant now. Will the frosty weather change when my plant is sent?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: In freezing weather we may hold plant orders for a few days and email to say so.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n019
+  text: I've just moved to Orkney and miss buying plants from you. Do you still deliver up here, and how much and how long does it take?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Northern Ireland, the Scottish Highlands and the islands: 3 to 5 working days, £7.95.'
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n021
+  text: My sister lives near Munich and loved your plants when she visited. Can you send a plant to my sister in Germany?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: We deliver to the United Kingdom only.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n022
+  text: I work long shifts in Bristol and I'm hardly ever home in the daytime when parcels come. What happens to my parcel if nobody is in when the driver calls?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Our courier leaves a parcel with a neighbour or in a safe place if nobody answers, and leaves a card saying where.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n023
+  text: I placed order 4571 this morning and have only just noticed it's going to my old flat in Swindon. Can you change the delivery address on my order before it goes?
+  type: order
+  order: 4571
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: An order can be changed or cancelled until it is dispatched.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n024
+  text: I ordered a tall yucca on Monday and my partner came home with one from the garden centre that same evening. Please cancel my order if it hasn't been sent yet.
+  type: order
+  order: null
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: An order can be changed or cancelled until it is dispatched.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n025
+  text: I'd like to give my nephew, a student in Durham, a voucher for your shop, but he's not one to spend things quickly. How long would he have to use it before it runs out?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: A gift card is valid for 24 months from the day it is bought and can be spent on anything in the shop except other gift cards.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n027
+  text: I'm planning to send an orchid to my mum in Bath for her birthday. Can I put a little note in with it, and will Mum see how much I paid?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Add a gift message at checkout: it is printed on a card in the parcel, free of charge, and no prices are included.'
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n028
+  text: I'm not comfortable typing my card details into websites. Can I ring you, place the order over the phone and pay that way?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: We do not take orders or payments by phone.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n029
+  text: I live a short drive from Frome and my mum would rather fetch a plant in person than have it posted. Can my mum pick it up herself, and on which days?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Orders can be collected free of charge from our nursery in Frome, Somerset, Wednesday to Saturday, 10am to 4pm.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n030
+  text: I run a little café in Ludlow and want about a dozen plants for the tables and windows. Do you do anything special for businesses, and is there a minimum spend?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Businesses such as cafés, offices and hotels can apply for a trade account by email, with the business name and what they would like to order.
+    - doc: handbook
+      text: Trade accounts get 15% off, with a minimum order of £250.
+  - - doc: handbook
+      text: Trade accounts get 15% off, with a minimum order of £250.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n033
+  text: I chose to collect my order from the nursery instead of delivery, but more than a week later there's no email to say it's ready. It's order four six zero two. Is my collection order still waiting for me, or has it gone back on the shelf?
+  type: order
+  order: 4602
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: We keep a collection order for 7 days.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n034
+  text: The driver's card says my parcel was left somewhere safe but I've searched the garden, the shed and asked both neighbours. It's order 46 15, can you find out where it was actually left?
+  type: order
+  order: 4615
+  cover: none
+  answer_spans: null
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n035
+  text: My puppy chewed a leaf off the peace lily and he's drooling a bit. Is this plant poisonous to dogs, and what should I do now?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/peace-lily
+      text: The ASPCA Animal Poison Control Center lists the peace lily as toxic to dogs and cats.
+  - - doc: care/peace-lily
+      text: If a pet has eaten any of this plant, call your vet.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n036
+  text: My two cats keep nibbling the long stripy leaves of the spider plant on the bookcase. Is it going to do them any harm?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/spider-plant
+      text: The ASPCA Animal Poison Control Center lists the spider plant as non-toxic to dogs and cats.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n038
+  text: Order 4760 here. The dog knocked my aloe vera off the windowsill and chewed a leaf, and I always thought aloe was good for you. Is aloe actually dangerous for dogs?
+  type: other
+  order: 4760
+  cover: all
+  answer_spans:
+  - - doc: care/aloe-vera
+      text: The ASPCA Animal Poison Control Center lists the aloe vera as toxic to dogs and cats.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n039
+  text: My terrier dug the cyclamen out of its pot and chewed the round knobbly root underneath. How worried should I be?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/cyclamen
+      text: Eating a large amount of the tuber, the bulb-like root, can cause heart rhythm problems, seizures and death.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n042
+  text: I'm thinking of a flowering kalanchoe as a birthday present for a friend who has two Labradors. Is it a safe plant to give to a home with dogs?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/kalanchoe
+      text: The ASPCA Animal Poison Control Center lists the kalanchoe as toxic to dogs and cats.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n043
+  text: Order 4629. My dog ate a leaf off the money tree and was sick once, and I chose that plant because I read it was pet-friendly. Is being sick expected, or have I got it wrong about it being safe?
+  type: other
+  order: 4629
+  cover: all
+  answer_spans:
+  - - doc: care/money-tree
+      text: The ASPCA Animal Poison Control Center lists the money tree as non-toxic to dogs and cats. The ASPCA notes that eating it may cause nausea, vomiting and loose stools.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n044
+  text: Order 4763. The cat has started chewing the tips of the tall snake plant by the radiator. Is that bad for her, and should I move the plant?
+  type: other
+  order: 4763
+  cover: all
+  answer_spans:
+  - - doc: care/snake-plant
+      text: The ASPCA Animal Poison Control Center lists the snake plant as toxic to dogs and cats.
+  - - doc: care/snake-plant
+      text: Keep it where pets cannot reach it.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n046
+  text: My spaniel ate a couple of the pink flowers that dropped off the Christmas cactus. Is that going to make him ill?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/christmas-cactus
+      text: The ASPCA Animal Poison Control Center lists the christmas cactus as non-toxic to dogs and cats.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n049
+  text: My young dog keeps digging in the begonia pot and pulling up bits of root. Is the begonia harmful to dogs, and is digging at it worse than eating the leaves?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/begonia
+      text: The ASPCA Animal Poison Control Center lists the begonia as toxic to dogs and cats.
+  - - doc: care/begonia
+      text: The part under the soil is the most toxic.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n051
+  text: The cat ate some of the pink-spotted plant on my desk and had a mild upset tummy afterwards. Is the polka dot plant poisonous to cats?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/polka-dot-plant
+      text: The ASPCA Animal Poison Control Center lists the polka dot plant as non-toxic to dogs and cats.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n052
+  text: Order 4771. I've got a new puppy that chews everything, and a big cheese plant with holey leaves in the lounge. Is the Swiss cheese plant dangerous for a puppy?
+  type: other
+  order: 4771
+  cover: all
+  answer_spans:
+  - - doc: care/swiss-cheese-plant
+      text: The ASPCA Animal Poison Control Center lists the swiss cheese plant as toxic to dogs and cats.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n053
+  text: My hallway gets hardly any daylight, just a small pane of glass over the front door. Will a snake plant cope out there?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/snake-plant
+      text: Anything from low light to bright sun.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n057
+  text: Order 4778. I put my new calathea on the sunniest windowsill to help it settle and now the leaves look washed out and are curling. What am I doing wrong with it?
+  type: other
+  order: 4778
+  cover: all
+  answer_spans:
+  - - doc: care/calathea
+      text: Direct sun fades and curls the leaves.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n058
+  text: My Christmas cactus spent the summer on a south-facing sill and now its segments look scorched and reddish. Is it too much sun for it, and where should it go?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/christmas-cactus
+      text: It is a forest cactus and burns in direct summer sun.
+  - - doc: care/christmas-cactus
+      text: Bright, indirect light.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n060
+  text: My African violet flowered when it arrived, but it's sat on a shelf across the room for months and not one new flower. Why won't it flower again?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/african-violet
+      text: 'No flowers: not enough light.'
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n062
+  text: Order 4786. I came back from a weekend away to find my peace lily collapsed flat over the side of its pot, as if it had fainted. Is it dead, or can it come back?
+  type: other
+  order: 4786
+  cover: all
+  answer_spans:
+  - - doc: care/peace-lily
+      text: It droops dramatically when thirsty and recovers within hours of a drink.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n064
+  text: We live in Hertfordshire and the water furs up the kettle in no time. I've just bought my first calathea (order 4790), is our hard tap water all right for it?
+  type: other
+  order: 4790
+  cover: all
+  answer_spans:
+  - - doc: care/calathea
+      text: Keep the compost evenly moist with rainwater or filtered water; it is sensitive to the minerals in tap water.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n065
+  text: I water my African violet over the top from a jug and now there are pale blotches on the furry leaves. What is causing the spots, and how should I water it?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/african-violet
+      text: Cold water on the leaves leaves pale spots.
+  - - doc: care/african-violet
+      text: Water from below with water at room temperature.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n066
+  text: I've got a new cyclamen on the kitchen table and never had one before. Where do I pour the water, on the top, round the edge, or somewhere else?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/cyclamen
+      text: Water from below, into the saucer, and never onto the tuber.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n067
+  text: My mosaic vase has a sort of cup in the middle of the leaves and I'm not sure whether water should sit in it. Am I meant to pour water into the middle, or just into the soil?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/mosaic-vase
+      text: Keep a little water in the cup at the centre of the leaves and change it every week or two; keep the compost just moist.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n068
+  text: I've bought a ponytail palm with a fat swollen trunk and I'm bound to forget to water it. How often does it need a drink?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/ponytail-palm
+      text: Water when the compost is completely dry; its swollen trunk stores water.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n069
+  text: I was given a staghorn fern fixed on a piece of wood for the wall, with no pot at all. How on earth do I water it?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/staghorn-fern
+      text: Soak the root ball once a week in summer, every two to three weeks in winter, and let it drain.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n071
+  text: Order 4793. My cheese plant keeps putting out new leaves but none of them has the holes I bought it for. Why are the new leaves coming out without holes?
+  type: other
+  order: 4793
+  cover: all
+  answer_spans:
+  - - doc: care/swiss-cheese-plant
+      text: 'Leaves without holes: too little light.'
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n072
+  text: I noticed late last night that all the leaves on my prayer plant had folded upright, and by morning they were flat again. Is something wrong with my calathea?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/calathea
+      text: The leaves fold up at night, which is normal.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n074
+  text: There's fine, cobwebby stuff between the leaves of my ivy and the leaves look speckled. The flat is warm and dry. What is it and how do I get rid of it?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/english-ivy
+      text: 'Fine webbing and speckled leaves: spider mites, which love warm, dry rooms.'
+  - - doc: care/english-ivy
+      text: Rinse the leaves and mist often.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n076
+  text: The flat, round fronds at the back of my staghorn fern have gone brown and papery and I'd like to tidy them off. Should I pull the brown bits off?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/staghorn-fern
+      text: 'Brown shield fronds at the base are normal: they protect the roots. Do not remove them.'
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n077
+  text: The newest leaves on my arrowhead vine are coming out a different shape, split into fingers, nothing like the arrows it had. Is it a different plant, or is something wrong?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/arrowhead-vine
+      text: The leaves change shape as the plant ages, from arrow-shaped to lobed.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n080
+  text: I want to use the clay pots on the patio for herbs and leave them out through the winter in Yorkshire. Will the terracotta pots survive the winter outside?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/terracotta-pots
+      text: 'Frost-resistant but not frost-proof: bring them indoors in winter.'
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n081
+  text: I fancy a macramé hanger for the bay window but I'm worried about a heavy pot crashing down. How much weight will it hold, and does it come with something to hang it from?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/hanging-planter
+      text: Cotton cord, 90 cm long, holds a pot up to 15 cm across and 2 kg in weight.
+  - - doc: products/hanging-planter
+      text: Hang it from a ceiling hook fixed into a joist; the hook is not included.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n082
+  text: Order 4808. There are pale rings on the top of my new oak plant stand where water ran out of the pot. How do I stop it getting marked?
+  type: other
+  order: 4808
+  cover: all
+  answer_spans:
+  - - doc: products/plant-stand
+      text: 'Stand the pot in a saucer: standing water marks oak.'
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n083
+  text: I bought the glass spray bottle and I'm going round misting everything, including my furry-leaved violets. Is it all right to mist the African violets too?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/plant-mister
+      text: Not for plants with furry leaves, such as African violets.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n084
+  text: Order 4812. The dial on my new soil probe shows 2 in the cactus pot and 2 in the fern pot. Does that mean both need watering now?
+  type: other
+  order: 4812
+  cover: all
+  answer_spans:
+  - - doc: products/moisture-meter
+      text: Most houseplants want watering at 3 or 4; succulents at 1.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n086
+  text: It's December and my plants look a bit tired, so I'm thinking of giving them some of your plant food. Should I feed them now to perk them up?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/liquid-feed
+      text: Do not feed in winter, or a plant that is dry or newly repotted.
+    - doc: products/liquid-feed
+      text: Add 5 ml to 1 litre of water, every two weeks from March to September.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n087
+  text: I need to cut back a woody yucca stem about as thick as a broom handle. Will your pruning shears cut through something that thick?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/pruning-shears
+      text: For stems up to 1.5 cm thick.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n088
+  text: My gardening gloves are caked in compost after a big repotting session. Can I put them in the washing machine?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/gardening-gloves
+      text: Machine washable at 30°C.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n089
+  text: Order 4816. I've spotted little brown rust marks inside the steel watering can, and I tend to leave it half full on the windowsill. How do I stop it rusting?
+  type: other
+  order: 4816
+  cover: all
+  answer_spans:
+  - - doc: products/watering-can
+      text: Empty it between uses so it does not rust inside.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n090
+  text: I keep my spider plant in one of your woven seagrass baskets and I've been pouring water straight into it. It's order four eight one nine. Is that the right way to water a plant in the basket?
+  type: other
+  order: 4819
+  cover: all
+  answer_spans:
+  - - doc: products/basket-cover
+      text: Lift the plant out to water it and let it drain before putting it back.
+  kind: own_words
+  source: v2 new
+  rules_version: 2
+- id: n093
+  text: Order 4633. I bought an LM-TC15 to repot a small cactus and a friend says plastic would be better. Is the LM-TC15 actually a good choice for a cactus?
+  type: other
+  order: 4633
+  cover: all
+  answer_spans:
+  - - doc: products/terracotta-pots
+      text: 'Clay breathes, so compost dries faster than in plastic or glazed pots: good for succulents and cacti, and for anyone who tends to overwater.'
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n094
+  text: Order 4823. The LM-HP01 hanger has arrived but I can't see anything in the packet to hang it from. Should the LM-HP01 have come with a hook, or do I need to get one?
+  type: other
+  order: 4823
+  cover: all
+  answer_spans:
+  - - doc: products/hanging-planter
+      text: Hang it from a ceiling hook fixed into a joist; the hook is not included.
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n095
+  text: My dog sometimes laps from the watering can, and I've started mixing in the LM-LF01 plant food. Is the LM-LF01 harmful if the dog drinks some?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/liquid-feed
+      text: Keep it out of reach of children and pets. If swallowed, seek medical advice and show the label.
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n096
+  text: I'm thinking of getting the LM-MM01 for my mum, who hates changing batteries in anything. Does the LM-MM01 need batteries?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/moisture-meter
+      text: No batteries needed; a 20 cm probe.
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n097
+  text: I ordered the LM-MP90 pole yesterday (order 4641) and have now measured my ceiling, so the shorter LM-MP60 would suit better. If my order hasn't gone yet, can you swap the LM-MP90 for the shorter one?
+  type: order
+  order: 4641
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: An order can be changed or cancelled until it is dispatched.
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n098
+  text: I've got two LM-MP60 poles and my cheese plant has outgrown one of them. Can two LM-MP60 poles be joined into one taller pole?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/moss-pole
+      text: Coir over a bamboo core; two can be joined with the connector supplied.
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n099
+  text: I want to repot my orchid into LM-OB05 and I'd like to know when I'll have to do it all over again. Is LM-OB05 right for a moth orchid, and how long before it needs replacing?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/orchid-bark
+      text: For moth orchids and other orchids that grow on trees.
+  - - doc: products/orchid-bark
+      text: Repot every two years, when the bark breaks down.
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n102
+  text: I've got a toddler who grabs anything plastic and I'm weighing up the LM-PM01 spray bottle for my ferns. Is the LM-PM01 glass or plastic, and when in the day is best to use it?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/plant-mister
+      text: Amber glass, 300 ml, with a brass pump top that gives a fine mist.
+  - - doc: products/plant-mister
+      text: Mist in the morning so the leaves dry by night.
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n103
+  text: I've got a large clay pot holding a yucca and I want to lift it off the floor on the taller stand, the LM-ST50. How big a pot will the LM-ST50 take?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/plant-stand
+      text: Oiled oak, takes a pot up to 24 cm across.
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n104
+  text: I've got a covered balcony in Brighton and would like the LM-ST30 out there for a herb pot. Can the LM-ST30 go outside on a balcony?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/plant-stand
+      text: Indoors only.
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n106
+  text: I'd like to stand a pot on an LM-TS19 on my grandmother's oak sideboard. Will water come through the LM-TS19 and mark the wood?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/saucers
+      text: 'Unglazed terracotta lets a little water through: stand it on a mat on wooden furniture.'
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n107
+  text: Order 4834. I've bought an LM-SB21 and I'm about to tip compost straight into it and plant a palm. Can I plant directly into the LM-SB21?
+  type: other
+  order: 4834
+  cover: all
+  answer_spans:
+  - - doc: products/basket-cover
+      text: 'A cover, not a pot: keep the plant in its nursery pot inside it.'
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n108
+  text: I planted some succulents in an LM-CB20 for my front step in Harrogate, where the winters are hard. Can the LM-CB20 stay outside all winter without cracking?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/concrete-bowl
+      text: Indoors or outdoors; frost-proof.
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n110
+  text: I've a windowsill full of cuttings to pot up and I'm looking at LM-NP12. How many pots come in LM-NP12, and do they have holes in the bottom?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/nursery-pots
+      text: Packs of ten in 9 cm (LM-NP09, £3.00) or 12 cm (LM-NP12, £4.00).
+  - - doc: products/nursery-pots
+      text: Black, recycled plastic, with drainage holes.
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n111
+  text: I saw a Spathiphyllum on your site and we've got a young cat who chews leaves. Is a Spathiphyllum safe to keep with my cat?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/peace-lily
+      text: The ASPCA Animal Poison Control Center lists the peace lily as toxic to dogs and cats.
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n112
+  text: The label on my plant only says Epipremnum aureum and I've no idea how much to water it. How often should I water my Epipremnum aureum?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/devils-ivy
+      text: Water when the top few centimetres of compost are dry, about once a week in summer.
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n113
+  text: Order 4838. My Chlorophytum comosum has sent out long stems with little plantlets dangling from the ends. What do I do with the babies on my Chlorophytum comosum?
+  type: other
+  order: 4838
+  cover: all
+  answer_spans:
+  - - doc: care/spider-plant
+      text: Babies on long stems can be potted up to make new plants.
+    - doc: products/nursery-pots
+      text: For potting up cuttings and spider plant babies, or to keep a plant in inside a decorative pot.
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n115
+  text: I moved my Ficus benjamina from the hall to the lounge and within a week the floor was covered in leaves. Why has my Ficus benjamina dropped so many leaves, and will it recover?
+  type: other
+  order: null
+  cover: part
+  answer_spans:
+  - - doc: care/weeping-fig
+      text: 'Sudden leaf drop: a move, a draught or a change of light.'
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n116
+  text: Order 4841. The leaves right in the middle of my Saintpaulia are going soft and rotten. What is causing the rot in the centre of my Saintpaulia?
+  type: other
+  order: 4841
+  cover: all
+  answer_spans:
+  - - doc: care/african-violet
+      text: 'Rotting leaves at the centre: water in the crown.'
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n117
+  text: I've bought a Dionaea muscipula and I've a bottle of general plant food in the cupboard. Can I give my Dionaea muscipula some plant food?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/venus-flytrap
+      text: Never feed it fertiliser.
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n118
+  text: The label at the garden centre says Crassula ovata and I wondered if that's the same as your jade plant. Is Crassula ovata your jade plant, and is it safe with dogs? We have one.
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/jade-plant
+      text: Also sold under the name Crassula ovata.
+  - - doc: care/jade-plant
+      text: The ASPCA Animal Poison Control Center lists the jade plant as toxic to dogs and cats.
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n119
+  text: Order 4845 here. My Pachira aquatica with the plaited trunk sits in a saucer that's usually full of water. Is it all right to leave my Pachira aquatica standing in water?
+  type: other
+  order: 4845
+  cover: all
+  answer_spans:
+  - - doc: care/money-tree
+      text: Never leave it standing in water.
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n122
+  text: Order 4849. I moved my Schlumbergera to a better spot just as it was covered in buds and now they're falling off. Why is my Schlumbergera dropping its buds?
+  type: other
+  order: 4849
+  cover: all
+  answer_spans:
+  - - doc: care/christmas-cactus
+      text: 'Buds dropping: a move or a draught while in bud.'
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n124
+  text: The bottom of the trunk on my Beaucarnea recurvata feels squashy when I press it. Is a soft trunk on a Beaucarnea recurvata a bad sign?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/ponytail-palm
+      text: 'Soft trunk: rot from overwatering.'
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n126
+  text: I like your shiny coloured pots and need a 19 cm one for a plant in the hall. Do the glazed pots come in 19 cm, and in which colours?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/glazed-ceramic-pots
+      text: 'Three sizes: 12 cm (LM-GC12, £9.00), 15 cm (LM-GC15, £12.00) and 19 cm (LM-GC19, £16.00), each in sage, cream and ink blue.'
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n127
+  text: Order 4853. I bought the biggest clay pot, the 24 cm one, and forgot to add something to catch the water. Do you make a terracotta saucer to fit a 24 cm pot?
+  type: other
+  order: 4853
+  cover: all
+  answer_spans:
+  - - doc: products/saucers
+      text: 'To fit our terracotta pots: 12 cm (LM-TS12, £2.00), 15 cm (LM-TS15, £2.50), 19 cm (LM-TS19, £3.50) and 24 cm (LM-TS24, £4.50).'
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n128
+  text: I've got a devil's ivy in a 15 cm pot and want to hang it in the macramé hanger by the window. Will a 15 cm pot fit in the macramé hanger?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/hanging-planter
+      text: Cotton cord, 90 cm long, holds a pot up to 15 cm across and 2 kg in weight.
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n129
+  text: My yucca came in an ugly black plastic pot, 21 cm across, and I'd like to hide it in something woven. Do you have a basket that will take a 21 cm pot? Order 4856.
+  type: other
+  order: 4856
+  cover: all
+  answer_spans:
+  - - doc: products/basket-cover
+      text: 'Two sizes: for a 15 cm pot (LM-SB15, £11.00) and for a 21 cm pot (LM-SB21, £16.00).'
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n130
+  text: I've taken a pile of cuttings from a friend's aluminium plant and want small 9 cm pots to root them in. Do you sell 9 cm pots, and how many come together?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/nursery-pots
+      text: Packs of ten in 9 cm (LM-NP09, £3.00) or 12 cm (LM-NP12, £4.00).
+    - doc: products/terracotta-pots
+      text: 'Five sizes, measured across the top: 9 cm (LM-TC09, £3.50), 12 cm (LM-TC12, £4.50), 15 cm (LM-TC15, £6.00), 19 cm (LM-TC19, £8.50) and 24 cm (LM-TC24, £12.00).'
+  - - doc: products/nursery-pots
+      text: Packs of ten in 9 cm (LM-NP09, £3.00) or 12 cm (LM-NP12, £4.00).
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n131
+  text: My cheese plant is getting enormous and I want a 30 cm clay pot to move it into. Do you sell a 30 cm terracotta pot?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/terracotta-pots
+      text: 'Five sizes, measured across the top: 9 cm (LM-TC09, £3.50), 12 cm (LM-TC12, £4.50), 15 cm (LM-TC15, £6.00), 19 cm (LM-TC19, £8.50) and 24 cm (LM-TC24, £12.00).'
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n132
+  text: My dragon tree is still in the 17 cm pot it came in and I'd like to put it up on a wooden stand. Will the plant stand take a 17 cm pot?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/plant-stand
+      text: Oiled oak, takes a pot up to 24 cm across.
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n133
+  text: I bought a cyclamen in a 12 cm pot and want something underneath so I can water it from below. Which saucer fits a 12 cm pot?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/saucers
+      text: 'To fit our terracotta pots: 12 cm (LM-TS12, £2.00), 15 cm (LM-TS15, £2.50), 19 cm (LM-TS19, £3.50) and 24 cm (LM-TS24, £4.50).'
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n134
+  text: Order 4860. I'm planning a little desert garden in the 20 cm concrete bowl and I'm worried about water collecting at the bottom. Does the 20 cm bowl drain, and how deep is it?
+  type: other
+  order: 4860
+  cover: all
+  answer_spans:
+  - - doc: products/concrete-bowl
+      text: 20 cm across and 8 cm deep, with a drainage hole.
+  kind: exact_term
+  source: v2 new
+  rules_version: 2
+- id: n136
+  text: I'm repotting my ponytail palm for the first time. Which of your composts should I use, and how often should I water it afterwards?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/cactus-compost
+      text: For cacti, succulents, aloes and haworthias, and the ponytail palm.
+  - - doc: care/ponytail-palm
+      text: Water when the compost is completely dry; its swollen trunk stores water.
+  kind: two_passages
+  source: v2 new
+  rules_version: 2
+- id: n137
+  text: I placed order 4864 for a plant on Thursday afternoon, to be delivered in Cardiff. Which day will it leave you, and how many days after that should it reach me?
+  type: shipping
+  order: 4864
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Plants are dispatched Monday to Wednesday only, so they never wait in a depot over a weekend.
+  - - doc: handbook
+      text: 'Great Britain mainland: 2 to 3 working days after dispatch, £4.95, free on orders over £50.'
+  kind: two_passages
+  source: v2 new
+  rules_version: 2
+- id: n138
+  text: I want a heartleaf philodendron to climb up something in a shady corner of the study, rather than trail. Will it be happy in a shady spot, and is there something you sell for it to climb?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/heartleaf-philodendron
+      text: It copes with shade better than most trailing plants.
+  - - doc: products/moss-pole
+      text: For climbing plants with aerial roots, such as the Swiss cheese plant and philodendrons.
+  kind: two_passages
+  source: v2 new
+  rules_version: 2
+- id: n139
+  text: I fancy a peace lily in one of your pots with a water tank, but I live with a cat who chews things. Is the peace lily safe with my cat, and would it do well in a self-watering pot?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/peace-lily
+      text: The ASPCA Animal Poison Control Center lists the peace lily as toxic to dogs and cats.
+  - - doc: products/self-watering-pot
+      text: Good for plants that like steady moisture, such as peace lilies, calatheas and ferns.
+  kind: two_passages
+  source: v2 new
+  rules_version: 2
+- id: n141
+  text: I want to send a plant to an old school friend in Belfast as a surprise. What will delivery to Belfast cost and how long will it take, and will my friend see the price?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Northern Ireland, the Scottish Highlands and the islands: 3 to 5 working days, £7.95.'
+  - - doc: handbook
+      text: 'Northern Ireland, the Scottish Highlands and the islands: 3 to 5 working days, £7.95.'
+  - - doc: handbook
+      text: 'Add a gift message at checkout: it is printed on a card in the parcel, free of charge, and no prices are included.'
+  kind: two_passages
+  source: v2 new
+  rules_version: 2
+- id: n142
+  text: Order 4652. I've got an unused pot I no longer need and I want to plan my budget around the refund. Can I still send it back, and how soon after you get it will I see my money?
+  type: returns
+  order: 4652
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Unused pots, tools and accessories can be returned within 14 days of delivery for a full refund.
+  - - doc: handbook
+      text: Refunds go back to the card or account used to pay, within 5 working days of the return reaching us, or of our reply for a damaged plant.
+  kind: two_passages
+  source: v2 new
+  rules_version: 2
+- id: n144
+  text: Order 4867. The leaf edges on my calathea have gone crispy and brown and I'm wondering about buying the glass spray bottle. Why are the edges going crispy, and would misting with your sprayer help?
+  type: other
+  order: 4867
+  cover: all
+  answer_spans:
+  - - doc: care/calathea
+      text: 'Crispy brown edges: dry air or hard water.'
+  - - doc: products/plant-mister
+      text: For plants that like humid air, such as ferns, calatheas and air plants.
+  kind: two_passages
+  source: v2 new
+  rules_version: 2
+- id: n145
+  text: I'd like a Boston fern for the bathroom windowsill but I'm away a lot for work. Is the bathroom a good place for it, and would a self-watering pot keep it going while I'm away?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/boston-fern
+      text: Bright, indirect light; a bathroom with a window suits it well.
+  - - doc: products/self-watering-pot
+      text: Good for plants that like steady moisture, such as peace lilies, calatheas and ferns.
+  - - doc: products/self-watering-pot
+      text: A reservoir in the base holds up to two weeks of water for a medium plant; a wick draws it up into the compost.
+  kind: two_passages
+  source: v2 new
+  rules_version: 2
+- id: n146
+  text: I live near Frome and would rather collect than have a plant posted, and I only use PayPal. When can I collect from you, and can I pay with PayPal?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Orders can be collected free of charge from our nursery in Frome, Somerset, Wednesday to Saturday, 10am to 4pm.
+  - - doc: handbook
+      text: We take Visa, Mastercard and American Express cards, Apple Pay, Google Pay and PayPal.
+  kind: two_passages
+  source: v2 new
+  rules_version: 2
+- id: n147
+  text: I placed order 4663 earlier today and just realised I forgot a saucer. Can you add a saucer to my order before it goes, and would that tip it over the amount for free postage?
+  type: order
+  order: 4663
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: An order can be changed or cancelled until it is dispatched.
+  - - doc: handbook
+      text: 'Great Britain mainland: 2 to 3 working days after dispatch, £4.95, free on orders over £50.'
+  kind: two_passages
+  source: v2 new
+  rules_version: 2
+- id: n149
+  text: I want to plant a zebra haworthia and a small aloe together in one shallow container for the coffee table. Which of your bowls or pots suits a group of succulents, and what should I fill it with?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/concrete-bowl
+      text: Made for a group of succulents or cacti.
+  - - doc: products/cactus-compost
+      text: For cacti, succulents, aloes and haworthias, and the ponytail palm.
+    - doc: care/zebra-haworthia
+      text: Use cactus compost.
+    - doc: care/aloe-vera
+      text: Use cactus compost.
+  kind: two_passages
+  source: v2 new
+  rules_version: 2
+- id: n150
+  text: I live in Cornwall and I'm thinking of ordering a couple of pots on Friday after lunch. When would they be sent, and how long until they reach me?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Pots and tools are dispatched on any weekday. An order placed by 12 noon on a dispatch day leaves the same day.
+  - - doc: handbook
+      text: 'Great Britain mainland: 2 to 3 working days after dispatch, £4.95, free on orders over £50.'
+  kind: two_passages
+  source: v2 new
+  rules_version: 2
+- id: n151
+  text: I want a devil's ivy in the macramé hanger, partly to keep it away from my cat, who climbs. Is devil's ivy dangerous to cats, and how do I stop water dripping through the hanger?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/devils-ivy
+      text: The ASPCA Animal Poison Control Center lists the devil's ivy as toxic to dogs and cats.
+  - - doc: products/hanging-planter
+      text: Use a pot with a saucer inside so water does not drip through the cord.
+  kind: two_passages
+  source: v2 new
+  rules_version: 2
+- id: n152
+  text: Order 4875. I keep my Venus flytrap in a clay saucer on a wooden windowsill and the wood underneath is getting damp. What water should the flytrap stand in, and why is the saucer making the wood wet?
+  type: other
+  order: 4875
+  cover: all
+  answer_spans:
+  - - doc: care/venus-flytrap
+      text: Stand the pot in a saucer of rainwater or distilled water and keep it wet.
+  - - doc: products/saucers
+      text: 'Unglazed terracotta lets a little water through: stand it on a mat on wooden furniture.'
+  kind: two_passages
+  source: v2 new
+  rules_version: 2
+- id: n156
+  text: I repotted all my plants into your leafy-plant compost last weekend and I have the liquid food ready. Should I start feeding them now, and is there anything in the new compost already?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/liquid-feed
+      text: Do not feed in winter, or a plant that is dry or newly repotted.
+  - - doc: products/houseplant-compost
+      text: Coir, composted bark, perlite and a slow-release feed that lasts about six weeks.
+  kind: two_passages
+  source: v2 new
+  rules_version: 2
+- id: n157
+  text: I need to cut back an overgrown weeping fig and I've heard the sap can irritate the skin. Which of your tools is right for the stems, and what should I wear on my hands?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/pruning-shears
+      text: For stems up to 1.5 cm thick.
+  - - doc: products/gardening-gloves
+      text: For repotting and for handling plants whose sap irritates the skin, such as the weeping fig, dumb cane and euphorbias.
+  kind: two_passages
+  source: v2 new
+  rules_version: 2
+- id: n158
+  text: Order 4878, my dragon tree and my spider plant both have brown tips on their leaves. Why are both going brown at the ends, and is it the same reason?
+  type: other
+  order: 4878
+  cover: all
+  answer_spans:
+  - - doc: care/dragon-tree
+      text: 'Brown leaf tips: tap water or dry air.'
+  - - doc: care/spider-plant
+      text: 'Brown leaf tips: tap water or dry air.'
+  kind: two_passages
+  source: v2 new
+  rules_version: 2
+- id: n159
+  text: Order 4674. A shiny glazed pot arrived with a chip and a hairline crack along the bottom. Who pays to send it back, and how long until my money comes back?
+  type: returns
+  order: 4674
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: We pay the return postage, and we send a replacement or a full refund, whichever the customer prefers.
+    - doc: handbook
+      text: The customer pays the return postage unless the item arrived faulty.
+  - - doc: handbook
+      text: Refunds go back to the card or account used to pay, within 5 working days of the return reaching us, or of our reply for a damaged plant.
+  kind: two_passages
+  source: v2 new
+  rules_version: 2
+- id: n160
+  text: I've changed my mind about the order I placed last night, number 4681. Please cancel it before anything is posted, and how long will the refund take?
+  type: order
+  order: 4681
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: An order can be changed or cancelled until it is dispatched.
+  kind: two_passages
+  source: v2 new
+  rules_version: 2
+- id: n161
+  text: I live on Shetland and want to order a plant in January when it's often icy. Will the cold hold my plant up, and how long does delivery to Shetland take?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: In freezing weather we may hold plant orders for a few days and email to say so.
+  - - doc: handbook
+      text: 'Northern Ireland, the Scottish Highlands and the islands: 3 to 5 working days, £7.95.'
+  kind: two_passages
+  source: v2 new
+  rules_version: 2
+- id: n162
+  text: Order 4882. I bought a Christmas cactus for my gran, whose dog sniffs at everything, and since it arrived it's been dropping buds. Why is it losing its buds, and is it safe with Gran's dog?
+  type: damaged
+  order: 4882
+  cover: all
+  answer_spans:
+  - *id001
+  - - doc: care/christmas-cactus
+      text: 'Buds dropping: a move or a draught while in bud.'
+  - - doc: care/christmas-cactus
+      text: The ASPCA Animal Poison Control Center lists the christmas cactus as non-toxic to dogs and cats.
+  kind: two_passages
+  source: v2 new
+  rules_version: 2
+- id: n164
+  text: The aloe on my desk has thin, pale leaves that lean towards the window and it has outgrown its pot. Why does it look so stretched, and which compost should I repot it into?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/aloe-vera
+      text: 'Thin, pale, stretched leaves: not enough light.'
+  - - doc: care/aloe-vera
+      text: Use cactus compost.
+    - doc: products/cactus-compost
+      text: For cacti, succulents, aloes and haworthias, and the ponytail palm.
+  kind: two_passages
+  source: v2 new
+  rules_version: 2
+- id: n166
+  text: I'd love to grow my own houseplants from scratch with the children over the Easter holidays. Do you sell seeds?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: not_covered
+  source: v2 new
+  rules_version: 2
+- id: n167
+  text: I'm organising a wedding reception in a barn near Bath and want lots of greenery just for the day. Could we hire plants from you for the weekend and give them back afterwards?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: not_covered
+  source: v2 new
+  rules_version: 2
+- id: n169
+  text: I've wanted a fiddle-leaf fig for years since seeing one in a magazine. Do you sell fiddle-leaf figs?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: not_covered
+  source: v2 new
+  rules_version: 2
+- id: n172
+  text: I recently finished a horticulture course and live near Frome. Are you taking on any staff at the nursery?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: not_covered
+  source: v2 new
+  rules_version: 2
+- id: n173
+  text: I found a money-off code in a gardening magazine but your website says it isn't valid. Why won't my discount code work at checkout?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: not_covered
+  source: v2 new
+  rules_version: 2
+- id: n175
+  text: I bought plants for my dental practice's waiting room (order 4688) and my accountant needs proper paperwork showing the VAT. Can you send me a VAT invoice for my order?
+  type: order
+  order: 4688
+  cover: none
+  answer_spans: null
+  kind: not_covered
+  source: v2 new
+  rules_version: 2
+- id: n176
+  text: Order 4693. I ordered two pots and a moisture meter but only a box with the pots has turned up and the meter is nowhere. Is the rest coming separately, or has it been left out?
+  type: order
+  order: 4693
+  cover: none
+  answer_spans: null
+  kind: not_covered
+  source: v2 new
+  rules_version: 2
+- id: n178
+  text: I have a house rabbit that roams the living room and nibbles anything at floor level. Is the Christmas cactus safe for my rabbit?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: not_covered
+  source: v2 new
+  rules_version: 2
+- id: n179
+  text: My toddler puts everything in his mouth and there's a peace lily on a low table. Is the peace lily dangerous for a small child if he chews a leaf?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: not_covered
+  source: v2 new
+  rules_version: 2
+- id: n180
+  text: I bought a £50 e-voucher yesterday by mistake, meaning to buy the £25 one, and nobody has used it yet. Can I cancel the voucher and have my money back on my card?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: not_covered
+  source: v2 new
+  rules_version: 2
+- id: n181
+  text: I manage a small hotel in the Lake District and we're thinking of a business account with you. Our finance office pays suppliers monthly, so if we open a trade account, can we pay by invoice at the end of the month?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Payment is taken when the order is placed.
+  kind: not_covered
+  source: v2 new
+  rules_version: 2
+- id: n184
+  text: Order 4889. I use the clay saucers under my pots on the patio in Northumberland. Can the terracotta saucers be left outside over winter?
+  type: other
+  order: 4889
+  cover: all
+  answer_spans:
+  - - doc: products/terracotta-pots
+      text: 'Frost-resistant but not frost-proof: bring them indoors in winter.'
+  kind: not_covered
+  source: v2 new
+  rules_version: 2
+- id: n185
+  text: I'm buying the macramé hanger and have nothing to hang it from yet. Do you sell a ceiling hook I could add to my order?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: not_covered
+  source: v2 new
+  rules_version: 2
+- id: n186
+  text: I've had my peace lily a couple of years and the roots are poking out of the bottom. How often should a peace lily be repotted, and into what size pot?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: not_covered
+  source: v2 new
+  rules_version: 2
+- id: n187
+  text: I'm on holiday in Somerset next month and would love to look round the nursery and choose a plant on the spot. Can I just turn up at Frome, browse and buy, without ordering online first?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: not_covered
+  source: v2 new
+  rules_version: 2
+- id: n188
+  text: I've got the soil probe and an orchid growing in chunky bark. Will the moisture meter give a sensible reading in orchid bark?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: not_covered
+  source: v2 new
+  rules_version: 2
+- id: n190
+  text: My son is serving overseas and gets his post through a forces address. Can you deliver pots to a forces postal address?
+  type: shipping
+  order: null
+  cover: none
+  answer_spans: null
+  kind: not_covered
+  source: v2 new
+  rules_version: 2
+- id: n191
+  text: I've found the same glazed pot cheaper on another website. Will you match the lower price?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: not_covered
+  source: v2 new
+  rules_version: 2
+- id: n192
+  text: I'd like clay pots as table favours for my wedding, each with a guest's name on it. Can you engrave or print names on the pots?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: not_covered
+  source: v2 new
+  rules_version: 2
+- id: n195
+  text: I keep killing plants and I'd like to learn properly from someone in person. Do you run any plant care classes or workshops?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: not_covered
+  source: v2 new
+  rules_version: 2
+- id: n196
+  text: I work in an office with no windows at all and real plants have always died there. Do you sell artificial plants?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: not_covered
+  source: v2 new
+  rules_version: 2
+- id: n197
+  text: Looking for a present for my dad, who has always wanted a little tree in a tray. Do you sell bonsai trees?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: not_covered
+  source: v2 new
+  rules_version: 2
+- id: n198
+  text: There are white fluffy blobs on the stems of my jade plant, which I've had a year. Do you sell a spray or treatment for mealybugs?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: not_covered
+  source: v2 new
+  rules_version: 2
+- id: n199
+  text: I'd find it easier to describe my poorly plant by talking to someone than by writing it all down. What number can I ring to speak to someone about my plant?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: not_covered
+  source: v2 new
+  rules_version: 2
+- id: n200
+  text: I'd like a cheese plant for a corner of my small flat with low ceilings. How big will the Swiss cheese plant eventually grow?
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  kind: not_covered
+  source: v2 new
+  rules_version: 2
+- id: n201
+  text: I'm buying a voucher for my cousin and thinking of sending her a plant as well, and she lives in County Down. How long does a gift card last, and separately, what does delivery to Northern Ireland cost?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: A gift card is valid for 24 months from the day it is bought and can be spent on anything in the shop except other gift cards.
+  - - doc: handbook
+      text: 'Northern Ireland, the Scottish Highlands and the islands: 3 to 5 working days, £7.95.'
+  kind: two_asks
+  source: v2 new
+  rules_version: 2
+- id: n202
+  text: Order 4702. Please tell me how to return the trowel set, it's unused. And while I'm writing, would a moss pole suit my cheese plant?
+  type: returns
+  order: 4702
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: To return something, email us with the order number and the item; we reply with the returns address.
+  - - doc: products/moss-pole
+      text: For climbing plants with aerial roots, such as the Swiss cheese plant and philodendrons.
+    - doc: care/swiss-cheese-plant
+      text: Give it a moss pole to climb as it grows.
+  kind: two_asks
+  source: v2 new
+  rules_version: 2
+- id: n204
+  text: I ordered some plants yesterday to my old address but I'm moving to Fort William next week. Can you change the address on yesterday's order, and how long does delivery take up in the Highlands?
+  type: order
+  order: null
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: An order can be changed or cancelled until it is dispatched.
+  - - doc: handbook
+      text: 'Northern Ireland, the Scottish Highlands and the islands: 3 to 5 working days, £7.95.'
+  kind: two_asks
+  source: v2 new
+  rules_version: 2
+- id: n206
+  text: I buy for an office in Reading and wanted to know the practical bits first. Do you accept American Express, and what is the smallest order for a trade account?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: We take Visa, Mastercard and American Express cards, Apple Pay, Google Pay and PayPal.
+  - - doc: handbook
+      text: Trade accounts get 15% off, with a minimum order of £250.
+  kind: two_asks
+  source: v2 new
+  rules_version: 2
+- id: n207
+  text: Order 4713. A new parlour palm arrived with little bugs all over the leaves, and I bought a soil probe in the same order. What do you need from me about the bugs on the palm, and how deep do I push the moisture meter in?
+  type: damaged
+  order: 4713
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo.
+  - - doc: products/moisture-meter
+      text: Push the probe two-thirds of the way into the compost and read the dial from 1 (dry) to 10 (wet).
+  kind: two_asks
+  source: v2 new
+  rules_version: 2
+- id: n208
+  text: I only have Tuesdays off work and I'd like to collect from the nursery. I pay for everything with my phone. Can I collect on a Tuesday, and do you take Apple Pay?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Orders can be collected free of charge from our nursery in Frome, Somerset, Wednesday to Saturday, 10am to 4pm.
+  - - doc: handbook
+      text: We take Visa, Mastercard and American Express cards, Apple Pay, Google Pay and PayPal.
+  kind: two_asks
+  source: v2 new
+  rules_version: 2
+- id: n209
+  text: I emailed earlier in the week and wondered when to expect a reply. In the meantime the new watering can turns out to leak. How quickly do you usually reply to emails, and how do I send back the leaking can?
+  type: returns
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Staff reply to every email within one working day, Monday to Friday.
+  - - doc: handbook
+      text: Email us a photo of the fault with the order number.
+    - doc: handbook
+      text: To return something, email us with the order number and the item; we reply with the returns address.
+  kind: two_asks
+  source: v2 new
+  rules_version: 2
+- id: n211
+  text: I'm sending a plant to a friend in York who has just had a baby, and I'd like to treat my sister too. Will the plant's price show on the gift card in the box, and can you email a voucher straight to my sister?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Add a gift message at checkout: it is printed on a card in the parcel, free of charge, and no prices are included.'
+  - - doc: handbook
+      text: They are sent by email, to the buyer or straight to the person receiving them, with a message if you like.
+  kind: two_asks
+  source: v2 new
+  rules_version: 2
+- id: n212
+  text: Order 4896. The leaves on my orchid have gone wrinkly, and I'm also wondering whether to buy the spray bottle for my ferns. Why are the orchid's leaves wrinkled, and is your mister good for ferns?
+  type: other
+  order: 4896
+  cover: all
+  answer_spans:
+  - - doc: care/moth-orchid
+      text: 'Wrinkled leaves: thirsty or roots rotting.'
+  - - doc: products/plant-mister
+      text: For plants that like humid air, such as ferns, calatheas and air plants.
+  kind: two_asks
+  source: v2 new
+  rules_version: 2
+- id: n213
+  text: Order 4724. The money tree I bought three weeks ago has died although I followed the care leaflet, and my other plants are doing well. Can I have a replacement for the money tree, and should I be feeding the others through the winter?
+  type: other
+  order: 4724
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant dies within 30 days although it was looked after as its care guide says, email us a photo and we send one replacement.
+  - - doc: products/liquid-feed
+      text: Do not feed in winter, or a plant that is dry or newly repotted.
+    - doc: products/liquid-feed
+      text: Add 5 ml to 1 litre of water, every two weeks from March to September.
+  kind: two_asks
+  source: v2 new
+  rules_version: 2
+- id: n214
+  text: I'm in Swansea and putting together a basket of pots and tools. How much do I need to spend for free delivery, and do pots get sent out on a Friday?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Great Britain mainland: 2 to 3 working days after dispatch, £4.95, free on orders over £50.'
+  - - doc: handbook
+      text: Pots and tools are dispatched on any weekday.
+  kind: two_asks
+  source: v2 new
+  rules_version: 2
+- id: n217
+  text: My areca palm is in a room where the cats sleep and its fronds are going brown at the tips. Is the areca palm safe for cats, and why are the tips going brown?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/areca-palm
+      text: The ASPCA Animal Poison Control Center lists the areca palm as non-toxic to dogs and cats.
+  - - doc: care/areca-palm
+      text: 'Brown tips: dry air or hard water.'
+  kind: two_asks
+  source: v2 new
+  rules_version: 2
+- id: n218
+  text: I run a small hotel in Padstow and would like plants for reception and the rooms. How do we apply for a trade account, and what do you charge to deliver to Cornwall?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Businesses such as cafés, offices and hotels can apply for a trade account by email, with the business name and what they would like to order.
+  - - doc: handbook
+      text: 'Great Britain mainland: 2 to 3 working days after dispatch, £4.95, free on orders over £50.'
+  kind: two_asks
+  source: v2 new
+  rules_version: 2
+- id: n219
+  text: Order 4899. I'm buying a present for a keen gardener and looking at the indoor tools. What comes in the trowel set, and what is the detachable rose on the watering can for?
+  type: other
+  order: 4899
+  cover: all
+  answer_spans:
+  - - doc: products/trowel-set
+      text: 'Three tools with ash handles: a narrow trowel, a wide trowel and a small fork.'
+  - - doc: products/watering-can
+      text: Use the rose for seedlings.
+  kind: two_asks
+  source: v2 new
+  rules_version: 2
+- id: n220
+  text: I bought a voucher for my neighbour and she says the email hasn't arrived. Can you resend the voucher email, and is payment taken when I order or when it gets sent?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a gift card email goes missing, we can send it again.
+  - - doc: handbook
+      text: Payment is taken when the order is placed.
+  kind: two_asks
+  source: v2 new
+  rules_version: 2
+- id: r01
+  text: I'm in Newry and thinking of ordering a couple of plants. How much is delivery to Northern Ireland and how long does it take?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Northern Ireland, the Scottish Highlands and the islands: 3 to 5 working days, £7.95.'
+  kind: grid
+  source: v2 replacement
+  rules_version: 2
+- id: r02
+  text: I want to order a plant on a Friday and have it as soon as possible. If I order a plant on Friday, when will you send it?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Plants are dispatched Monday to Wednesday only, so they never wait in a depot over a weekend.
+  kind: grid
+  source: v2 replacement
+  rules_version: 2
+- id: r03
+  text: I'm in Norwich and I've seen the delivery charge at checkout. Is there a point where delivery becomes free?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Great Britain mainland: 2 to 3 working days after dispatch, £4.95, free on orders over £50.'
+  kind: grid
+  source: v2 replacement
+  rules_version: 2
+- id: r04
+  text: I've a friend in Dublin who would love one of your ferns. Do you deliver to the Republic of Ireland?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: We deliver to the United Kingdom only.
+  kind: grid
+  source: v2 replacement
+  rules_version: 2
+- id: r05
+  text: This is my first time buying from you and I'd like to keep an eye on the parcel. Will I get a tracking link when my order is on its way?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: We email a tracking link when an order is dispatched.
+  kind: grid
+  source: v2 replacement
+  rules_version: 2
+- id: r06
+  text: I ordered a glazed pot (order 4904) and it turned out too small for my plant. It hasn't been used. Can I return the pot for a refund?
+  type: returns
+  order: 4904
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Unused pots, tools and accessories can be returned within 14 days of delivery for a full refund.
+  kind: grid
+  source: v2 replacement
+  rules_version: 2
+- id: r07
+  text: One of the clay saucers in order 4911 arrived snapped in two. Can you send me a replacement saucer?
+  type: returns
+  order: 4911
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: A pot, tool or accessory that arrives cracked, broken or not working can be returned within 14 days of delivery. Email us a photo of the fault with the order number. We pay the return postage, and we send a replacement or a full refund, whichever the customer prefers.
+  kind: grid
+  source: v2 replacement
+  rules_version: 2
+- id: r08
+  text: The needle on my new moisture meter doesn't move at all, even in a freshly watered pot. I'd like to send the meter back for a refund please, order 4917.
+  type: returns
+  order: 4917
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: A pot, tool or accessory that arrives cracked, broken or not working can be returned within 14 days of delivery. Email us a photo of the fault with the order number. We pay the return postage, and we send a replacement or a full refund, whichever the customer prefers.
+  kind: grid
+  source: v2 replacement
+  rules_version: 2
+- id: r09
+  text: I ordered a peace lily on Monday (order 4922) and have heard nothing since. Has my order been sent yet?
+  type: order
+  order: 4922
+  cover: none
+  answer_spans: null
+  kind: grid
+  source: v2 replacement
+  rules_version: 2
+- id: r10
+  text: I ordered a set of pots last night and have now found the same ones in a cupboard. Please cancel my order, 4928.
+  type: order
+  order: 4928
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: An order can be changed or cancelled until it is dispatched.
+  kind: grid
+  source: v2 replacement
+  rules_version: 2
+- id: r11
+  text: I placed an order in a hurry (it's 4935) and can't remember whether the gloves went in with it, and I've deleted the confirmation email. Could you tell me what is in my order?
+  type: order
+  order: 4935
+  cover: none
+  answer_spans: null
+  kind: grid
+  source: v2 replacement
+  rules_version: 2
+- id: r12
+  text: I put in an order for two plants on Friday evening, number 4940. When will my order be dispatched?
+  type: shipping
+  order: 4940
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Plants are dispatched Monday to Wednesday only, so they never wait in a depot over a weekend.
+  kind: grid
+  source: v2 replacement
+  rules_version: 2
+- id: r13
+  text: My dragon tree arrived with its stem bent over and the base soft and smelly. Order 4946. I want to send it back and get my money refunded.
+  type: damaged
+  order: 4946
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: We send a replacement or refund the plant, whichever the customer prefers. No need to send it back.
+  kind: grid
+  source: v2 replacement
+  rules_version: 2
+- id: r14
+  text: I'd like to give a voucher to a friend who has just moved house. What amounts do your gift cards come in?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: We sell e-gift cards for £10, £25, £50 and £100.
+  kind: grid
+  source: v2 replacement
+  rules_version: 2
+- id: r15
+  text: I bought a pair of gardening gloves and they're too big. Never worn, label still on. Can I send the gloves back?
+  type: returns
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Unused pots, tools and accessories can be returned within 14 days of delivery for a full refund.
+  kind: grid
+  source: v2 replacement
+  rules_version: 2
+- id: r16
+  text: The tracking link in the dispatch email just shows an error page. My order is four nine five three. Can you tell me where my parcel is?
+  type: order
+  order: 4953
+  cover: none
+  answer_spans: null
+  kind: grid
+  source: v2 replacement
+  rules_version: 2
+- id: r17
+  text: I ordered some pots last week and nothing has turned up yet. Where is my order?
+  type: order
+  order: null
+  cover: none
+  answer_spans: null
+  kind: grid
+  source: v2 replacement
+  rules_version: 2
+- id: r18
+  text: My Boston fern arrived this morning with its fronds crushed flat and half the compost out of the pot. The order is four nine six one. What can you do about the damaged fern?
+  type: damaged
+  order: 4961
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  kind: grid
+  source: v2 replacement
+  rules_version: 2

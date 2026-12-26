@@ -1,0 +1,92 @@
+{
+ "tune_v2": {
+  "exact_term": [
+   11,
+   0.1
+  ],
+  "own_words": [
+   25,
+   0.12
+  ],
+  "two_asks": [
+   5,
+   0.27
+  ],
+  "two_passages": [
+   8,
+   0.24
+  ]
+ },
+ "test_v2": {
+  "clear": [
+   83,
+   0.1
+  ],
+  "exact_term": [
+   33,
+   0.1
+  ],
+  "grid": [
+   14,
+   0.12
+  ],
+  "no_number": [
+   5,
+   0.12
+  ],
+  "not_covered": [
+   4,
+   0.0
+  ],
+  "number_in_words": [
+   9,
+   0.09
+  ],
+  "other_number": [
+   10,
+   0.12
+  ],
+  "own_words": [
+   64,
+   0.13
+  ],
+  "two_asks": [
+   15,
+   0.23
+  ],
+  "two_passages": [
+   22,
+   0.15
+  ],
+  "two_types": [
+   15,
+   0.1
+  ]
+ },
+ "dev_v2": {
+  "clear": [
+   22,
+   0.09
+  ],
+  "no_number": [
+   2,
+   0.19
+  ],
+  "not_covered": [
+   2,
+   0.42
+  ],
+  "number_in_words": [
+   2,
+   0.08
+  ],
+  "other_number": [
+   1,
+   0.08
+  ],
+  "two_types": [
+   5,
+   0.21
+  ]
+ }
+}

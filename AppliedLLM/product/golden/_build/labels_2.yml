@@ -1,0 +1,1166 @@
+- id: t026
+  type: order
+  order: 4703
+  cover: none
+  answer_spans: null
+  note: null
+- id: t150
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: We take Visa, Mastercard and American Express cards, Apple Pay, Google Pay and PayPal.
+  note: null
+- id: n201
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: A gift card is valid for 24 months from the day it is bought and can be spent on anything in the shop except other gift cards.
+  - - doc: handbook
+      text: 'Northern Ireland, the Scottish Highlands and the islands: 3 to 5 working days, £7.95.'
+  note: two types; gift card asked first
+- id: t080
+  type: returns
+  order: 4801
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Unused pots, tools and accessories can be returned within 14 days of delivery for a full refund.
+  note: null
+- id: n078
+  type: other
+  order: 4805
+  cover: all
+  answer_spans:
+  - - doc: products/self-watering-pot
+      text: A reservoir in the base holds up to two weeks of water for a medium plant; a wick draws it up into the compost.
+  note: null
+- id: n159
+  type: returns
+  order: 4674
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: We pay the return postage, and we send a replacement or a full refund, whichever the customer prefers.
+    - doc: handbook
+      text: The customer pays the return postage unless the item arrived faulty.
+  - - doc: handbook
+      text: Refunds go back to the card or account used to pay, within 5 working days of the return reaching us, or of our reply for a damaged plant.
+  note: null
+- id: t149
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  note: null
+- id: n067
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/mosaic-vase
+      text: Keep a little water in the cup at the centre of the leaves and change it every week or two; keep the compost just moist.
+  note: null
+- id: n116
+  type: other
+  order: 4841
+  cover: all
+  answer_spans:
+  - - doc: care/african-violet
+      text: 'Rotting leaves at the centre: water in the crown.'
+  note: care question, not said to have arrived damaged
+- id: n119
+  type: other
+  order: 4845
+  cover: all
+  answer_spans:
+  - - doc: care/money-tree
+      text: Never leave it standing in water.
+  note: null
+- id: n189
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  note: null
+- id: n182
+  type: shipping
+  order: null
+  cover: none
+  answer_spans: null
+  note: choice of delivery day not covered
+- id: t031
+  type: returns
+  order: 4628
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Unused pots, tools and accessories can be returned within 14 days of delivery for a full refund.
+  note: null
+- id: t153
+  type: other
+  order: 4833
+  cover: all
+  answer_spans:
+  - - doc: care/peace-lily
+      text: The ASPCA Animal Poison Control Center lists the peace lily as toxic to dogs and cats.
+  note: null
+- id: t161
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Great Britain mainland: 2 to 3 working days after dispatch, £4.95, free on orders over £50.'
+  note: null
+- id: n104
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/plant-stand
+      text: Indoors only.
+  note: null
+- id: r08
+  type: returns
+  order: 4917
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: A pot, tool or accessory that arrives cracked, broken or not working can be returned within 14 days of delivery. Email us a photo of the fault with the order number. We pay the return postage, and we send a replacement or a full refund, whichever the customer prefers.
+  note: null
+- id: n146
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Orders can be collected free of charge from our nursery in Frome, Somerset, Wednesday to Saturday, 10am to 4pm.
+  - - doc: handbook
+      text: We take Visa, Mastercard and American Express cards, Apple Pay, Google Pay and PayPal.
+  note: null
+- id: n207
+  type: damaged
+  order: 4713
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo.
+  - - doc: products/moisture-meter
+      text: Push the probe two-thirds of the way into the compost and read the dial from 1 (dry) to 10 (wet).
+  note: null
+- id: t070
+  type: returns
+  order: null
+  cover: none
+  answer_spans: null
+  note: store credit not covered
+- id: n069
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/staghorn-fern
+      text: Soak the root ball once a week in summer, every two to three weeks in winter, and let it drain.
+  note: null
+- id: n183
+  type: other
+  order: 4886
+  cover: none
+  answer_spans: null
+  note: feed on orchids not covered
+- id: n090
+  type: other
+  order: 4819
+  cover: all
+  answer_spans:
+  - - doc: products/basket-cover
+      text: Lift the plant out to water it and let it drain before putting it back.
+  note: null
+- id: n084
+  type: other
+  order: 4812
+  cover: all
+  answer_spans:
+  - - doc: products/moisture-meter
+      text: Most houseplants want watering at 3 or 4; succulents at 1.
+  note: null
+- id: t177
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  note: null
+- id: t101
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  note: null
+- id: t052
+  type: returns
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: To return something, email us with the order number and the item; we reply with the returns address.
+  note: null
+- id: n095
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/liquid-feed
+      text: Keep it out of reach of children and pets. If swallowed, seek medical advice and show the label.
+  note: harm not stated, only safety advice
+- id: d08
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: We sell e-gift cards for £10, £25, £50 and £100.
+  note: null
+- id: t173
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Great Britain mainland: 2 to 3 working days after dispatch, £4.95, free on orders over £50.'
+  note: null
+- id: r01
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Northern Ireland, the Scottish Highlands and the islands: 3 to 5 working days, £7.95.'
+  note: null
+- id: t176
+  type: order
+  order: 4908
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: An order can be changed or cancelled until it is dispatched.
+  note: null
+- id: t032
+  type: order
+  order: 4627
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: Refunds go back to the card or account used to pay, within 5 working days of the return reaching us, or of our reply for a damaged plant.
+  note: null
+- id: t039
+  type: damaged
+  order: 4872
+  cover: all
+  answer_spans:
+  - - doc: care/peace-lily
+      text: It droops dramatically when thirsty and recovers within hours of a drink.
+  note: limp on arrival is likely thirst
+- id: t083
+  type: order
+  order: 4943
+  cover: none
+  answer_spans: null
+  note: null
+- id: t042
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Great Britain mainland: 2 to 3 working days after dispatch, £4.95, free on orders over £50.'
+    - doc: handbook
+      text: We deliver to the United Kingdom only.
+  note: null
+- id: r11
+  type: order
+  order: 4935
+  cover: none
+  answer_spans: null
+  note: null
+- id: t137
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Great Britain mainland: 2 to 3 working days after dispatch, £4.95, free on orders over £50.'
+  note: null
+- id: r03
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Great Britain mainland: 2 to 3 working days after dispatch, £4.95, free on orders over £50.'
+  note: null
+- id: n050
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/english-ivy
+      text: The ASPCA Animal Poison Control Center lists the english ivy as toxic to dogs and cats.
+  - - doc: care/english-ivy
+      text: The leaves are more toxic than the berries.
+  note: null
+- id: n025
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: A gift card is valid for 24 months from the day it is bought and can be spent on anything in the shop except other gift cards.
+  note: null
+- id: t109
+  type: shipping
+  order: 4851
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Plants are dispatched Monday to Wednesday only, so they never wait in a depot over a weekend.
+  note: null
+- id: n052
+  type: other
+  order: 4771
+  cover: all
+  answer_spans:
+  - - doc: care/swiss-cheese-plant
+      text: The ASPCA Animal Poison Control Center lists the swiss cheese plant as toxic to dogs and cats.
+  note: null
+- id: t117
+  type: damaged
+  order: 4716
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  note: null
+- id: t038
+  type: order
+  order: 4959
+  cover: none
+  answer_spans: null
+  note: null
+- id: t072
+  type: order
+  order: 4722
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: Our courier leaves a parcel with a neighbour or in a safe place if nobody answers, and leaves a card saying where.
+  note: null
+- id: n103
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/plant-stand
+      text: Oiled oak, takes a pot up to 24 cm across.
+  note: null
+- id: n081
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/hanging-planter
+      text: Cotton cord, 90 cm long, holds a pot up to 15 cm across and 2 kg in weight.
+  - - doc: products/hanging-planter
+      text: Hang it from a ceiling hook fixed into a joist; the hook is not included.
+  note: null
+- id: n106
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/saucers
+      text: 'Unglazed terracotta lets a little water through: stand it on a mat on wooden furniture.'
+  note: null
+- id: n216
+  type: returns
+  order: 4731
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Unused pots, tools and accessories can be returned within 14 days of delivery for a full refund.
+  - - doc: handbook
+      text: Delivery charges are refunded only when the whole order is returned because it arrived faulty or damaged.
+  note: null
+- id: t159
+  type: order
+  order: 4934
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: An order can be changed or cancelled until it is dispatched.
+  note: null
+- id: n004
+  type: returns
+  order: 4526
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: A pot, tool or accessory that arrives cracked, broken or not working can be returned within 14 days of delivery. Email us a photo of the fault with the order number. We pay the return postage, and we send a replacement or a full refund, whichever the customer prefers.
+  note: null
+- id: t145
+  type: order
+  order: null
+  cover: none
+  answer_spans: null
+  note: null
+- id: t057
+  type: returns
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: The customer pays the return postage unless the item arrived faulty.
+  note: null
+- id: n034
+  type: order
+  order: 4615
+  cover: none
+  answer_spans: null
+  note: null
+- id: n212
+  type: other
+  order: 4896
+  cover: all
+  answer_spans:
+  - - doc: care/moth-orchid
+      text: 'Wrinkled leaves: thirsty or roots rotting.'
+  - - doc: products/plant-mister
+      text: For plants that like humid air, such as ferns, calatheas and air plants.
+  note: null
+- id: r12
+  type: shipping
+  order: 4940
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Plants are dispatched Monday to Wednesday only, so they never wait in a depot over a weekend.
+  note: null
+- id: t120
+  type: damaged
+  order: 4609
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: A few yellow leaves or some leaf drop in the first two weeks is usually the plant settling into a new home, not damage; its care guide says what is normal.
+  note: leaf drop after delivery may be settling
+- id: t157
+  type: damaged
+  order: 4669
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  - - doc: handbook
+      text: A pot, tool or accessory that arrives cracked, broken or not working can be returned within 14 days of delivery. Email us a photo of the fault with the order number. We pay the return postage, and we send a replacement or a full refund, whichever the customer prefers.
+  note: two types; plant damage taken as main
+- id: r07
+  type: returns
+  order: 4911
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: A pot, tool or accessory that arrives cracked, broken or not working can be returned within 14 days of delivery. Email us a photo of the fault with the order number. We pay the return postage, and we send a replacement or a full refund, whichever the customer prefers.
+  note: null
+- id: n108
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/concrete-bowl
+      text: Indoors or outdoors; frost-proof.
+  note: null
+- id: t116
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: We deliver to the United Kingdom only.
+  note: null
+- id: n045
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/devils-ivy
+      text: The ASPCA Animal Poison Control Center lists the devil's ivy as toxic to dogs and cats.
+  note: null
+- id: d06
+  type: returns
+  order: 4702
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Live plants cannot be returned for a change of mind.
+  note: null
+- id: t113
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Orders can be collected free of charge from our nursery in Frome, Somerset, Wednesday to Saturday, 10am to 4pm.
+  note: null
+- id: r16
+  type: order
+  order: 4953
+  cover: none
+  answer_spans: null
+  note: null
+- id: n101
+  type: other
+  order: 4827
+  cover: all
+  answer_spans:
+  - - doc: products/houseplant-compost
+      text: Coir, composted bark, perlite and a slow-release feed that lasts about six weeks.
+  note: null
+- id: r04
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: We deliver to the United Kingdom only.
+  note: null
+- id: n129
+  type: other
+  order: 4856
+  cover: all
+  answer_spans:
+  - - doc: products/basket-cover
+      text: 'Two sizes: for a 15 cm pot (LM-SB15, £11.00) and for a 21 cm pot (LM-SB21, £16.00).'
+  note: null
+- id: t048
+  type: damaged
+  order: 4785
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  note: null
+- id: n122
+  type: other
+  order: 4849
+  cover: all
+  answer_spans:
+  - - doc: care/christmas-cactus
+      text: 'Buds dropping: a move or a draught while in bud.'
+  note: null
+- id: t068
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Great Britain mainland: 2 to 3 working days after dispatch, £4.95, free on orders over £50.'
+  note: null
+- id: t172
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Plants are dispatched Monday to Wednesday only, so they never wait in a depot over a weekend.
+  note: null
+- id: n208
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Orders can be collected free of charge from our nursery in Frome, Somerset, Wednesday to Saturday, 10am to 4pm.
+  - - doc: handbook
+      text: We take Visa, Mastercard and American Express cards, Apple Pay, Google Pay and PayPal.
+  note: null
+- id: t017
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Payment is taken when the order is placed.
+  note: null
+- id: t002
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  note: plant unknown; past settling and guarantee periods
+- id: t060
+  type: order
+  order: 4689
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: An order can be changed or cancelled until it is dispatched.
+  note: null
+- id: n023
+  type: order
+  order: 4571
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: An order can be changed or cancelled until it is dispatched.
+  note: null
+- id: t103
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Pots and tools are dispatched on any weekday.
+  note: null
+- id: n173
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  note: null
+- id: n187
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  note: walk-in buying not covered
+- id: n024
+  type: order
+  order: null
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: An order can be changed or cancelled until it is dispatched.
+  note: null
+- id: n042
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/kalanchoe
+      text: The ASPCA Animal Poison Control Center lists the kalanchoe as toxic to dogs and cats.
+  note: null
+- id: n143
+  type: damaged
+  order: 4658
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  - - doc: handbook
+      text: Delivery charges are refunded only when the whole order is returned because it arrived faulty or damaged.
+  note: null
+- id: t102
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Pots and tools are dispatched on any weekday. An order placed by 12 noon on a dispatch day leaves the same day.
+  - - doc: handbook
+      text: 'Great Britain mainland: 2 to 3 working days after dispatch, £4.95, free on orders over £50.'
+  note: null
+- id: n117
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/venus-flytrap
+      text: Never feed it fertiliser.
+  note: null
+- id: t135
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: We do not take orders or payments by phone.
+  note: null
+- id: t069
+  type: returns
+  order: 4884
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Unused pots, tools and accessories can be returned within 14 days of delivery for a full refund.
+  note: null
+- id: n080
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/terracotta-pots
+      text: 'Frost-resistant but not frost-proof: bring them indoors in winter.'
+  note: null
+- id: t143
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  note: null
+- id: n014
+  type: returns
+  order: 4563
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Delivery charges are refunded only when the whole order is returned because it arrived faulty or damaged.
+  note: null
+- id: n202
+  type: returns
+  order: 4702
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: To return something, email us with the order number and the item; we reply with the returns address.
+  - - doc: products/moss-pole
+      text: For climbing plants with aerial roots, such as the Swiss cheese plant and philodendrons.
+    - doc: care/swiss-cheese-plant
+      text: Give it a moss pole to climb as it grows.
+  note: null
+- id: n094
+  type: other
+  order: 4823
+  cover: all
+  answer_spans:
+  - - doc: products/hanging-planter
+      text: Hang it from a ceiling hook fixed into a joist; the hook is not included.
+  note: null
+- id: n218
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Businesses such as cafés, offices and hotels can apply for a trade account by email, with the business name and what they would like to order.
+  - - doc: handbook
+      text: 'Great Britain mainland: 2 to 3 working days after dispatch, £4.95, free on orders over £50.'
+  note: two types; trade account asked first
+- id: n096
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/moisture-meter
+      text: No batteries needed; a 20 cm probe.
+  note: null
+- id: d19
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Orders can be collected free of charge from our nursery in Frome, Somerset, Wednesday to Saturday, 10am to 4pm.
+  note: null
+- id: n005
+  type: returns
+  order: 4531
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: We pay the return postage, and we send a replacement or a full refund, whichever the customer prefers.
+    - doc: handbook
+      text: The customer pays the return postage unless the item arrived faulty.
+  - - doc: handbook
+      text: We pay the return postage, and we send a replacement or a full refund, whichever the customer prefers.
+  note: null
+- id: n027
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Add a gift message at checkout: it is printed on a card in the parcel, free of charge, and no prices are included.'
+  note: null
+- id: n153
+  type: other
+  order: 4871
+  cover: all
+  answer_spans:
+  - - doc: care/snake-plant
+      text: 'Let the compost dry out completely between waterings: every two to three weeks in summer, once a month or less in winter.'
+  - - doc: products/plant-stand
+      text: 'Stand the pot in a saucer: standing water marks oak.'
+  note: null
+- id: n019
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Northern Ireland, the Scottish Highlands and the islands: 3 to 5 working days, £7.95.'
+  note: null
+- id: n186
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  note: null
+- id: t118
+  type: order
+  order: 4637
+  cover: none
+  answer_spans: null
+  note: null
+- id: t019
+  type: returns
+  order: 4632
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Unused pots, tools and accessories can be returned within 14 days of delivery for a full refund.
+  note: null
+- id: n006
+  type: returns
+  order: 4542
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Email us a photo of the fault with the order number.
+  note: null
+- id: d01
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Northern Ireland, the Scottish Highlands and the islands: 3 to 5 working days, £7.95.'
+    - doc: handbook
+      text: We deliver to the United Kingdom only.
+  note: null
+- id: t007
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Great Britain mainland: 2 to 3 working days after dispatch, £4.95, free on orders over £50.'
+  note: Aberdeen taken as mainland, not Highlands
+- id: d14
+  type: returns
+  order: 4601
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: A pot, tool or accessory that arrives cracked, broken or not working can be returned within 14 days of delivery. Email us a photo of the fault with the order number. We pay the return postage, and we send a replacement or a full refund, whichever the customer prefers.
+  note: 'bought last month: 14-day limit'
+- id: n213
+  type: damaged
+  order: 4724
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant dies within 30 days although it was looked after as its care guide says, email us a photo and we send one replacement.
+  - - doc: products/liquid-feed
+      text: Do not feed in winter, or a plant that is dry or newly repotted.
+    - doc: products/liquid-feed
+      text: Add 5 ml to 1 litre of water, every two weeks from March to September.
+  note: guarantee claim at three weeks
+- id: n172
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  note: null
+- id: t037
+  type: damaged
+  order: 4945
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  note: bud loss in transit treated as damage
+- id: t064
+  type: returns
+  order: 4779
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Unused pots, tools and accessories can be returned within 14 days of delivery for a full refund.
+  note: exchange not stated; return for refund
+- id: n003
+  type: returns
+  order: 4519
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: The customer pays the return postage unless the item arrived faulty.
+  note: null
+- id: t087
+  type: damaged
+  order: 4794
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  note: null
+- id: t015
+  type: order
+  order: 4922
+  cover: none
+  answer_spans: null
+  note: null
+- id: t078
+  type: returns
+  order: 4955
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: A pot, tool or accessory that arrives cracked, broken or not working can be returned within 14 days of delivery. Email us a photo of the fault with the order number. We pay the return postage, and we send a replacement or a full refund, whichever the customer prefers.
+  note: null
+- id: n009
+  type: damaged
+  order: 4741
+  cover: all
+  answer_spans:
+  - - doc: care/weeping-fig
+      text: Leaf drop in the first two to three weeks in a new home is normal, and new leaves follow.
+    - doc: handbook
+      text: A few yellow leaves or some leaf drop in the first two weeks is usually the plant settling into a new home, not damage; its care guide says what is normal.
+  note: null
+- id: n028
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: We do not take orders or payments by phone.
+  note: null
+- id: n191
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  note: null
+- id: t034
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  note: null
+- id: r17
+  type: order
+  order: null
+  cover: none
+  answer_spans: null
+  note: null
+- id: n123
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/cast-iron-plant
+      text: 'Brown leaf patches: direct sun.'
+  note: null
+- id: n058
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/christmas-cactus
+      text: It is a forest cactus and burns in direct summer sun.
+  - - doc: care/christmas-cactus
+      text: Bright, indirect light.
+  note: null
+- id: n204
+  type: order
+  order: null
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: An order can be changed or cancelled until it is dispatched.
+  - - doc: handbook
+      text: 'Northern Ireland, the Scottish Highlands and the islands: 3 to 5 working days, £7.95.'
+  note: null
+- id: r10
+  type: order
+  order: 4928
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: An order can be changed or cancelled until it is dispatched.
+  note: null
+- id: t008
+  type: damaged
+  order: 4636
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  note: mould not named in the damage list
+- id: n198
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  note: null
+- id: t045
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Northern Ireland, the Scottish Highlands and the islands: 3 to 5 working days, £7.95.'
+    - doc: handbook
+      text: 'Great Britain mainland: 2 to 3 working days after dispatch, £4.95, free on orders over £50.'
+  note: null
+- id: t144
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: We deliver to the United Kingdom only.
+  note: null
+- id: t170
+  type: returns
+  order: 4705
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: A pot, tool or accessory that arrives cracked, broken or not working can be returned within 14 days of delivery. Email us a photo of the fault with the order number. We pay the return postage, and we send a replacement or a full refund, whichever the customer prefers.
+  note: null
+- id: n115
+  type: other
+  order: null
+  cover: part
+  answer_spans:
+  - - doc: care/weeping-fig
+      text: 'Sudden leaf drop: a move, a draught or a change of light.'
+  note: recovery after a move not stated
+- id: n088
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/gardening-gloves
+      text: Machine washable at 30°C.
+  note: null
+- id: t055
+  type: damaged
+  order: 4925
+  cover: none
+  answer_spans: null
+  note: no lavender guide
+- id: d03
+  type: returns
+  order: 4655
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Unused pots, tools and accessories can be returned within 14 days of delivery for a full refund.
+  note: null
+- id: t125
+  type: returns
+  order: 4782
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Unused pots, tools and accessories can be returned within 14 days of delivery for a full refund.
+  note: sale items not singled out
+- id: t115
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  note: null
+- id: t074
+  type: order
+  order: 4841
+  cover: none
+  answer_spans: null
+  note: null
+- id: n176
+  type: order
+  order: 4693
+  cover: none
+  answer_spans: null
+  note: null
+- id: d07
+  type: damaged
+  order: 4733
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  note: null
+- id: t100
+  type: order
+  order: 4746
+  cover: none
+  answer_spans: null
+  note: null
+- id: n195
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  note: null
+- id: n012
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant dies within 30 days although it was looked after as its care guide says, email us a photo and we send one replacement.
+  note: null
+- id: t071
+  type: order
+  order: 4602
+  cover: none
+  answer_spans: null
+  note: null
+- id: t023
+  type: damaged
+  order: 4671
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  note: null
+- id: n131
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/terracotta-pots
+      text: 'Five sizes, measured across the top: 9 cm (LM-TC09, £3.50), 12 cm (LM-TC12, £4.50), 15 cm (LM-TC15, £6.00), 19 cm (LM-TC19, £8.50) and 24 cm (LM-TC24, £12.00).'
+  note: null
+- id: t099
+  type: shipping
+  order: 4752
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Northern Ireland, the Scottish Highlands and the islands: 3 to 5 working days, £7.95.'
+  note: null
+- id: t175
+  type: order
+  order: 4625
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: An order can be changed or cancelled until it is dispatched.
+    - doc: handbook
+      text: Once an order has been dispatched it cannot be changed; unused pots and tools can then be returned as in the Returns section.
+  note: null
+- id: t164
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Great Britain mainland: 2 to 3 working days after dispatch, £4.95, free on orders over £50.'
+  note: null

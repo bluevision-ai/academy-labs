@@ -1,0 +1,419 @@
+# Larkmoss golden set, version 2 (dev_v2). Labelled under golden/rules_v2.md; see golden/brief_v2.md.
+- id: d01
+  text: Hi, do you post to Northern Ireland? I'd like to order a few plants for my mum in Belfast.
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Northern Ireland, the Scottish Highlands and the islands: 3 to 5 working days, £7.95.'
+    - doc: handbook
+      text: We deliver to the United Kingdom only.
+  kind: clear
+  source: v1 dev
+  rules_version: 2
+- id: d02
+  text: Hello, my calathea arrived this morning with a snapped stem and soil all over the box. Order 4790. What can you do?
+  type: damaged
+  order: 4790
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  kind: clear
+  source: v1 dev
+  rules_version: 2
+- id: d03
+  text: Hi there, can I return the pot I ordered three weeks ago? It's the wrong shade of green for my living room. It's never been used. Order 4655.
+  type: returns
+  order: 4655
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Unused pots, tools and accessories can be returned within 14 days of delivery for a full refund.
+  kind: clear
+  source: v1 dev
+  rules_version: 2
+- id: d04
+  text: Where is my order 4821? I ordered on Friday and haven't heard anything since.
+  type: order
+  order: 4821
+  cover: none
+  answer_spans: null
+  kind: clear
+  source: v1 dev
+  rules_version: 2
+- id: d05
+  text: If I order a fiddle leaf fig today (Thursday), when will it arrive? I'm in Leeds.
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Plants are dispatched Monday to Wednesday only, so they never wait in a depot over a weekend.
+  - - doc: handbook
+      text: 'Great Britain mainland: 2 to 3 working days after dispatch, £4.95, free on orders over £50.'
+  kind: clear
+  source: v1 dev
+  rules_version: 2
+- id: d06
+  text: I bought a monstera last week and it's too big for my flat. Can I send it back for a refund? Order 4702.
+  type: returns
+  order: 4702
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Live plants cannot be returned for a change of mind.
+  kind: clear
+  source: v1 dev
+  rules_version: 2
+- id: d07
+  text: My snake plant came with yellow, mushy leaves at the base. It was delivered yesterday. Can I get a replacement? Order 4733.
+  type: damaged
+  order: 4733
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  kind: clear
+  source: v1 dev
+  rules_version: 2
+- id: d08
+  text: Do you sell gift cards? It's my sister's birthday next week and she loves plants.
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: We sell e-gift cards for £10, £25, £50 and £100.
+  kind: not_covered
+  source: v1 dev
+  rules_version: 2
+- id: d09
+  text: How much is delivery to Inverness? And is it free if I spend over a certain amount?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Northern Ireland, the Scottish Highlands and the islands: 3 to 5 working days, £7.95.'
+  - - doc: handbook
+      text: 'Great Britain mainland: 2 to 3 working days after dispatch, £4.95, free on orders over £50.'
+  kind: clear
+  source: v1 dev
+  rules_version: 2
+- id: d10
+  text: The pruning shears I ordered arrived ten days ago, still sealed. I don't need them any more. Can I return them? Order 4688.
+  type: returns
+  order: 4688
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Unused pots, tools and accessories can be returned within 14 days of delivery for a full refund.
+  kind: clear
+  source: v1 dev
+  rules_version: 2
+- id: d11
+  text: Can I add a second terracotta pot to order 4810? I placed it about an hour ago.
+  type: order
+  order: 4810
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: An order can be changed or cancelled until it is dispatched.
+  kind: clear
+  source: v1 dev
+  rules_version: 2
+- id: d12
+  text: Two of the three pots in my order arrived cracked. I noticed when I unpacked them today, they were delivered four days ago. Order 4719.
+  type: returns
+  order: 4719
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: A pot, tool or accessory that arrives cracked, broken or not working can be returned within 14 days of delivery. Email us a photo of the fault with the order number. We pay the return postage, and we send a replacement or a full refund, whichever the customer prefers.
+  kind: two_types
+  source: v1 dev
+  rules_version: 2
+- id: d13
+  text: Do you deliver to France? I've just moved to Lyon and can't find a shop like yours here.
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: We deliver to the United Kingdom only.
+  kind: clear
+  source: v1 dev
+  rules_version: 2
+- id: d14
+  text: Hi, I'd like to return a watering can I bought last month. It leaks slightly at the spout. Order 4601.
+  type: returns
+  order: 4601
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: A pot, tool or accessory that arrives cracked, broken or not working can be returned within 14 days of delivery. Email us a photo of the fault with the order number. We pay the return postage, and we send a replacement or a full refund, whichever the customer prefers.
+  kind: clear
+  source: v1 dev
+  rules_version: 2
+- id: d15
+  text: Is a peace lily safe to keep in a house with cats?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/peace-lily
+      text: The ASPCA Animal Poison Control Center lists the peace lily as toxic to dogs and cats.
+  kind: not_covered
+  source: v1 dev
+  rules_version: 2
+- id: d16
+  text: My order 4799 says dispatched but the tracking link doesn't work. Has it actually been sent?
+  type: order
+  order: 4799
+  cover: none
+  answer_spans: null
+  kind: clear
+  source: v1 dev
+  rules_version: 2
+- id: d17
+  text: I ordered a plant on Thursday evening. Why hasn't it been dispatched yet?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Plants are dispatched Monday to Wednesday only, so they never wait in a depot over a weekend.
+  kind: two_types
+  source: v1 dev
+  rules_version: 2
+- id: d18
+  text: The ficus I received on Monday has dropped about half its leaves already. It's now Saturday. Is that normal, and can you help?
+  type: damaged
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/weeping-fig
+      text: Leaf drop in the first two to three weeks in a new home is normal, and new leaves follow.
+    - doc: handbook
+      text: A few yellow leaves or some leaf drop in the first two weeks is usually the plant settling into a new home, not damage; its care guide says what is normal.
+  kind: no_number
+  source: v1 dev
+  rules_version: 2
+- id: d19
+  text: Can I collect my order in person from your shop instead of having it delivered?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Orders can be collected free of charge from our nursery in Frome, Somerset, Wednesday to Saturday, 10am to 4pm.
+  kind: two_types
+  source: v1 dev
+  rules_version: 2
+- id: d20
+  text: I'd like to return the ceramic pot from my order 4760, which was delivered 12 days ago, and swap it for a bigger size. Is that possible?
+  type: returns
+  order: 4760
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: Unused pots, tools and accessories can be returned within 14 days of delivery for a full refund.
+  kind: other_number
+  source: v1 dev
+  rules_version: 2
+- id: t004
+  text: I want to order a plant on Thursday. Will it be sent before the weekend?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Plants are dispatched Monday to Wednesday only, so they never wait in a depot over a weekend.
+  kind: clear
+  source: v1 test, moved
+  rules_version: 2
+- id: t007
+  text: I'm in Aberdeen. How much is postage for one plant?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Great Britain mainland: 2 to 3 working days after dispatch, £4.95, free on orders over £50.'
+  kind: clear
+  source: v1 test, moved
+  rules_version: 2
+- id: t011
+  text: If I order pots on a Friday, when will they be sent?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Pots and tools are dispatched on any weekday. An order placed by 12 noon on a dispatch day leaves the same day.
+  kind: clear
+  source: v1 test, moved
+  rules_version: 2
+- id: t017
+  text: Can I reserve a plant now and pay for it later?
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Payment is taken when the order is placed.
+  kind: clear
+  source: v1 test, moved
+  rules_version: 2
+- id: t019
+  text: Can I return a hanging planter I haven't used? It arrived last Tuesday. Order 4632.
+  type: returns
+  order: 4632
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Unused pots, tools and accessories can be returned within 14 days of delivery for a full refund.
+  kind: clear
+  source: v1 test, moved
+  rules_version: 2
+- id: t026
+  text: My order 4703 was meant to come in two parcels and only one has arrived. Is the other still on its way?
+  type: order
+  order: 4703
+  cover: none
+  answer_spans: null
+  kind: clear
+  source: v1 test, moved
+  rules_version: 2
+- id: t033
+  text: My hoya arrived this morning with brown, shrivelled leaves. Order number is 49 12.
+  type: damaged
+  order: 4912
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  kind: number_in_words
+  source: v1 test, moved
+  rules_version: 2
+- id: t035
+  text: The monstera I received today is damaged, and honestly I've gone off the idea anyway. Can I just send it back? Order 4838.
+  type: damaged
+  order: 4838
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers. No need to send it back.
+  kind: two_types
+  source: v1 test, moved
+  rules_version: 2
+- id: t057
+  text: Do I have to pay the postage if I send back a pot I just don't like?
+  type: returns
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: The customer pays the return postage unless the item arrived faulty.
+  kind: clear
+  source: v1 test, moved
+  rules_version: 2
+- id: t058
+  text: Please change the address on order 4 7 7 0 to my new flat in Bath.
+  type: order
+  order: 4770
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: An order can be changed or cancelled until it is dispatched.
+  kind: number_in_words
+  source: v1 test, moved
+  rules_version: 2
+- id: t067
+  text: Hello, the spray bottle I ordered doesn't spray, the trigger is broken. Could I get a refund? Order 4697.
+  type: returns
+  order: 4697
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: A pot, tool or accessory that arrives cracked, broken or not working can be returned within 14 days of delivery. Email us a photo of the fault with the order number. We pay the return postage, and we send a replacement or a full refund, whichever the customer prefers.
+  kind: clear
+  source: v1 test, moved
+  rules_version: 2
+- id: t071
+  text: My order 4602 says it was left with a neighbour, but none of my neighbours have it.
+  type: order
+  order: 4602
+  cover: none
+  answer_spans: null
+  kind: clear
+  source: v1 test, moved
+  rules_version: 2
+- id: t109
+  text: My order 4851 was placed on Thursday afternoon. When will the plants be dispatched?
+  type: shipping
+  order: 4851
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Plants are dispatched Monday to Wednesday only, so they never wait in a depot over a weekend.
+  kind: two_types
+  source: v1 test, moved
+  rules_version: 2
+- id: t137
+  text: If my basket is just under fifty pounds, will I pay for delivery?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Great Britain mainland: 2 to 3 working days after dispatch, £4.95, free on orders over £50.'
+  kind: clear
+  source: v1 test, moved
+  rules_version: 2
+- id: t139
+  text: How much does delivery cost to Bristol?
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Great Britain mainland: 2 to 3 working days after dispatch, £4.95, free on orders over £50.'
+  kind: clear
+  source: v1 test, moved
+  rules_version: 2
+- id: t158
+  text: The plant mister I ordered is fine but I've realised I already have one. Could I return it for a refund? It's still sealed. Order 4683.
+  type: returns
+  order: 4683
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Unused pots, tools and accessories can be returned within 14 days of delivery for a full refund.
+  kind: clear
+  source: v1 test, moved
+  rules_version: 2
+- id: t159
+  text: Could you add a small saucer to order 4934? I only placed it this morning.
+  type: order
+  order: 4934
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: An order can be changed or cancelled until it is dispatched.
+  kind: clear
+  source: v1 test, moved
+  rules_version: 2
+- id: t165
+  text: I'd like to cancel the order I placed this morning, please.
+  type: order
+  order: null
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: An order can be changed or cancelled until it is dispatched.
+  kind: no_number
+  source: v1 test, moved
+  rules_version: 2

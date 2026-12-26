@@ -1,0 +1,444 @@
+- id: n141
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Northern Ireland, the Scottish Highlands and the islands: 3 to 5 working days, £7.95.'
+  - - doc: handbook
+      text: 'Add a gift message at checkout: it is printed on a card in the parcel, free of charge, and no prices are included.'
+  note: Belfast is in Northern Ireland
+- id: t018
+  type: damaged
+  order: 4857
+  cover: all
+  answer_spans:
+  - &id002
+    - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+- id: n133
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - &id001
+      doc: products/saucers
+      text: 'To fit our terracotta pots: 12 cm (LM-TS12, £2.00), 15 cm (LM-TS15, £2.50), 19 cm (LM-TS19, £3.50) and 24 cm (LM-TS24, £4.50).'
+- id: t135
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: We do not take orders or payments by phone.
+  note: 'placing an order (Rule 2.2): other'
+- id: n135
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/glazed-ceramic-pots
+      text: 'Three sizes: 12 cm (LM-GC12, £9.00), 15 cm (LM-GC15, £12.00) and 19 cm (LM-GC19, £16.00), each in sage, cream and ink blue.'
+  note: 'the sizes answer it: 15 cm is the next size up'
+- id: n111
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/peace-lily
+      text: The ASPCA Animal Poison Control Center lists the peace lily as toxic to dogs and cats.
+  note: Spathiphyllum is the peace lily
+- id: n155
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/swiss-cheese-plant
+      text: 'Leaves without holes: too little light.'
+  - - doc: care/swiss-cheese-plant
+      text: Give it a moss pole to climb as it grows.
+    - doc: products/moss-pole
+      text: For climbing plants with aerial roots, such as the Swiss cheese plant and philodendrons.
+- id: r03
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Great Britain mainland: 2 to 3 working days after dispatch, £4.95, free on orders over £50.'
+- id: t079
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+- id: t143
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  note: recycling, not a return for a refund
+- id: n029
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Orders can be collected free of charge from our nursery in Frome, Somerset, Wednesday to Saturday, 10am to 4pm.
+- id: n191
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+- id: n031
+  type: order
+  order: 4584
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: In freezing weather we may hold plant orders for a few days and email to say so.
+  note: the new date needs the order; the frost hold is general
+- id: n183
+  type: other
+  order: 4886
+  cover: none
+  answer_spans: null
+  note: the feed sheet says leafy houseplants; nothing on orchids
+- id: t046
+  type: order
+  order: 4860
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: An order can be changed or cancelled until it is dispatched.
+- id: t153
+  type: other
+  order: 4833
+  cover: all
+  answer_spans:
+  - - doc: care/peace-lily
+      text: The ASPCA Animal Poison Control Center lists the peace lily as toxic to dogs and cats.
+- id: t080
+  type: returns
+  order: 4801
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Unused pots, tools and accessories can be returned within 14 days of delivery for a full refund. The customer pays the return postage unless the item arrived faulty. To return something, email us with the order number and the item; we reply with the returns address.
+- id: n127
+  type: other
+  order: 4853
+  cover: all
+  answer_spans:
+  - - *id001
+- id: r11
+  type: order
+  order: 4935
+  cover: none
+  answer_spans: null
+- id: n217
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/areca-palm
+      text: The ASPCA Animal Poison Control Center lists the areca palm as non-toxic to dogs and cats.
+  - - doc: care/areca-palm
+      text: 'Brown tips: dry air or hard water.'
+- id: n119
+  type: other
+  order: 4845
+  cover: all
+  answer_spans:
+  - - doc: care/money-tree
+      text: Never leave it standing in water.
+  note: Pachira aquatica is the money tree
+- id: n149
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/concrete-bowl
+      text: Made for a group of succulents or cacti.
+  - - doc: products/cactus-compost
+      text: For cacti, succulents, aloes and haworthias, and the ponytail palm.
+    - doc: products/houseplant-compost
+      text: For cacti and succulents use our cactus compost; for orchids, our orchid bark.
+    - doc: care/zebra-haworthia
+      text: Use cactus compost.
+    - doc: care/aloe-vera
+      text: Use cactus compost.
+- id: n083
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/plant-mister
+      text: Not for plants with furry leaves, such as African violets.
+- id: t077
+  type: damaged
+  order: 4727
+  cover: all
+  answer_spans:
+  - *id002
+  note: no basil guide, but the damage rule covers any plant
+- id: n013
+  type: returns
+  order: 4557
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Refunds go back to the card or account used to pay, within 5 working days of the return reaching us, or of our reply for a damaged plant.
+- id: t042
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: We deliver to the United Kingdom only.
+    - doc: handbook
+      text: 'Great Britain mainland: 2 to 3 working days after dispatch, £4.95, free on orders over £50.'
+  note: Wales is in the UK and on the Great Britain mainland
+- id: n205
+  type: other
+  order: 4893
+  cover: all
+  answer_spans:
+  - - doc: care/snake-plant
+      text: The ASPCA Animal Poison Control Center lists the snake plant as toxic to dogs and cats.
+  - - doc: care/snake-plant
+      text: 'Let the compost dry out completely between waterings: every two to three weeks in summer, once a month or less in winter.'
+- id: t027
+  type: damaged
+  order: null
+  cover: all
+  answer_spans:
+  - *id002
+- id: n204
+  type: order
+  order: null
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: An order can be changed or cancelled until it is dispatched.
+  - - doc: handbook
+      text: 'Northern Ireland, the Scottish Highlands and the islands: 3 to 5 working days, £7.95.'
+  note: Fort William is in the Scottish Highlands
+- id: t157
+  type: returns
+  order: 4669
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: A pot, tool or accessory that arrives cracked, broken or not working can be returned within 14 days of delivery. Email us a photo of the fault with the order number. We pay the return postage, and we send a replacement or a full refund, whichever the customer prefers.
+  - *id002
+  note: 'two_types: pot named first, equal weight (Rule 2.5)'
+- id: t096
+  type: order
+  order: 4898
+  cover: none
+  answer_spans: null
+- id: n118
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/jade-plant
+      text: Also sold under the name Crassula ovata.
+  - - doc: care/jade-plant
+      text: The ASPCA Animal Poison Control Center lists the jade plant as toxic to dogs and cats.
+- id: n089
+  type: other
+  order: 4816
+  cover: all
+  answer_spans:
+  - - doc: products/watering-can
+      text: Empty it between uses so it does not rust inside.
+- id: n110
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/nursery-pots
+      text: Packs of ten in 9 cm (LM-NP09, £3.00) or 12 cm (LM-NP12, £4.00).
+  - - doc: products/nursery-pots
+      text: Black, recycled plastic, with drainage holes.
+- id: n186
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+- id: t114
+  type: damaged
+  order: 4834
+  cover: all
+  answer_spans:
+  - *id002
+- id: t117
+  type: damaged
+  order: 4716
+  cover: all
+  answer_spans:
+  - *id002
+- id: t115
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+- id: n210
+  type: returns
+  order: 4719
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: A pot, tool or accessory that arrives cracked, broken or not working can be returned within 14 days of delivery. Email us a photo of the fault with the order number. We pay the return postage, and we send a replacement or a full refund, whichever the customer prefers.
+  - - doc: products/gardening-gloves
+      text: Machine washable at 30°C.
+- id: n075
+  type: other
+  order: 4801
+  cover: all
+  answer_spans:
+  - - doc: care/venus-flytrap
+      text: 'Blackened traps: normal as each trap ages, or from triggering it for fun.'
+- id: n036
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/spider-plant
+      text: The ASPCA Animal Poison Control Center lists the spider plant as non-toxic to dogs and cats.
+- id: n165
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Businesses such as cafés, offices and hotels can apply for a trade account by email, with the business name and what they would like to order.
+  - - doc: handbook
+      text: 'Northern Ireland, the Scottish Highlands and the islands: 3 to 5 working days, £7.95.'
+  note: Inverness is in the Scottish Highlands
+- id: t132
+  type: returns
+  order: 4807
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: Unused pots, tools and accessories can be returned within 14 days of delivery for a full refund. The customer pays the return postage unless the item arrived faulty. To return something, email us with the order number and the item; we reply with the returns address.
+  note: exchange not in the documents
+- id: t024
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+- id: t105
+  type: damaged
+  order: 4964
+  cover: all
+  answer_spans:
+  - *id002
+- id: n203
+  type: order
+  order: 4708
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: An order can be changed or cancelled until it is dispatched.
+  - - doc: handbook
+      text: Orders can be collected free of charge from our nursery in Frome, Somerset, Wednesday to Saturday, 10am to 4pm.
+- id: t113
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Orders can be collected free of charge from our nursery in Frome, Somerset, Wednesday to Saturday, 10am to 4pm.
+- id: t010
+  type: other
+  order: null
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: Businesses such as cafés, offices and hotels can apply for a trade account by email, with the business name and what they would like to order. Trade accounts get 15% off, with a minimum order of £250.
+  note: trade account route; the quote itself is not answered
+- id: n032
+  type: order
+  order: 4590
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: We email a tracking link when an order is dispatched.
+- id: t087
+  type: damaged
+  order: 4794
+  cover: all
+  answer_spans:
+  - *id002
+- id: n046
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/christmas-cactus
+      text: The ASPCA Animal Poison Control Center lists the christmas cactus as non-toxic to dogs and cats.
+- id: t074
+  type: order
+  order: 4841
+  cover: none
+  answer_spans: null
+- id: t101
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+- id: t030
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Pots and tools are dispatched on any weekday. An order placed by 12 noon on a dispatch day leaves the same day.
+  - - doc: handbook
+      text: 'Great Britain mainland: 2 to 3 working days after dispatch, £4.95, free on orders over £50.'
+- id: n072
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/calathea
+      text: The leaves fold up at night, which is normal.
+- id: t169
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Northern Ireland, the Scottish Highlands and the islands: 3 to 5 working days, £7.95.'
+- id: t142
+  type: returns
+  order: 4911
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Unused pots, tools and accessories can be returned within 14 days of delivery for a full refund.
+- id: n112
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/devils-ivy
+      text: Water when the top few centimetres of compost are dry, about once a week in summer.
+  note: Epipremnum aureum is devil's ivy
+- id: n023
+  type: order
+  order: 4571
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: An order can be changed or cancelled until it is dispatched.
+- id: n020
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Great Britain mainland: 2 to 3 working days after dispatch, £4.95, free on orders over £50.'

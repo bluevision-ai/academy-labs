@@ -1,0 +1,2486 @@
+- id: n197
+  kind: not_covered
+  type: other
+  difficulty: hard
+  hard: not_covered
+  order: null
+  order_style: none
+  situation: Looking for a present for his father, who has always wanted to try a little tree in a tray.
+  need: Do you sell bonsai trees?
+  must_use: null
+- id: r17
+  kind: grid
+  type: order
+  difficulty: hard
+  hard: no_number
+  order: null
+  order_style: none
+  situation: Placed an order for some pots last week and nothing has arrived.
+  need: Where is my order?
+  must_use: null
+- id: n132
+  kind: exact_term
+  type: other
+  difficulty: hard
+  hard: other_number
+  order: null
+  order_style: none
+  situation: Her dragon tree is still in the 17 cm pot it arrived in, and she would like to raise it up
+    on a wooden stand.
+  need: Will the plant stand take a 17 cm pot?
+  must_use: 17 cm
+- id: n038
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: 4760
+  order_style: digits
+  situation: The dog knocked the aloe vera off the windowsill and chewed a leaf; the owner always thought
+    aloe was good for you.
+  need: Is aloe actually dangerous for dogs?
+  must_use: null
+- id: n123
+  kind: exact_term
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: His Aspidistra elatior sits by a south window and has brown, dry patches on several leaves.
+  need: What is causing the brown patches on my Aspidistra elatior?
+  must_use: Aspidistra elatior
+- id: n017
+  kind: own_words
+  type: shipping
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Wants to order a couple of pots and a trowel set first thing on a Friday morning before work.
+  need: Would they still go out the same day if I order before work?
+  must_use: null
+- id: n171
+  kind: not_covered
+  type: other
+  difficulty: hard
+  hard: not_covered
+  order: null
+  order_style: none
+  situation: Cannot get into his account on the website; the password reset email never arrives.
+  need: Can you help me get back into my account?
+  must_use: null
+- id: n079
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Her clay pots have a white, chalky crust on the outside after a few months.
+  need: What is it, and how do I clean it off?
+  must_use: null
+- id: n034
+  kind: own_words
+  type: order
+  difficulty: hard
+  hard: number_in_words
+  order: 4615
+  order_style: spaced
+  situation: The driver's card says her parcel was left somewhere safe, but she has searched the garden
+    and the shed and asked both neighbours.
+  need: Can you find out where my parcel was actually left?
+  must_use: null
+- id: n189
+  kind: not_covered
+  type: other
+  difficulty: hard
+  hard: not_covered
+  order: null
+  order_style: none
+  situation: Collecting a heavy order from the nursery and will be driving a hired van.
+  need: Is there parking at the nursery?
+  must_use: null
+- id: r15
+  kind: grid
+  type: returns
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Bought a pair of gardening gloves that are too big; they are unworn with the label still
+    on.
+  need: Can I send the gloves back?
+  must_use: null
+- id: n106
+  kind: exact_term
+  type: other
+  difficulty: hard
+  hard: other_number
+  order: null
+  order_style: none
+  situation: Wants to stand a pot on an LM-TS19 on her grandmother's oak sideboard.
+  need: Will water come through the LM-TS19 and mark the wood?
+  must_use: LM-TS19
+- id: n190
+  kind: not_covered
+  type: shipping
+  difficulty: hard
+  hard: not_covered
+  order: null
+  order_style: none
+  situation: Her son is serving with the forces overseas and receives post through a forces postal address.
+  need: Can you deliver pots to a forces postal address?
+  must_use: null
+- id: n092
+  kind: exact_term
+  type: other
+  difficulty: hard
+  hard: other_number
+  order: null
+  order_style: none
+  situation: Is about to cut back a dumb cane and has heard the sap can sting; she has medium-sized hands.
+  need: Are the LM-GG-M gloves the right thing for handling a plant with sap like that?
+  must_use: LM-GG-M
+- id: n109
+  kind: exact_term
+  type: other
+  difficulty: hard
+  hard: other_number
+  order: null
+  order_style: none
+  situation: Choosing an LM-GC12 for a little herb and wondering about the windowsill and the garden table.
+  need: Does the LM-GC12 come with a saucer, and can it go outdoors?
+  must_use: LM-GC12
+- id: n136
+  kind: two_passages
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: About to repot a ponytail palm for the first time.
+  need: Which of your composts should I use for it, and how often should I water it afterwards?
+  must_use: null
+- id: n030
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Runs a small café in Ludlow and wants a dozen plants for the tables and windows.
+  need: Do you do anything special for businesses, and is there a minimum spend?
+  must_use: null
+- id: n073
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: 4797
+  order_style: digits
+  situation: The snake plant has gone soft and mushy where the leaves meet the soil, and one has keeled
+    over.
+  need: Can I save it, and what has gone wrong?
+  must_use: null
+- id: n206
+  kind: two_asks
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Buys for an office in Reading and wants to know the practical details first.
+  need: Do you accept American Express, and what is the smallest order for a trade account?
+  must_use: null
+- id: r03
+  kind: grid
+  type: shipping
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Lives in Norwich and has seen the delivery charge at checkout.
+  need: Is there a point at which delivery becomes free?
+  must_use: null
+- id: n118
+  kind: exact_term
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: A garden centre label says Crassula ovata, and he wonders whether it is the same as the shop's
+    jade plant; he has a dog.
+  need: Is Crassula ovata your jade plant, and is it safe with dogs?
+  must_use: Crassula ovata
+- id: n001
+  kind: own_words
+  type: returns
+  difficulty: clear
+  hard: null
+  order: 4503
+  order_style: digits
+  situation: Bought two glazed pots for a new flat; one is still boxed and unused, and now she sees the
+    colour clashes with her kitchen.
+  need: Can I send the unused pot back for my money, and how do I go about it?
+  must_use: null
+- id: n158
+  kind: two_passages
+  type: other
+  difficulty: clear
+  hard: null
+  order: 4878
+  order_style: digits
+  situation: Both her dragon tree and her spider plant have brown tips on their leaves.
+  need: Why are both plants going brown at the ends, and is it the same reason?
+  must_use: null
+- id: n096
+  kind: exact_term
+  type: other
+  difficulty: hard
+  hard: other_number
+  order: null
+  order_style: none
+  situation: Thinking of buying the LM-MM01 for his mother, who hates changing batteries in gadgets.
+  need: Does the LM-MM01 need batteries?
+  must_use: LM-MM01
+- id: n119
+  kind: exact_term
+  type: other
+  difficulty: clear
+  hard: null
+  order: 4845
+  order_style: digits
+  situation: Her Pachira aquatica with the plaited trunk sits in a saucer that is usually full of water.
+  need: Is it all right to leave my Pachira aquatica standing in water?
+  must_use: Pachira aquatica
+- id: n003
+  kind: own_words
+  type: returns
+  difficulty: clear
+  hard: null
+  order: 4519
+  order_style: digits
+  situation: He ordered a set of little repotting tools as a present, then found his brother already owns
+    one; it is untouched in its wrapping.
+  need: If I send it back, do I have to pay for the postage myself?
+  must_use: null
+- id: n064
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: 4790
+  order_style: digits
+  situation: Lives in Hertfordshire where the kettle furs up quickly, and has just bought her first calathea.
+  need: Is our hard tap water all right for it?
+  must_use: null
+- id: n112
+  kind: exact_term
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: A plant label only says Epipremnum aureum and he has no idea how often to water it.
+  need: How often should I water my Epipremnum aureum?
+  must_use: Epipremnum aureum
+- id: n068
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Bought a ponytail palm with a fat swollen trunk and worries he will forget to water it.
+  need: How often does it need a drink?
+  must_use: null
+- id: n087
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Wants to cut back a woody yucca stem about as thick as a broom handle.
+  need: Will your pruning shears cut through something that thick?
+  must_use: null
+- id: n015
+  kind: own_words
+  type: returns
+  difficulty: clear
+  hard: null
+  order: 4756
+  order_style: digits
+  situation: She paid with PayPal for a pot she is now returning and has never had a refund from an online
+    shop before.
+  need: Will the money come back to PayPal or some other way?
+  must_use: null
+- id: n053
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: His hallway gets almost no daylight, only a small pane of glass above the front door.
+  need: Will a snake plant cope out there?
+  must_use: null
+- id: n145
+  kind: two_passages
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Wants a Boston fern for the bathroom windowsill and is often away for work.
+  need: Is the bathroom a good place for it, and would a self-watering pot keep it going while I am away?
+  must_use: null
+- id: n111
+  kind: exact_term
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Saw a Spathiphyllum on the shop's site and lives with a young cat who chews leaves.
+  need: Is a Spathiphyllum safe to keep with my cat?
+  must_use: Spathiphyllum
+- id: n183
+  kind: not_covered
+  type: other
+  difficulty: hard
+  hard: not_covered
+  order: 4886
+  order_style: digits
+  situation: Has a bottle of the shop's liquid plant food and an orchid that has not flowered in a while.
+  need: Can I use the same plant food on my orchid?
+  must_use: null
+- id: n220
+  kind: two_asks
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Bought a voucher for her neighbour, who has not received the email, and is also curious about
+    when her card was charged.
+  need: Can you resend the voucher email, and is payment taken when I order or when it is sent?
+  must_use: null
+- id: n077
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: The arrowhead vine's newest leaves are coming out a different shape, split into fingers,
+    not like the arrows it had.
+  need: Is it a different plant, or is something wrong?
+  must_use: null
+- id: n219
+  kind: two_asks
+  type: other
+  difficulty: clear
+  hard: null
+  order: 4899
+  order_style: digits
+  situation: Is buying a present for a keen gardener and is looking at the indoor tools.
+  need: What comes in the trowel set, and what is the detachable rose on the watering can for?
+  must_use: null
+- id: n147
+  kind: two_passages
+  type: order
+  difficulty: clear
+  hard: null
+  order: 4663
+  order_style: digits
+  situation: Placed an order earlier today and has realised she forgot a saucer; adding it might also
+    tip her over the amount for free postage.
+  need: Can you add a saucer to my order before it goes, and would that make the delivery free?
+  must_use: null
+- id: n161
+  kind: two_passages
+  type: shipping
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Lives on Shetland and wants to order a plant in January, when it is often icy.
+  need: Will the cold hold my plant up, and how long does delivery to Shetland take?
+  must_use: null
+- id: n160
+  kind: two_passages
+  type: order
+  difficulty: clear
+  hard: null
+  order: 4681
+  order_style: digits
+  situation: Changed her mind about an order placed last night and wants to cancel before anything is
+    posted.
+  need: Please cancel my order, and how long will the refund take?
+  must_use: null
+- id: n026
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Bought an emailed voucher for a colleague's leaving do last week; the colleague says it never
+    came through.
+  need: Could you send the voucher to her again?
+  must_use: null
+- id: n066
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Has a new cyclamen on the kitchen table and has never had one before.
+  need: 'Where do I pour the water: on the top, round the edge, or somewhere else?'
+  must_use: null
+- id: r12
+  kind: grid
+  type: shipping
+  difficulty: hard
+  hard: two_types
+  order: 4940
+  order_style: digits
+  situation: Placed an order for two plants on Friday evening.
+  need: When will my order be dispatched?
+  must_use: null
+- id: n094
+  kind: exact_term
+  type: other
+  difficulty: hard
+  hard: other_number
+  order: 4823
+  order_style: digits
+  situation: The LM-HP01 hanger has arrived and he cannot see anything in the packet to hang it from.
+  need: Should the LM-HP01 have come with a hook, or do I need to get one?
+  must_use: LM-HP01
+- id: n117
+  kind: exact_term
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Bought a Dionaea muscipula and has a bottle of general plant food in the cupboard.
+  need: Can I give my Dionaea muscipula some plant food?
+  must_use: Dionaea muscipula
+- id: n191
+  kind: not_covered
+  type: other
+  difficulty: hard
+  hard: not_covered
+  order: null
+  order_style: none
+  situation: Found the same glazed pot cheaper on another website.
+  need: Will you match the lower price?
+  must_use: null
+- id: n060
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: The African violet flowered when it came, but it has sat on a shelf across the room for months
+    and not one new flower.
+  need: Why won't it flower again?
+  must_use: null
+- id: n176
+  kind: not_covered
+  type: order
+  difficulty: hard
+  hard: not_covered
+  order: 4693
+  order_style: digits
+  situation: Ordered two pots and a moisture meter; only a box with the pots has turned up and the meter
+    is nowhere.
+  need: Is the rest of my order coming separately, or has it been left out?
+  must_use: null
+- id: n014
+  kind: own_words
+  type: returns
+  difficulty: clear
+  hard: null
+  order: 4563
+  order_style: digits
+  situation: Both pots in his order arrived in pieces, so he is sending the whole lot back.
+  need: Will I get the delivery charge back as well as the price of the pots?
+  must_use: null
+- id: n170
+  kind: not_covered
+  type: other
+  difficulty: hard
+  hard: not_covered
+  order: null
+  order_style: none
+  situation: The tall yucca she wanted shows as unavailable on the website.
+  need: When will the yucca be back in stock?
+  must_use: null
+- id: n116
+  kind: exact_term
+  type: other
+  difficulty: clear
+  hard: null
+  order: 4841
+  order_style: digits
+  situation: The leaves in the very middle of her Saintpaulia are going soft and rotten.
+  need: What is causing the rot in the centre of my Saintpaulia?
+  must_use: Saintpaulia
+- id: n035
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: His puppy chewed a leaf off the peace lily and is drooling a little.
+  need: Is this plant poisonous to dogs, and what should I do now?
+  must_use: null
+- id: n099
+  kind: exact_term
+  type: other
+  difficulty: hard
+  hard: other_number
+  order: null
+  order_style: none
+  situation: Wants to repot her orchid into LM-OB05 and would like to know when she will have to do it
+    all again.
+  need: Is LM-OB05 right for a moth orchid, and how long before it needs replacing?
+  must_use: LM-OB05
+- id: n128
+  kind: exact_term
+  type: other
+  difficulty: hard
+  hard: other_number
+  order: null
+  order_style: none
+  situation: Has a devil's ivy in a 15 cm pot and wants to hang it in the macramé hanger by the window.
+  need: Will a 15 cm pot fit in the macramé hanger?
+  must_use: 15 cm
+- id: r09
+  kind: grid
+  type: order
+  difficulty: clear
+  hard: null
+  order: 4922
+  order_style: digits
+  situation: Ordered a peace lily on Monday and has heard nothing since.
+  need: Has my order been sent yet?
+  must_use: null
+- id: r08
+  kind: grid
+  type: returns
+  difficulty: clear
+  hard: null
+  order: 4917
+  order_style: digits
+  situation: The new moisture meter's needle does not move at all, even in a freshly watered pot.
+  need: I'd like to send the meter back for a refund, please.
+  must_use: null
+- id: n007
+  kind: own_words
+  type: damaged
+  difficulty: clear
+  hard: null
+  order: 4548
+  order_style: digits
+  situation: A big cheese plant arrived yesterday with two stems snapped clean off and compost all through
+    the box.
+  need: What happens now, and do I need to post the plant back to you?
+  must_use: null
+- id: n129
+  kind: exact_term
+  type: other
+  difficulty: hard
+  hard: other_number
+  order: 4856
+  order_style: digits
+  situation: Her yucca came in an ugly black plastic pot, 21 cm across, and she would like to hide it
+    in something woven.
+  need: Do you have a basket that will take a 21 cm pot?
+  must_use: 21 cm
+- id: n181
+  kind: not_covered
+  type: other
+  difficulty: hard
+  hard: not_covered
+  order: null
+  order_style: none
+  situation: Manages a small hotel in the Lake District thinking of a business account with the shop;
+    the finance office pays suppliers monthly.
+  need: If we open a trade account, can we pay by invoice at the end of the month?
+  must_use: null
+- id: n169
+  kind: not_covered
+  type: other
+  difficulty: hard
+  hard: not_covered
+  order: null
+  order_style: none
+  situation: Has wanted a fiddle-leaf fig for years after seeing one in a magazine.
+  need: Do you sell fiddle-leaf figs?
+  must_use: null
+- id: n107
+  kind: exact_term
+  type: other
+  difficulty: hard
+  hard: other_number
+  order: 4834
+  order_style: digits
+  situation: Bought an LM-SB21 and is about to tip compost straight into it and plant a palm.
+  need: Can I plant directly into the LM-SB21?
+  must_use: LM-SB21
+- id: n184
+  kind: not_covered
+  type: other
+  difficulty: hard
+  hard: not_covered
+  order: 4889
+  order_style: digits
+  situation: Uses the clay saucers under pots on her patio in Northumberland.
+  need: Can the terracotta saucers be left outside over winter?
+  must_use: null
+- id: n198
+  kind: not_covered
+  type: other
+  difficulty: hard
+  hard: not_covered
+  order: null
+  order_style: none
+  situation: Found white fluffy blobs on the stems of a jade plant she has owned for a year.
+  need: Do you sell a spray or treatment for mealybugs?
+  must_use: null
+- id: n114
+  kind: exact_term
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: The Sansevieria trifasciata in his office has been getting the same weekly drink all year.
+  need: How often should a Sansevieria trifasciata be watered in winter?
+  must_use: Sansevieria trifasciata
+- id: n218
+  kind: two_asks
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Runs a small hotel in Padstow and would like plants for the reception and rooms.
+  need: How do we apply for a trade account, and what do you charge to deliver to Cornwall?
+  must_use: null
+- id: n020
+  kind: own_words
+  type: shipping
+  difficulty: hard
+  hard: other_number
+  order: null
+  order_style: none
+  situation: Lives in Leeds and has about forty pounds' worth of plants and pots in her basket.
+  need: How much will the postage be, and how much more do I need to spend for it to be free?
+  must_use: null
+- id: n215
+  kind: two_asks
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Has a Venus flytrap and a Christmas cactus, and a worry about each.
+  need: Is tap water all right for the flytrap, and why didn't the Christmas cactus flower last winter?
+  must_use: null
+- id: n008
+  kind: own_words
+  type: damaged
+  difficulty: clear
+  hard: null
+  order: 4738
+  order_style: digits
+  situation: Opened a parcel this morning and found tiny flies and little white bugs crawling over the
+    compost of a new prayer plant.
+  need: Will you put this right, and what do you need me to send you?
+  must_use: null
+- id: n065
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Waters his African violet over the top from a jug, and pale blotches have appeared on the
+    furry leaves.
+  need: What is causing the spots, and how should I water it?
+  must_use: null
+- id: n090
+  kind: own_words
+  type: other
+  difficulty: hard
+  hard: number_in_words
+  order: 4819
+  order_style: words
+  situation: Keeps a spider plant in one of the woven seagrass baskets and has been pouring water straight
+    into it.
+  need: Is that the right way to water a plant in the basket?
+  must_use: null
+- id: n061
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Has been watering her aloe every week like her other plants, and it is starting to look sorry
+    for itself.
+  need: How often should I really be watering it?
+  must_use: null
+- id: n075
+  kind: own_words
+  type: other
+  difficulty: hard
+  hard: number_in_words
+  order: 4801
+  order_style: spaced
+  situation: Several of the traps on her son's Venus flytrap have turned black; he has been poking them
+    to watch them snap.
+  need: Is the plant dying?
+  must_use: null
+- id: n115
+  kind: exact_term
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Moved her Ficus benjamina from the hall to the lounge and within a week the floor was covered
+    in leaves.
+  need: Why has my Ficus benjamina dropped so many leaves, and will it recover?
+  must_use: Ficus benjamina
+- id: n049
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Her young dog keeps digging in the begonia pot and pulling up bits of root.
+  need: Is the begonia harmful to dogs, and is digging at it worse than eating the leaves?
+  must_use: null
+- id: n122
+  kind: exact_term
+  type: other
+  difficulty: clear
+  hard: null
+  order: 4849
+  order_style: digits
+  situation: Moved her Schlumbergera to a better spot just as it was covered in buds, and now the buds
+    are falling off.
+  need: Why is my Schlumbergera dropping its buds?
+  must_use: Schlumbergera
+- id: n091
+  kind: exact_term
+  type: other
+  difficulty: hard
+  hard: other_number
+  order: null
+  order_style: none
+  situation: Has a jade plant that he always forgets to water and has been looking at the bigger self-watering
+    pot by its code.
+  need: Would the LM-SW21 be a good home for my jade plant?
+  must_use: LM-SW21
+- id: n217
+  kind: two_asks
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Has an areca palm in a room where the cats sleep, and its fronds are turning brown at the
+    tips.
+  need: Is the areca palm safe for cats, and why are the tips going brown?
+  must_use: null
+- id: n048
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: 4767
+  order_style: digits
+  situation: The dog chewed a branch off the jade plant and seems a bit wobbly on his feet this evening.
+  need: Should I be worried, and what do I do?
+  must_use: null
+- id: n044
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: 4763
+  order_style: digits
+  situation: The cat has started chewing the tips of the tall snake plant by the radiator.
+  need: Is that bad for her, and should I move the plant?
+  must_use: null
+- id: n011
+  kind: own_words
+  type: other
+  difficulty: hard
+  hard: two_types
+  order: 4752
+  order_style: digits
+  situation: He put his new yucca out on the patio for the sunshine and it died a few weeks after it arrived.
+  need: Will you replace it as it died so soon?
+  must_use: null
+- id: n055
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Lives in a basement flat in Edinburgh with one dim corner she would like to brighten up with
+    something green.
+  need: Would the cast iron plant manage in a gloomy corner?
+  must_use: null
+- id: n086
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: It is December and her plants look a bit tired, so she is thinking of giving them some of
+    the plant food.
+  need: Should I feed them now to perk them up?
+  must_use: null
+- id: n070
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: The fern in the living room has gone all crispy and is dropping bits all over the carpet.
+  need: What is making the Boston fern do that?
+  must_use: null
+- id: n005
+  kind: own_words
+  type: returns
+  difficulty: clear
+  hard: null
+  order: 4531
+  order_style: digits
+  situation: Unboxed a wooden plant stand a few days ago and one of the legs is split along the grain.
+  need: Do I pay to send it back, and can I have my money back rather than another stand?
+  must_use: null
+- id: n072
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Noticed late at night that all the leaves of the prayer plant had folded upright; by morning
+    they were flat again.
+  need: Is something wrong with my calathea?
+  must_use: null
+- id: n134
+  kind: exact_term
+  type: other
+  difficulty: hard
+  hard: other_number
+  order: 4860
+  order_style: digits
+  situation: Planning a little desert garden in the 20 cm concrete bowl and worried about water collecting
+    at the bottom.
+  need: Does the 20 cm bowl drain, and how deep is it?
+  must_use: 20 cm
+- id: n022
+  kind: own_words
+  type: shipping
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Works long shifts in Bristol and is hardly ever home in the daytime when parcels come.
+  need: What happens to my parcel if nobody is in when the driver calls?
+  must_use: null
+- id: n093
+  kind: exact_term
+  type: other
+  difficulty: hard
+  hard: other_number
+  order: 4633
+  order_style: digits
+  situation: Bought an LM-TC15 to repot a small cactus and a friend said plastic would be better.
+  need: Is the LM-TC15 actually a good choice for a cactus?
+  must_use: LM-TC15
+- id: n149
+  kind: two_passages
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Wants to plant a zebra haworthia and a small aloe together in one shallow container for the
+    coffee table.
+  need: Which of your bowls or pots suits a group of succulents, and what should I fill it with?
+  must_use: null
+- id: n012
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: She has never kept a fussy plant alive and is nervous about buying a calathea in case it
+    gives up on her in the first weeks.
+  need: What happens if it dies soon after it arrives even though I look after it properly?
+  must_use: null
+- id: n195
+  kind: not_covered
+  type: other
+  difficulty: hard
+  hard: not_covered
+  order: null
+  order_style: none
+  situation: Keeps killing plants and would like to learn properly from someone in person.
+  need: Do you run any plant care classes or workshops?
+  must_use: null
+- id: n154
+  kind: two_passages
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Her spider plant is covered in babies and she would like to give some to friends.
+  need: Can the babies grow into new plants, and do you sell small pots to put them in?
+  must_use: null
+- id: n155
+  kind: two_passages
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: The cheese plant's new leaves are coming out whole, and it is starting to flop over.
+  need: Why are there no holes in the leaves, and what can I give it to grow up?
+  must_use: null
+- id: r14
+  kind: grid
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Wants to give a voucher to a friend who has just moved house.
+  need: What amounts do your gift cards come in?
+  must_use: null
+- id: n036
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Her two cats keep nibbling the long stripy leaves of the spider plant on the bookcase.
+  need: Is it going to do them any harm?
+  must_use: null
+- id: n140
+  kind: two_passages
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Her orchid has finished flowering and its roots are bulging out of the clear pot.
+  need: What do I do with the old flower stem, and how often should it get fresh bark?
+  must_use: null
+- id: n016
+  kind: own_words
+  type: shipping
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: About to order a snake plant late on a Thursday evening and hoping to have it soon.
+  need: When would a plant ordered tonight actually leave you?
+  must_use: null
+- id: n039
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Her terrier dug the cyclamen out of its pot and chewed the round knobbly root underneath.
+  need: How worried should I be?
+  must_use: null
+- id: n002
+  kind: own_words
+  type: returns
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: A healthy fern arrived as part of a bigger order, but she has realised it does not suit her
+    flat and would rather have the money.
+  need: Can I post the fern back to you for a refund?
+  must_use: null
+- id: n157
+  kind: two_passages
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Needs to cut back an overgrown weeping fig and has heard the sap can irritate the skin.
+  need: Which of your tools is right for the stems, and what should I wear on my hands?
+  must_use: null
+- id: n028
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: An older customer who is uneasy typing card details into websites.
+  need: Can I ring you, place the order over the phone and pay that way?
+  must_use: null
+- id: n098
+  kind: exact_term
+  type: other
+  difficulty: hard
+  hard: other_number
+  order: null
+  order_style: none
+  situation: Has two LM-MP60 poles and a cheese plant that has outgrown one of them.
+  need: Can two LM-MP60 poles be joined into one taller pole?
+  must_use: LM-MP60
+- id: n047
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Her elderly cat sleeps on the windowsill next to the orchid and has been chewing its leaves.
+  need: Is the moth orchid poisonous to her?
+  must_use: null
+- id: n166
+  kind: not_covered
+  type: other
+  difficulty: hard
+  hard: not_covered
+  order: null
+  order_style: none
+  situation: Would like to grow her own houseplants from scratch with her children over the Easter holidays.
+  need: Do you sell seeds?
+  must_use: null
+- id: n018
+  kind: own_words
+  type: shipping
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Lives in the Peak District, a cold snap is forecast for next week and he wants to order a
+    plant now.
+  need: Will the frosty weather change when my plant is sent?
+  must_use: null
+- id: n204
+  kind: two_asks
+  type: order
+  difficulty: hard
+  hard: no_number
+  order: null
+  order_style: none
+  situation: Ordered some plants yesterday for her old address, but is moving to Fort William next week.
+  need: Can you change the address on yesterday's order, and how long does delivery take up in the Highlands?
+  must_use: null
+- id: n058
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: The Christmas cactus spent the summer on a south-facing sill and its segments look scorched
+    and reddish.
+  need: Is it too much sun for it, and where should it go?
+  must_use: null
+- id: r01
+  kind: grid
+  type: shipping
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Lives in Newry and is thinking about ordering a couple of plants.
+  need: How much is delivery to Northern Ireland and how long does it take?
+  must_use: null
+- id: n216
+  kind: two_asks
+  type: returns
+  difficulty: clear
+  hard: null
+  order: 4731
+  order_style: digits
+  situation: Wants to send back one unused pot from an order that had a delivery charge.
+  need: Can I return the pot, and will you refund the delivery charge as well?
+  must_use: null
+- id: n209
+  kind: two_asks
+  type: returns
+  difficulty: hard
+  hard: two_types
+  order: null
+  order_style: none
+  situation: Emailed earlier in the week and wonders when to expect a reply; meanwhile the new watering
+    can turns out to leak.
+  need: How quickly do you usually reply to emails, and how do I send back the leaking can?
+  must_use: null
+- id: n085
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Has the bottle of plant food but threw away the box and cannot read the tiny print.
+  need: How much do I put in, and how often?
+  must_use: null
+- id: n102
+  kind: exact_term
+  type: other
+  difficulty: hard
+  hard: other_number
+  order: null
+  order_style: none
+  situation: Has a toddler who grabs anything plastic and is weighing up the LM-PM01 spray bottle for
+    her ferns.
+  need: Is the LM-PM01 glass or plastic, and when in the day is best to use it?
+  must_use: LM-PM01
+- id: n208
+  kind: two_asks
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Only has Tuesdays off work and would like to collect from the nursery; she pays for everything
+    with her phone.
+  need: Can I collect on a Tuesday, and do you take Apple Pay?
+  must_use: null
+- id: n010
+  kind: own_words
+  type: other
+  difficulty: hard
+  hard: two_types
+  order: 4749
+  order_style: digits
+  situation: A peace lily bought three weeks ago has died, although she watered it the way the leaflet
+    said and kept it in the living room.
+  need: Is there anything you can do, as it has not lasted a month?
+  must_use: null
+- id: n078
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: 4805
+  order_style: digits
+  situation: Going on holiday for a fortnight and has a peace lily in one of the pots with a water tank
+    in the bottom.
+  need: Will that pot keep it going while I am away?
+  must_use: null
+- id: n168
+  kind: not_covered
+  type: other
+  difficulty: hard
+  hard: not_covered
+  order: null
+  order_style: none
+  situation: Has a huge cheese plant that is far too heavy for her to repot on her own, and lives within
+    driving distance of the nursery.
+  need: Could I bring it to you and pay someone to repot it for me?
+  must_use: null
+- id: n162
+  kind: two_passages
+  type: other
+  difficulty: clear
+  hard: null
+  order: 4882
+  order_style: digits
+  situation: Bought a Christmas cactus for her gran, whose dog sniffs at everything; since arriving it
+    has been dropping buds.
+  need: Why is it losing its buds, and is it safe with Gran's dog?
+  must_use: null
+- id: n050
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: The trailing ivy on the landing has a few dark berries, and the cat was seen eating one.
+  need: Is ivy poisonous to cats, and are the berries the worst part?
+  must_use: null
+- id: n135
+  kind: exact_term
+  type: other
+  difficulty: hard
+  hard: other_number
+  order: null
+  order_style: none
+  situation: Her calathea arrived in a 14 cm plastic pot and she wants to drop it into a glazed pot.
+  need: Which glazed pot size would a 14 cm pot fit into?
+  must_use: 14 cm
+- id: n101
+  kind: exact_term
+  type: other
+  difficulty: hard
+  hard: other_number
+  order: 4827
+  order_style: digits
+  situation: Has just repotted three plants into LM-HC10 and wonders whether to start feeding them straight
+    away.
+  need: Is there already plant food in LM-HC10, and how long does it last?
+  must_use: LM-HC10
+- id: n013
+  kind: own_words
+  type: returns
+  difficulty: clear
+  hard: null
+  order: 4557
+  order_style: digits
+  situation: Sent back an unused concrete bowl last week and the post office tracking says it reached
+    the shop on Monday.
+  need: When should the money show up on my card?
+  must_use: null
+- id: n211
+  kind: two_asks
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Sending a plant to a friend in York who has just had a baby, and also wants to treat her
+    sister.
+  need: Will the plant's price show on the gift card in the box, and can you email a voucher straight
+    to my sister?
+  must_use: null
+- id: n046
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: His spaniel ate a couple of the pink flowers that dropped off the Christmas cactus.
+  need: Is that going to make him ill?
+  must_use: null
+- id: n133
+  kind: exact_term
+  type: other
+  difficulty: hard
+  hard: other_number
+  order: null
+  order_style: none
+  situation: Bought a cyclamen in a 12 cm pot and wants something underneath so she can water it from
+    below.
+  need: Which saucer fits a 12 cm pot?
+  must_use: 12 cm
+- id: n089
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: 4816
+  order_style: digits
+  situation: Spotted little brown rust marks inside the steel watering can; she tends to leave it half
+    full on the windowsill.
+  need: How do I stop it rusting?
+  must_use: null
+- id: n009
+  kind: own_words
+  type: damaged
+  difficulty: clear
+  hard: null
+  order: 4741
+  order_style: digits
+  situation: A weeping fig delivered nine days ago drops a handful of leaves every day and a couple have
+    gone yellow; he is worried it is dying.
+  need: Is this normal, or did it arrive poorly and should I claim?
+  must_use: null
+- id: n029
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Lives a short drive from Frome, and her mum would like to fetch a plant in person rather
+    than have it posted.
+  need: Can my mum pick it up herself, and on which days?
+  must_use: null
+- id: n019
+  kind: own_words
+  type: shipping
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Has just moved to Orkney and misses buying plants from the shop.
+  need: Do you still deliver up here, and how much and how long does it take?
+  must_use: null
+- id: n052
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: 4771
+  order_style: digits
+  situation: Has a new puppy that chews everything, and a big cheese plant with holey leaves in the lounge.
+  need: Is the Swiss cheese plant dangerous for a puppy?
+  must_use: null
+- id: n097
+  kind: exact_term
+  type: order
+  difficulty: hard
+  hard: other_number
+  order: 4641
+  order_style: digits
+  situation: Ordered the LM-MP90 pole yesterday and has now measured the ceiling height; the shorter LM-MP60
+    would suit better.
+  need: If my order has not gone yet, can you swap the LM-MP90 for the shorter one?
+  must_use: LM-MP90
+- id: n127
+  kind: exact_term
+  type: other
+  difficulty: hard
+  hard: other_number
+  order: 4853
+  order_style: digits
+  situation: Bought the biggest clay pot, the 24 cm one, and forgot to add something to catch the water.
+  need: Do you make a terracotta saucer to fit a 24 cm pot?
+  must_use: 24 cm
+- id: r10
+  kind: grid
+  type: order
+  difficulty: clear
+  hard: null
+  order: 4928
+  order_style: digits
+  situation: Ordered a set of pots last night and has now found the same ones in a cupboard.
+  need: Please cancel my order.
+  must_use: null
+- id: n185
+  kind: not_covered
+  type: other
+  difficulty: hard
+  hard: not_covered
+  order: null
+  order_style: none
+  situation: Is buying the macramé hanger and has nothing to hang it from yet.
+  need: Do you sell a ceiling hook I could add to my order?
+  must_use: null
+- id: n056
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Her son wants a Venus flytrap for his room; the only windowsill faces north.
+  need: Is a north-facing sill bright enough for it?
+  must_use: null
+- id: r16
+  kind: grid
+  type: order
+  difficulty: hard
+  hard: number_in_words
+  order: 4953
+  order_style: words
+  situation: The tracking link in the dispatch email just shows an error page.
+  need: Can you tell me where my parcel is?
+  must_use: null
+- id: n201
+  kind: two_asks
+  type: other
+  difficulty: hard
+  hard: two_types
+  order: null
+  order_style: none
+  situation: Buying a voucher for her cousin and thinking of sending her a plant as well; the cousin lives
+    in County Down.
+  need: How long does a gift card last, and separately, what does delivery to Northern Ireland cost?
+  must_use: null
+- id: n172
+  kind: not_covered
+  type: other
+  difficulty: hard
+  hard: not_covered
+  order: null
+  order_style: none
+  situation: Recently finished a horticulture course and lives near Frome.
+  need: Are you taking on any staff at the nursery?
+  must_use: null
+- id: n177
+  kind: not_covered
+  type: shipping
+  difficulty: hard
+  hard: not_covered
+  order: 4697
+  order_style: digits
+  situation: Lives down a farm track that some delivery firms refuse to drive up, and has just placed
+    an order.
+  need: Which delivery company do you use?
+  must_use: null
+- id: n084
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: 4812
+  order_style: digits
+  situation: The dial on his new soil probe shows 2 in the cactus pot and 2 in the fern pot.
+  need: Does that mean both need watering now?
+  must_use: null
+- id: n173
+  kind: not_covered
+  type: other
+  difficulty: hard
+  hard: not_covered
+  order: null
+  order_style: none
+  situation: Found a money-off code in a gardening magazine, but the website says it is not valid.
+  need: Why won't my discount code work at checkout?
+  must_use: null
+- id: n150
+  kind: two_passages
+  type: shipping
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Lives in Cornwall and is thinking of ordering a couple of pots on Friday after lunch.
+  need: When would they be sent, and how long until they reach me?
+  must_use: null
+- id: n146
+  kind: two_passages
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Lives near Frome and would rather collect than have a plant posted; she only uses PayPal.
+  need: When can I collect from you, and can I pay with PayPal?
+  must_use: null
+- id: n067
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Her mosaic vase has a sort of cup in the middle of the leaves and she is not sure whether
+    water should sit in it.
+  need: Am I meant to pour water into the middle, or just into the soil?
+  must_use: null
+- id: r06
+  kind: grid
+  type: returns
+  difficulty: clear
+  hard: null
+  order: 4904
+  order_style: digits
+  situation: Ordered a glazed pot that turned out too small for her plant; it has not been used.
+  need: Can I return the pot for a refund?
+  must_use: null
+- id: n131
+  kind: exact_term
+  type: other
+  difficulty: hard
+  hard: other_number
+  order: null
+  order_style: none
+  situation: His cheese plant is getting enormous and he wants a 30 cm clay pot to move it into.
+  need: Do you sell a 30 cm terracotta pot?
+  must_use: 30 cm
+- id: n095
+  kind: exact_term
+  type: other
+  difficulty: hard
+  hard: other_number
+  order: null
+  order_style: none
+  situation: Her dog sometimes laps from the watering can, and she has started mixing in the LM-LF01 plant
+    food.
+  need: Is the LM-LF01 harmful if the dog drinks some?
+  must_use: LM-LF01
+- id: n025
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Wants to give her nephew, a student in Durham, a voucher for the shop, but he is not one
+    to spend things quickly.
+  need: How long would he have to use it before it runs out?
+  must_use: null
+- id: r18
+  kind: grid
+  type: damaged
+  difficulty: hard
+  hard: number_in_words
+  order: 4961
+  order_style: words
+  situation: A Boston fern arrived this morning with its fronds crushed flat and half the compost out
+    of the pot.
+  need: What can you do about the damaged fern?
+  must_use: null
+- id: n193
+  kind: not_covered
+  type: other
+  difficulty: hard
+  hard: not_covered
+  order: null
+  order_style: none
+  situation: Has a stack of old black plastic pots from years of buying plants and hates throwing them
+    away.
+  need: Do you take used plastic pots back for reuse or recycling?
+  must_use: null
+- id: n214
+  kind: two_asks
+  type: shipping
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Lives in Swansea and is putting together a basket of pots and tools.
+  need: How much do I need to spend for free delivery, and do pots get sent out on a Friday?
+  must_use: null
+- id: r07
+  kind: grid
+  type: returns
+  difficulty: clear
+  hard: null
+  order: 4911
+  order_style: digits
+  situation: One of the clay saucers arrived snapped in two.
+  need: Can you send me a replacement saucer?
+  must_use: null
+- id: n165
+  kind: two_passages
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Opening a café in Inverness and wants plants supplied regularly at a business price.
+  need: How do we set up a business account, and how long do deliveries take to reach us?
+  must_use: null
+- id: n032
+  kind: own_words
+  type: order
+  difficulty: clear
+  hard: null
+  order: 4590
+  order_style: digits
+  situation: Paid four days ago for some pots; nothing has come and there has been no email with a tracking
+    link.
+  need: Has my order actually been sent, and can I have the tracking?
+  must_use: null
+- id: n059
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: 4782
+  order_style: digits
+  situation: Moved the cheese plant into the conservatory for the summer and a few leaves now have dry,
+    pale burnt patches.
+  need: Where should it live instead?
+  must_use: null
+- id: n121
+  kind: exact_term
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: The last flower has just dropped from her Phalaenopsis and the bare stem is still there.
+  need: Where do I cut the stem on my Phalaenopsis so it flowers again?
+  must_use: Phalaenopsis
+- id: n083
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Bought the glass spray bottle and is going round misting everything, including her furry-leaved
+    violets.
+  need: Is it all right to mist the African violets too?
+  must_use: null
+- id: r13
+  kind: grid
+  type: damaged
+  difficulty: hard
+  hard: two_types
+  order: 4946
+  order_style: digits
+  situation: A dragon tree arrived with its stem bent over and the base soft and smelly.
+  need: I want to send it back and get my money refunded.
+  must_use: null
+- id: n213
+  kind: two_asks
+  type: other
+  difficulty: hard
+  hard: two_types
+  order: 4724
+  order_style: digits
+  situation: A money tree bought three weeks ago has died although she followed the care leaflet; her
+    other plants are doing well.
+  need: Can I have a replacement for the money tree, and should I be feeding the others through the winter?
+  must_use: null
+- id: r04
+  kind: grid
+  type: shipping
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Has a friend in Dublin who would love one of the shop's ferns.
+  need: Do you deliver to the Republic of Ireland?
+  must_use: null
+- id: n021
+  kind: own_words
+  type: shipping
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Her sister lives near Munich and loved the shop's plants when she visited.
+  need: Can you send a plant to my sister in Germany?
+  must_use: null
+- id: n187
+  kind: not_covered
+  type: other
+  difficulty: hard
+  hard: not_covered
+  order: null
+  order_style: none
+  situation: Is on holiday in Somerset next month and would love to look round the nursery and choose
+    a plant on the spot.
+  need: Can I just turn up at Frome, browse and buy, without ordering online first?
+  must_use: null
+- id: n141
+  kind: two_passages
+  type: shipping
+  difficulty: hard
+  hard: two_types
+  order: null
+  order_style: none
+  situation: Wants to send a plant to an old school friend in Belfast as a surprise.
+  need: What will delivery to Belfast cost and how long will it take, and will my friend see the price?
+  must_use: null
+- id: n108
+  kind: exact_term
+  type: other
+  difficulty: hard
+  hard: other_number
+  order: null
+  order_style: none
+  situation: Planted some succulents in an LM-CB20 for the front step in Harrogate, where winters are
+    hard.
+  need: Can the LM-CB20 stay outside all winter without cracking?
+  must_use: LM-CB20
+- id: n100
+  kind: exact_term
+  type: other
+  difficulty: hard
+  hard: other_number
+  order: null
+  order_style: none
+  situation: Tries to avoid peat in the garden for environmental reasons and is looking at LM-CC05 for
+    her succulents.
+  need: Does LM-CC05 contain any peat?
+  must_use: LM-CC05
+- id: n076
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: The flat, round fronds at the back of the staghorn fern have gone brown and papery, and she
+    wants to tidy them off.
+  need: Should I pull the brown bits off?
+  must_use: null
+- id: n148
+  kind: two_passages
+  type: damaged
+  difficulty: clear
+  hard: null
+  order: 4669
+  order_style: digits
+  situation: The dumb cane arrived a fortnight ago and its bottom leaves have started turning yellow one
+    after another.
+  need: Is this normal for a new plant, and if it does die, will you replace it?
+  must_use: null
+- id: n081
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Fancies a macramé hanger for the bay window but is worried about a heavy pot crashing down.
+  need: How much weight will it hold, and does it come with something to hang it from?
+  must_use: null
+- id: n167
+  kind: not_covered
+  type: other
+  difficulty: hard
+  hard: not_covered
+  order: null
+  order_style: none
+  situation: Organising a wedding reception in a barn near Bath and wants lots of greenery just for the
+    day.
+  need: Could we hire plants from you for the weekend and give them back afterwards?
+  must_use: null
+- id: n043
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: 4629
+  order_style: digits
+  situation: Her dog ate a leaf off the money tree and was sick once; she had chosen that plant because
+    she read it was pet-friendly.
+  need: Is being sick expected, or have I got it wrong about it being safe?
+  must_use: null
+- id: n110
+  kind: exact_term
+  type: other
+  difficulty: hard
+  hard: other_number
+  order: null
+  order_style: none
+  situation: Has a windowsill full of cuttings to pot up and is looking at LM-NP12.
+  need: How many pots come in LM-NP12, and do they have holes in the bottom?
+  must_use: LM-NP12
+- id: n144
+  kind: two_passages
+  type: other
+  difficulty: clear
+  hard: null
+  order: 4867
+  order_style: digits
+  situation: Her calathea's leaf edges have gone crispy and brown, and she is wondering about buying the
+    glass spray bottle.
+  need: Why are the edges going crispy, and would misting with your sprayer help?
+  must_use: null
+- id: n199
+  kind: not_covered
+  type: other
+  difficulty: hard
+  hard: not_covered
+  order: null
+  order_style: none
+  situation: Would find it easier to describe her poorly plant by talking to someone than by writing it
+    all down.
+  need: What number can I ring to speak to someone about my plant?
+  must_use: null
+- id: n088
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: His gardening gloves are caked in compost after a big repotting session.
+  need: Can I put them in the washing machine?
+  must_use: null
+- id: n031
+  kind: own_words
+  type: order
+  difficulty: clear
+  hard: null
+  order: 4584
+  order_style: digits
+  situation: Had an email saying her plant order is being held back because of the frost; it is a present
+    she needs by the weekend.
+  need: Can you tell me when my order will now go out?
+  must_use: null
+- id: n138
+  kind: two_passages
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Wants a heartleaf philodendron to climb up something in a shady corner of the study, rather
+    than trail.
+  need: Will it be happy in a shady spot, and is there something you sell for it to climb?
+  must_use: null
+- id: n182
+  kind: not_covered
+  type: shipping
+  difficulty: hard
+  hard: not_covered
+  order: null
+  order_style: none
+  situation: Wants a plant to arrive at her sister's in Chester on her birthday, not before and not after.
+  need: Can I choose the exact day it is delivered?
+  must_use: null
+- id: n180
+  kind: not_covered
+  type: other
+  difficulty: hard
+  hard: not_covered
+  order: null
+  order_style: none
+  situation: Bought a £50 e-voucher yesterday by mistake, meaning to buy the £25 one, and nobody has used
+    it yet.
+  need: Can I cancel the voucher and have my money back on my card?
+  must_use: null
+- id: n196
+  kind: not_covered
+  type: other
+  difficulty: hard
+  hard: not_covered
+  order: null
+  order_style: none
+  situation: Works in an office with no windows at all where real plants have always died.
+  need: Do you sell artificial plants?
+  must_use: null
+- id: n137
+  kind: two_passages
+  type: shipping
+  difficulty: hard
+  hard: two_types
+  order: 4864
+  order_style: digits
+  situation: Placed an order for a plant on Thursday afternoon, to be delivered in Cardiff.
+  need: Which day will it leave you, and how many days after that should it reach me?
+  must_use: null
+- id: n178
+  kind: not_covered
+  type: other
+  difficulty: hard
+  hard: not_covered
+  order: null
+  order_style: none
+  situation: Has a house rabbit that roams the living room freely and nibbles anything at floor level.
+  need: Is the Christmas cactus safe for my rabbit?
+  must_use: null
+- id: n054
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: 4775
+  order_style: digits
+  situation: The devil's ivy in her office has gone plain green and lost the yellow streaks it had when
+    it arrived.
+  need: Why has it lost its colour, and can I get it back?
+  must_use: null
+- id: r11
+  kind: grid
+  type: order
+  difficulty: clear
+  hard: null
+  order: 4935
+  order_style: digits
+  situation: Placed an order in a hurry and cannot remember whether the gloves went in with it; the confirmation
+    email has been deleted.
+  need: Could you tell me what is in my order?
+  must_use: null
+- id: n174
+  kind: not_covered
+  type: other
+  difficulty: hard
+  hard: not_covered
+  order: null
+  order_style: none
+  situation: A student in Leicester furnishing her first rented room on a tight budget.
+  need: Do you do a student discount?
+  must_use: null
+- id: n202
+  kind: two_asks
+  type: returns
+  difficulty: clear
+  hard: null
+  order: 4702
+  order_style: digits
+  situation: Has an unused trowel set to send back, and while writing has a question about her cheese
+    plant.
+  need: Please tell me how to return the trowel set, and also whether a moss pole would suit my cheese
+    plant.
+  must_use: null
+- id: n164
+  kind: two_passages
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: The aloe on his desk has thin, pale leaves that lean towards the window, and it has outgrown
+    its pot.
+  need: Why does it look so stretched, and which compost should I repot it into?
+  must_use: null
+- id: n212
+  kind: two_asks
+  type: other
+  difficulty: clear
+  hard: null
+  order: 4896
+  order_style: digits
+  situation: The orchid's leaves have gone wrinkly, and he is also wondering whether to buy the spray
+    bottle for his ferns.
+  need: Why are the orchid's leaves wrinkled, and is your mister good for ferns?
+  must_use: null
+- id: n104
+  kind: exact_term
+  type: other
+  difficulty: hard
+  hard: other_number
+  order: null
+  order_style: none
+  situation: Has a covered balcony in Brighton and would like the LM-ST30 out there for a herb pot.
+  need: Can the LM-ST30 go outside on a balcony?
+  must_use: LM-ST30
+- id: n045
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: A devil's ivy trails down from the top of the bookcase and the cat bats at the long stems.
+  need: Is it toxic to cats if she bites it?
+  must_use: null
+- id: n139
+  kind: two_passages
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Fancies a peace lily in one of the pots with a water tank, but lives with a cat who chews
+    things.
+  need: Is the peace lily safe with my cat, and would it do well in a self-watering pot?
+  must_use: null
+- id: n143
+  kind: two_passages
+  type: damaged
+  difficulty: clear
+  hard: null
+  order: 4658
+  order_style: digits
+  situation: Both plants in his order came crushed, with stems broken and soil everywhere.
+  need: What will you do about the plants, and will I get my delivery charge back too?
+  must_use: null
+- id: n163
+  kind: two_passages
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: The kalanchoe flowered beautifully when it came but has had no flowers since spring.
+  need: How do I get it to flower again, and where in the house should it live?
+  must_use: null
+- id: n027
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Planning to send an orchid to her mum in Bath for her birthday.
+  need: Can I put a little note in with it, and will Mum see how much I paid?
+  must_use: null
+- id: n203
+  kind: two_asks
+  type: order
+  difficulty: clear
+  hard: null
+  order: 4708
+  order_style: digits
+  situation: Placed a delivery order this morning but has realised he will be passing the Frome nursery
+    on Saturday.
+  need: Please cancel my delivery order, and tell me what time the nursery is open for collections on
+    Saturday.
+  must_use: null
+- id: n063
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Was given an orchid and a friend told her to put ice cubes on it; she is not sure that is
+    right.
+  need: How should I water the orchid?
+  must_use: null
+- id: n080
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Wants to use the clay pots on the patio for herbs and leave them out through the winter in
+    Yorkshire.
+  need: Will the terracotta pots survive the winter outside?
+  must_use: null
+- id: n130
+  kind: exact_term
+  type: other
+  difficulty: hard
+  hard: other_number
+  order: null
+  order_style: none
+  situation: Has taken a pile of cuttings from a friend's aluminium plant and wants small 9 cm pots to
+    root them in.
+  need: Do you sell 9 cm pots, and how many come together?
+  must_use: 9 cm
+- id: n033
+  kind: own_words
+  type: order
+  difficulty: hard
+  hard: number_in_words
+  order: 4602
+  order_style: words
+  situation: Chose to collect from the nursery instead of delivery, but more than a week later no email
+    has come to say it is ready.
+  need: Is my collection order still waiting for me, or has it gone back on the shelf?
+  must_use: null
+- id: n125
+  kind: exact_term
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Her Haworthia fasciata on a south-facing sill has turned reddish brown over the summer.
+  need: Why has my Haworthia fasciata changed colour?
+  must_use: Haworthia fasciata
+- id: r02
+  kind: grid
+  type: shipping
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Wants to order a plant on a Friday and have it as soon as possible.
+  need: If I order a plant on Friday, when will you send it?
+  must_use: null
+- id: n062
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: 4786
+  order_style: digits
+  situation: Came back from a weekend away to find the peace lily collapsed flat over the side of its
+    pot, as if it had fainted.
+  need: Is it dead, or can it come back?
+  must_use: null
+- id: n004
+  kind: own_words
+  type: returns
+  difficulty: clear
+  hard: null
+  order: 4526
+  order_style: digits
+  situation: The metal watering can leaks at the join where the spout meets the body; the first fill dribbled
+    all over the windowsill.
+  need: What do I do to get one that does not leak?
+  must_use: null
+- id: n205
+  kind: two_asks
+  type: other
+  difficulty: clear
+  hard: null
+  order: 4893
+  order_style: digits
+  situation: Has a snake plant and a young dog, and winter is coming.
+  need: Is the snake plant safe for my dog, and how often should I water it over winter?
+  must_use: null
+- id: n186
+  kind: not_covered
+  type: other
+  difficulty: hard
+  hard: not_covered
+  order: null
+  order_style: none
+  situation: Has had her peace lily for a couple of years and the roots are poking out of the bottom.
+  need: How often should a peace lily be repotted, and into what size pot?
+  must_use: null
+- id: n210
+  kind: two_asks
+  type: returns
+  difficulty: clear
+  hard: null
+  order: 4719
+  order_style: digits
+  situation: The new pruning shears will not close properly, and the gloves from the same order are already
+    filthy.
+  need: Can I get the faulty shears replaced, and can the gloves go in the washing machine?
+  must_use: null
+- id: n156
+  kind: two_passages
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Repotted all her plants into the shop's leafy-plant compost last weekend and has the liquid
+    food ready.
+  need: Should I start feeding them now, and is there anything in the new compost already?
+  must_use: null
+- id: n074
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: There is fine, cobwebby stuff between the leaves of the ivy, and the leaves look speckled;
+    the flat is warm and dry.
+  need: What is it and how do I get rid of it?
+  must_use: null
+- id: n051
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: The cat ate some of the pink-spotted plant on the desk and had a mild upset tummy afterwards.
+  need: Is the polka dot plant poisonous to cats?
+  must_use: null
+- id: n124
+  kind: exact_term
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: The bottom of the trunk on her Beaucarnea recurvata feels squashy when she presses it.
+  need: Is a soft trunk on a Beaucarnea recurvata a bad sign?
+  must_use: Beaucarnea recurvata
+- id: n040
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Getting a kitten next month and wants a small palm for the living room.
+  need: Is the parlour palm all right to have with a kitten?
+  must_use: null
+- id: n006
+  kind: own_words
+  type: returns
+  difficulty: hard
+  hard: number_in_words
+  order: 4542
+  order_style: words
+  situation: A clay pot came with a crack running down from the rim; she has kept the box and the packing.
+  need: What do you need from me to sort out the cracked pot?
+  must_use: null
+- id: n069
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Was given a staghorn fern fixed on a piece of wood for the wall, with no pot at all.
+  need: How on earth do I water it?
+  must_use: null
+- id: n142
+  kind: two_passages
+  type: returns
+  difficulty: clear
+  hard: null
+  order: 4652
+  order_style: digits
+  situation: Has an unused pot she no longer needs and wants to plan her budget around the refund.
+  need: Can I still send it back, and how soon after you get it will I see my money?
+  must_use: null
+- id: n103
+  kind: exact_term
+  type: other
+  difficulty: hard
+  hard: other_number
+  order: null
+  order_style: none
+  situation: Has a large clay pot holding a yucca and wants to lift it off the floor on the taller stand,
+    LM-ST50.
+  need: How big a pot will the LM-ST50 take?
+  must_use: LM-ST50
+- id: n057
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: 4778
+  order_style: digits
+  situation: Put the new calathea on the sunniest windowsill to help it settle, and now the leaves look
+    washed out and are curling.
+  need: What am I doing wrong with it?
+  must_use: null
+- id: n024
+  kind: own_words
+  type: order
+  difficulty: hard
+  hard: no_number
+  order: null
+  order_style: none
+  situation: Ordered a tall yucca on Monday, and his partner came home with one from the garden centre
+    the same evening.
+  need: Please cancel my order if it has not been sent yet.
+  must_use: null
+- id: n153
+  kind: two_passages
+  type: other
+  difficulty: clear
+  hard: null
+  order: 4871
+  order_style: digits
+  situation: Has put a snake plant on the new oak stand and is not sure how to look after either.
+  need: How often should I water the snake plant, and does the stand need protecting from the water?
+  must_use: null
+- id: r05
+  kind: grid
+  type: shipping
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: First time buying from the shop and wants to keep an eye on the parcel.
+  need: Will I get a tracking link when my order is on its way?
+  must_use: null
+- id: n023
+  kind: own_words
+  type: order
+  difficulty: clear
+  hard: null
+  order: 4571
+  order_style: digits
+  situation: Placed an order this morning and has only now noticed it is going to her old flat in Swindon.
+  need: Can you change the delivery address on my order before it goes?
+  must_use: null
+- id: n188
+  kind: not_covered
+  type: other
+  difficulty: hard
+  hard: not_covered
+  order: null
+  order_style: none
+  situation: Has the soil probe and an orchid growing in chunky bark.
+  need: Will the moisture meter give a sensible reading in orchid bark?
+  must_use: null
+- id: n071
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: 4793
+  order_style: digits
+  situation: Her cheese plant keeps putting out new leaves, but none of them has the holes she bought
+    it for.
+  need: Why are the new leaves coming out without holes?
+  must_use: null
+- id: n159
+  kind: two_passages
+  type: returns
+  difficulty: clear
+  hard: null
+  order: 4674
+  order_style: digits
+  situation: A shiny glazed pot arrived with a chip and a hairline crack along the bottom.
+  need: Who pays to send it back, and how long until my money comes back?
+  must_use: null
+- id: n151
+  kind: two_passages
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Wants a devil's ivy in the macramé hanger, partly to keep it away from her cat, who climbs.
+  need: Is devil's ivy dangerous to cats, and how do I stop water dripping through the hanger?
+  must_use: null
+- id: n037
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Shares a flat with two curious cats and would love one of the patterned prayer plants for
+    the bedroom.
+  need: Is the calathea safe to have around cats?
+  must_use: null
+- id: n126
+  kind: exact_term
+  type: other
+  difficulty: hard
+  hard: other_number
+  order: null
+  order_style: none
+  situation: Likes the shiny coloured pots and needs a 19 cm one for a plant in the hall.
+  need: Do the glazed pots come in 19 cm, and in which colours?
+  must_use: 19 cm
+- id: n200
+  kind: not_covered
+  type: other
+  difficulty: hard
+  hard: not_covered
+  order: null
+  order_style: none
+  situation: Wants a cheese plant for a corner of a small flat with low ceilings.
+  need: How big will the Swiss cheese plant eventually grow?
+  must_use: null
+- id: n042
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Thinking of a flowering kalanchoe as a birthday present for a friend who has two Labradors.
+  need: Is it a safe plant to give to a home with dogs?
+  must_use: null
+- id: n120
+  kind: exact_term
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Lives in a warm, centrally heated flat in Manchester and has fallen for a trailing Hedera
+    helix.
+  need: Will Hedera helix be happy in a warm, dry flat?
+  must_use: Hedera helix
+- id: n175
+  kind: not_covered
+  type: order
+  difficulty: hard
+  hard: not_covered
+  order: 4688
+  order_style: digits
+  situation: Bought plants for her dental practice's waiting room and the accountant needs proper paperwork
+    showing the VAT.
+  need: Can you send me a VAT invoice for my order?
+  must_use: null
+- id: n152
+  kind: two_passages
+  type: other
+  difficulty: clear
+  hard: null
+  order: 4875
+  order_style: digits
+  situation: Keeps the Venus flytrap in a clay saucer on a wooden windowsill, and the wood under it is
+    getting damp.
+  need: What water should the flytrap stand in, and why is the saucer making the wood wet?
+  must_use: null
+- id: n105
+  kind: exact_term
+  type: other
+  difficulty: hard
+  hard: other_number
+  order: 4830
+  order_style: digits
+  situation: Keeps garden tools in a drawer the grandchildren can reach and is looking at the LM-PS01.
+  need: Do the LM-PS01 shears lock shut so little hands cannot open them?
+  must_use: LM-PS01
+- id: n192
+  kind: not_covered
+  type: other
+  difficulty: hard
+  hard: not_covered
+  order: null
+  order_style: none
+  situation: Wants clay pots as table favours for her wedding, each with a guest's name on it.
+  need: Can you engrave or print names on the pots?
+  must_use: null
+- id: n179
+  kind: not_covered
+  type: other
+  difficulty: hard
+  hard: not_covered
+  order: null
+  order_style: none
+  situation: Her toddler puts everything in his mouth, and there is a peace lily on a low table.
+  need: Is the peace lily dangerous for a small child if he chews a leaf?
+  must_use: null
+- id: n041
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: null
+  order_style: none
+  situation: Wants to hang a Boston fern in the kitchen, where her cat leaps for anything dangling.
+  need: If she gets hold of the fronds, will she be poisoned?
+  must_use: null
+- id: n082
+  kind: own_words
+  type: other
+  difficulty: clear
+  hard: null
+  order: 4808
+  order_style: digits
+  situation: There are pale rings on the top of the new oak plant stand where water ran out of the pot.
+  need: How do I stop it getting marked?
+  must_use: null
+- id: n207
+  kind: two_asks
+  type: damaged
+  difficulty: clear
+  hard: null
+  order: 4713
+  order_style: digits
+  situation: A new parlour palm arrived with little bugs all over the leaves; she also bought a soil probe
+    in the same order.
+  need: What do you need from me about the bugs on the palm, and how deep do I push the moisture meter
+    in?
+  must_use: null
+- id: n113
+  kind: exact_term
+  type: other
+  difficulty: clear
+  hard: null
+  order: 4838
+  order_style: digits
+  situation: Her Chlorophytum comosum has sent out long stems with little plantlets dangling from the
+    ends.
+  need: What do I do with the babies on my Chlorophytum comosum?
+  must_use: Chlorophytum comosum
+- id: n194
+  kind: not_covered
+  type: other
+  difficulty: hard
+  hard: not_covered
+  order: null
+  order_style: none
+  situation: Tries to avoid single-use plastic and wonders what plants are packed in.
+  need: Is your packaging plastic-free and can it go in the household recycling?
+  must_use: null

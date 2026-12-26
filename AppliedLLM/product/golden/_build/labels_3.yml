@@ -1,0 +1,1141 @@
+- id: n190
+  type: shipping
+  order: null
+  cover: none
+  answer_spans: null
+  note: forces addresses not addressed by the UK-only rule
+- id: n167
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  note: null
+- id: n157
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/pruning-shears
+      text: For stems up to 1.5 cm thick.
+  - - doc: products/gardening-gloves
+      text: For repotting and for handling plants whose sap irritates the skin, such as the weeping fig, dumb cane and euphorbias.
+  note: null
+- id: n118
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/jade-plant
+      text: Also sold under the name Crassula ovata.
+  - - doc: care/jade-plant
+      text: The ASPCA Animal Poison Control Center lists the jade plant as toxic to dogs and cats.
+  note: null
+- id: t051
+  type: returns
+  order: 4927
+  cover: all
+  answer_spans:
+  - - &id005
+      doc: handbook
+      text: Live plants cannot be returned for a change of mind.
+  note: null
+- id: t123
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Larkmoss is an online shop selling houseplants, pots and a few garden tools.
+    - &id008
+      doc: handbook
+      text: Orders can be collected free of charge from our nursery in Frome, Somerset, Wednesday to Saturday, 10am to 4pm.
+  note: online shop; nursery for collection only
+- id: n055
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/cast-iron-plant
+      text: Low light; it is one of the few plants that copes with a dim corner.
+  note: null
+- id: n017
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - &id007
+      doc: handbook
+      text: Pots and tools are dispatched on any weekday. An order placed by 12 noon on a dispatch day leaves the same day.
+  note: null
+- id: n059
+  type: other
+  order: 4782
+  cover: all
+  answer_spans:
+  - - doc: care/swiss-cheese-plant
+      text: A metre or two from a sunny window is ideal; direct summer sun scorches the leaves.
+  note: null
+- id: t066
+  type: order
+  order: 4712
+  cover: none
+  answer_spans: null
+  note: null
+- id: n021
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: We deliver to the United Kingdom only.
+  note: null
+- id: n056
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/venus-flytrap
+      text: 'Full sun: a south-facing windowsill.'
+  note: null
+- id: n197
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  note: null
+- id: n210
+  type: returns
+  order: 4719
+  cover: all
+  answer_spans:
+  - - &id001
+      doc: handbook
+      text: A pot, tool or accessory that arrives cracked, broken or not working can be returned within 14 days of delivery. Email us a photo of the fault with the order number. We pay the return postage, and we send a replacement or a full refund, whichever the customer prefers.
+  - - doc: products/gardening-gloves
+      text: Machine washable at 30°C.
+  note: null
+- id: t107
+  type: order
+  order: 4656
+  cover: part
+  answer_spans:
+  - - &id003
+      doc: handbook
+      text: An order can be changed or cancelled until it is dispatched.
+  note: null
+- id: t047
+  type: damaged
+  order: 4708
+  cover: all
+  answer_spans:
+  - - &id006
+      doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo. We send a replacement or refund the plant, whichever the customer prefers.
+  note: null
+- id: n032
+  type: order
+  order: 4590
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: We email a tracking link when an order is dispatched.
+  note: null
+- id: t092
+  type: order
+  order: 4835
+  cover: none
+  answer_spans: null
+  note: null
+- id: n180
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  note: cancelling a gift card purchase not covered; cash rule is about redemption
+- id: n035
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/peace-lily
+      text: The ASPCA Animal Poison Control Center lists the peace lily as toxic to dogs and cats.
+  - - doc: care/peace-lily
+      text: If a pet has eaten any of this plant, call your vet.
+  note: null
+- id: t040
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  note: growing medium of stock plants not stated
+- id: n102
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/plant-mister
+      text: Amber glass, 300 ml, with a brass pump top that gives a fine mist.
+  - - doc: products/plant-mister
+      text: Mist in the morning so the leaves dry by night.
+  note: null
+- id: t067
+  type: returns
+  order: 4697
+  cover: all
+  answer_spans:
+  - - *id001
+  note: null
+- id: t162
+  type: returns
+  order: null
+  cover: all
+  answer_spans:
+  - - &id002
+      doc: handbook
+      text: Unused pots, tools and accessories can be returned within 14 days of delivery for a full refund.
+    - doc: handbook
+      text: Once an order has been dispatched it cannot be changed; unused pots and tools can then be returned as in the Returns section.
+  note: cancel after delivery is a return
+- id: n077
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/arrowhead-vine
+      text: The leaves change shape as the plant ages, from arrow-shaped to lobed.
+  note: null
+- id: d12
+  type: returns
+  order: 4719
+  cover: all
+  answer_spans:
+  - - *id001
+  note: null
+- id: t158
+  type: returns
+  order: 4683
+  cover: all
+  answer_spans:
+  - - *id002
+  note: null
+- id: t178
+  type: returns
+  order: 4664
+  cover: all
+  answer_spans:
+  - - *id001
+  note: pruning saw is not a listed product; tool rule applies
+- id: t126
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - &id012
+      doc: handbook
+      text: Businesses such as cafés, offices and hotels can apply for a trade account by email, with the business name and what they would like to order. Trade accounts get 15% off, with a minimum order of £250.
+  note: null
+- id: n068
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/ponytail-palm
+      text: Water when the compost is completely dry; its swollen trunk stores water.
+  note: null
+- id: n074
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/english-ivy
+      text: 'Fine webbing and speckled leaves: spider mites, which love warm, dry rooms.'
+  - - doc: care/english-ivy
+      text: Rinse the leaves and mist often.
+  note: null
+- id: t139
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - &id004
+      doc: handbook
+      text: 'Great Britain mainland: 2 to 3 working days after dispatch, £4.95, free on orders over £50.'
+  note: null
+- id: n051
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/polka-dot-plant
+      text: The ASPCA Animal Poison Control Center lists the polka dot plant as non-toxic to dogs and cats.
+  note: null
+- id: t014
+  type: order
+  order: 4660
+  cover: none
+  answer_spans: null
+  note: payment on one order needs a look-up (Rule 2.1 test over 2.4)
+- id: n066
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/cyclamen
+      text: Water from below, into the saucer, and never onto the tuber.
+  note: null
+- id: t119
+  type: order
+  order: 4928
+  cover: part
+  answer_spans:
+  - - *id003
+  note: null
+- id: t028
+  type: shipping
+  order: 4776
+  cover: all
+  answer_spans:
+  - - &id010
+      doc: handbook
+      text: 'Northern Ireland, the Scottish Highlands and the islands: 3 to 5 working days, £7.95.'
+  note: Inverness taken as the Scottish Highlands
+- id: n188
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  note: meter sheet does not address bark
+- id: n111
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/peace-lily
+      text: The ASPCA Animal Poison Control Center lists the peace lily as toxic to dogs and cats.
+  note: null
+- id: n140
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/moth-orchid
+      text: After flowering, cut the stem above the second node to flower again.
+  - - doc: products/orchid-bark
+      text: Repot every two years, when the bark breaks down.
+  note: null
+- id: n031
+  type: order
+  order: 4584
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: In freezing weather we may hold plant orders for a few days and email to say so.
+  note: null
+- id: n166
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  note: null
+- id: t160
+  type: order
+  order: 4890
+  cover: part
+  answer_spans:
+  - - *id003
+  note: null
+- id: t155
+  type: shipping
+  order: 4903
+  cover: all
+  answer_spans:
+  - - &id009
+      doc: handbook
+      text: Plants are dispatched Monday to Wednesday only, so they never wait in a depot over a weekend.
+  note: null
+- id: n110
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/nursery-pots
+      text: Packs of ten in 9 cm (LM-NP09, £3.00) or 12 cm (LM-NP12, £4.00).
+  - - doc: products/nursery-pots
+      text: Black, recycled plastic, with drainage holes.
+  note: null
+- id: n155
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/swiss-cheese-plant
+      text: 'Leaves without holes: too little light.'
+  - - doc: care/swiss-cheese-plant
+      text: Give it a moss pole to climb as it grows.
+    - doc: products/moss-pole
+      text: For climbing plants with aerial roots, such as the Swiss cheese plant and philodendrons.
+  note: null
+- id: n062
+  type: other
+  order: 4786
+  cover: all
+  answer_spans:
+  - - doc: care/peace-lily
+      text: It droops dramatically when thirsty and recovers within hours of a drink.
+  note: null
+- id: t020
+  type: damaged
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: A few yellow leaves or some leaf drop in the first two weeks is usually the plant settling into a new home, not damage; its care guide says what is normal.
+  note: fiddle leaf fig has no care guide; settling rule is general
+- id: t001
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  note: null
+- id: n136
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/cactus-compost
+      text: For cacti, succulents, aloes and haworthias, and the ponytail palm.
+  - - doc: care/ponytail-palm
+      text: Water when the compost is completely dry; its swollen trunk stores water.
+  note: null
+- id: n170
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  note: null
+- id: n113
+  type: other
+  order: 4838
+  cover: all
+  answer_spans:
+  - - doc: care/spider-plant
+      text: Babies on long stems can be potted up to make new plants.
+    - doc: products/nursery-pots
+      text: For potting up cuttings and spider plant babies, or to keep a plant in inside a decorative pot.
+  note: null
+- id: n121
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/moth-orchid
+      text: After flowering, cut the stem above the second node to flower again.
+  note: null
+- id: t065
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - *id004
+  note: null
+- id: n033
+  type: order
+  order: 4602
+  cover: part
+  answer_spans:
+  - - doc: handbook
+      text: We keep a collection order for 7 days.
+  note: collection order needing a look-up; Rule 2.1 over 2.4
+- id: n184
+  type: other
+  order: 4889
+  cover: all
+  answer_spans:
+  - - doc: products/terracotta-pots
+      text: 'Frost-resistant but not frost-proof: bring them indoors in winter.'
+  note: saucer sheet silent; pots sheet on the same clay
+- id: n063
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/moth-orchid
+      text: Water once a week by soaking the pot for ten minutes, then let it drain completely.
+  note: null
+- id: n179
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  note: pet safety only; children not covered
+- id: n085
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/liquid-feed
+      text: Add 5 ml to 1 litre of water, every two weeks from March to September.
+  note: null
+- id: t128
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  note: null
+- id: n087
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/pruning-shears
+      text: For stems up to 1.5 cm thick.
+  note: null
+- id: t156
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  note: gift message card stated, wrapping not
+- id: n099
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/orchid-bark
+      text: For moth orchids and other orchids that grow on trees.
+  - - doc: products/orchid-bark
+      text: Repot every two years, when the bark breaks down.
+  note: null
+- id: n008
+  type: damaged
+  order: 4738
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: We send a replacement or refund the plant, whichever the customer prefers.
+  - - doc: handbook
+      text: If a plant arrives damaged, email us within 48 hours of delivery with a photo.
+  note: null
+- id: n076
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/staghorn-fern
+      text: 'Brown shield fronds at the base are normal: they protect the roots. Do not remove them.'
+  note: null
+- id: r14
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: We sell e-gift cards for £10, £25, £50 and £100.
+  note: null
+- id: t022
+  type: returns
+  order: 4652
+  cover: all
+  answer_spans:
+  - - *id005
+  note: null
+- id: t105
+  type: damaged
+  order: 4964
+  cover: all
+  answer_spans:
+  - - *id006
+  note: null
+- id: r13
+  type: damaged
+  order: 4946
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: We send a replacement or refund the plant, whichever the customer prefers. No need to send it back.
+  note: null
+- id: n139
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/peace-lily
+      text: The ASPCA Animal Poison Control Center lists the peace lily as toxic to dogs and cats.
+  - - doc: products/self-watering-pot
+      text: Good for plants that like steady moisture, such as peace lilies, calatheas and ferns.
+  note: null
+- id: t108
+  type: damaged
+  order: 4939
+  cover: all
+  answer_spans:
+  - - *id006
+  note: null
+- id: t134
+  type: damaged
+  order: 4826
+  cover: all
+  answer_spans:
+  - - *id006
+  note: null
+- id: t166
+  type: order
+  order: 4768
+  cover: none
+  answer_spans: null
+  note: holding an order on request not covered
+- id: n145
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/boston-fern
+      text: Bright, indirect light; a bathroom with a window suits it well.
+  - - doc: products/self-watering-pot
+      text: Good for plants that like steady moisture, such as peace lilies, calatheas and ferns.
+  - - doc: products/self-watering-pot
+      text: A reservoir in the base holds up to two weeks of water for a medium plant; a wick draws it up into the compost.
+  note: null
+- id: n156
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/liquid-feed
+      text: Do not feed in winter, or a plant that is dry or newly repotted.
+  - - doc: products/houseplant-compost
+      text: Coir, composted bark, perlite and a slow-release feed that lasts about six weeks.
+  note: null
+- id: n147
+  type: order
+  order: 4663
+  cover: part
+  answer_spans:
+  - - *id003
+  - - *id004
+  note: threshold general; order total needs a look-up
+- id: t141
+  type: returns
+  order: 4769
+  cover: all
+  answer_spans:
+  - - *id001
+    - *id002
+  note: 'dent: faulty rule or ordinary return'
+- id: n206
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: We take Visa, Mastercard and American Express cards, Apple Pay, Google Pay and PayPal.
+  - - doc: handbook
+      text: Trade accounts get 15% off, with a minimum order of £250.
+  note: null
+- id: n075
+  type: other
+  order: 4801
+  cover: all
+  answer_spans:
+  - - doc: care/venus-flytrap
+      text: 'Blackened traps: normal as each trap ages, or from triggering it for fun.'
+  note: null
+- id: r18
+  type: damaged
+  order: 4961
+  cover: all
+  answer_spans:
+  - - *id006
+  note: null
+- id: n128
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/hanging-planter
+      text: Cotton cord, 90 cm long, holds a pot up to 15 cm across and 2 kg in weight.
+  note: null
+- id: t086
+  type: other
+  order: null
+  cover: part
+  answer_spans:
+  - - doc: products/terracotta-pots
+      text: Unglazed clay, fired in Italy.
+  note: origin stated for terracotta only
+- id: n168
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  note: null
+- id: n057
+  type: other
+  order: 4778
+  cover: all
+  answer_spans:
+  - - doc: care/calathea
+      text: Direct sun fades and curls the leaves.
+  note: null
+- id: n093
+  type: other
+  order: 4633
+  cover: all
+  answer_spans:
+  - - doc: products/terracotta-pots
+      text: 'Clay breathes, so compost dries faster than in plastic or glazed pots: good for succulents and cacti, and for anyone who tends to overwater.'
+  note: null
+- id: t013
+  type: returns
+  order: 4693
+  cover: all
+  answer_spans:
+  - - *id002
+  note: null
+- id: n100
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/cactus-compost
+      text: Peat-free.
+  note: null
+- id: n011
+  type: other
+  order: 4752
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: The guarantee does not cover plants kept outdoors, and it gives one replacement per plant.
+  note: guarantee claim weeks after delivery, not arrival damage
+- id: t030
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - *id007
+  - - *id004
+  note: calendar date of the Monday not given
+- id: t171
+  type: returns
+  order: 4706
+  cover: all
+  answer_spans:
+  - - *id002
+  note: null
+- id: t077
+  type: damaged
+  order: 4727
+  cover: all
+  answer_spans:
+  - - *id006
+  note: basil not stocked; damage rule general
+- id: n029
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - *id008
+  note: null
+- id: n203
+  type: order
+  order: 4708
+  cover: part
+  answer_spans:
+  - - *id003
+  - - *id008
+  note: null
+- id: n016
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - *id009
+  note: null
+- id: t033
+  type: damaged
+  order: 4912
+  cover: all
+  answer_spans:
+  - - *id006
+  note: null
+- id: t073
+  type: returns
+  order: 4739
+  cover: all
+  answer_spans:
+  - - *id002
+  note: null
+- id: n193
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  note: null
+- id: n134
+  type: other
+  order: 4860
+  cover: all
+  answer_spans:
+  - - doc: products/concrete-bowl
+      text: 20 cm across and 8 cm deep, with a drainage hole.
+  note: null
+- id: t138
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  note: null
+- id: n154
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/spider-plant
+      text: Babies on long stems can be potted up to make new plants.
+  - - doc: products/nursery-pots
+      text: For potting up cuttings and spider plant babies, or to keep a plant in inside a decorative pot.
+  note: null
+- id: t041
+  type: order
+  order: 4795
+  cover: part
+  answer_spans:
+  - - *id003
+  note: null
+- id: n091
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/self-watering-pot
+      text: Not for succulents, cacti or orchids.
+  note: jade taken as a succulent
+- id: t054
+  type: returns
+  order: 4893
+  cover: all
+  answer_spans:
+  - - *id002
+  note: null
+- id: n192
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  note: null
+- id: t129
+  type: order
+  order: 4648
+  cover: none
+  answer_spans: null
+  note: null
+- id: t049
+  type: returns
+  order: 4743
+  cover: all
+  answer_spans:
+  - - *id001
+  note: null
+- id: n072
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/calathea
+      text: The leaves fold up at night, which is normal.
+  note: null
+- id: t004
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - *id009
+  note: null
+- id: t094
+  type: damaged
+  order: 4919
+  cover: all
+  answer_spans:
+  - - *id006
+  note: null
+- id: t006
+  type: damaged
+  order: 4753
+  cover: all
+  answer_spans:
+  - - *id006
+  note: null
+- id: n038
+  type: other
+  order: 4760
+  cover: all
+  answer_spans:
+  - - doc: care/aloe-vera
+      text: The ASPCA Animal Poison Control Center lists the aloe vera as toxic to dogs and cats.
+  note: null
+- id: n002
+  type: returns
+  order: null
+  cover: all
+  answer_spans:
+  - - *id005
+  note: null
+- id: n036
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/spider-plant
+      text: The ASPCA Animal Poison Control Center lists the spider plant as non-toxic to dogs and cats.
+  note: null
+- id: t012
+  type: returns
+  order: 4732
+  cover: all
+  answer_spans:
+  - - *id001
+  note: grow light not a listed product; accessory rule applies
+- id: n120
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/english-ivy
+      text: Bright, indirect light; a cool room suits it.
+    - doc: care/english-ivy
+      text: 'Fine webbing and speckled leaves: spider mites, which love warm, dry rooms.'
+  note: null
+- id: n013
+  type: returns
+  order: 4557
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Refunds go back to the card or account used to pay, within 5 working days of the return reaching us, or of our reply for a damaged plant.
+  note: null
+- id: n211
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: 'Add a gift message at checkout: it is printed on a card in the parcel, free of charge, and no prices are included.'
+  - - &id011
+      doc: handbook
+      text: They are sent by email, to the buyer or straight to the person receiving them, with a message if you like.
+  note: null
+- id: t095
+  type: damaged
+  order: 4888
+  cover: all
+  answer_spans:
+  - - *id006
+  note: null
+- id: t044
+  type: damaged
+  order: 4659
+  cover: all
+  answer_spans:
+  - - *id006
+  note: null
+- id: n149
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/concrete-bowl
+      text: Made for a group of succulents or cacti.
+  - - doc: products/cactus-compost
+      text: For cacti, succulents, aloes and haworthias, and the ponytail palm.
+    - doc: care/zebra-haworthia
+      text: Use cactus compost.
+    - doc: care/aloe-vera
+      text: Use cactus compost.
+  note: null
+- id: t011
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - *id007
+  note: null
+- id: n073
+  type: other
+  order: 4797
+  cover: all
+  answer_spans:
+  - - doc: care/snake-plant
+      text: 'Soft, yellow or mushy leaves at the base: rot from overwatering.'
+  - - doc: care/snake-plant
+      text: Cut away the soft parts and let it dry out.
+  note: null
+- id: n086
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/liquid-feed
+      text: Do not feed in winter, or a plant that is dry or newly repotted.
+    - doc: products/liquid-feed
+      text: Add 5 ml to 1 litre of water, every two weeks from March to September.
+  note: null
+- id: t027
+  type: damaged
+  order: null
+  cover: all
+  answer_spans:
+  - - *id006
+  note: null
+- id: t104
+  type: damaged
+  order: 4630
+  cover: all
+  answer_spans:
+  - - *id006
+  note: null
+- id: t016
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - *id010
+  note: null
+- id: n109
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/glazed-ceramic-pots
+      text: Each has a drainage hole and a matching saucer.
+  - - doc: products/glazed-ceramic-pots
+      text: Indoor use only.
+  note: null
+- id: n158
+  type: other
+  order: 4878
+  cover: all
+  answer_spans:
+  - - doc: care/dragon-tree
+      text: 'Brown leaf tips: tap water or dry air.'
+  - - doc: care/spider-plant
+      text: 'Brown leaf tips: tap water or dry air.'
+  note: null
+- id: t025
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - *id011
+  note: null
+- id: d20
+  type: returns
+  order: 4760
+  cover: part
+  answer_spans:
+  - - *id002
+  note: exchange for another size not stated
+- id: t090
+  type: damaged
+  order: 4675
+  cover: all
+  answer_spans:
+  - - *id006
+  note: null
+- id: n181
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: handbook
+      text: Payment is taken when the order is placed.
+  note: no invoicing read from payment taken at order
+- id: t010
+  type: other
+  order: null
+  cover: part
+  answer_spans:
+  - - *id012
+  note: quote not covered; trade account route is
+- id: n039
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/cyclamen
+      text: Eating a large amount of the tuber, the bulb-like root, can cause heart rhythm problems, seizures and death.
+  note: null
+- id: t168
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - *id004
+  note: null
+- id: t029
+  type: order
+  order: 4681
+  cover: part
+  answer_spans:
+  - - *id003
+  note: null
+- id: n049
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: care/begonia
+      text: The ASPCA Animal Poison Control Center lists the begonia as toxic to dogs and cats.
+  - - doc: care/begonia
+      text: The part under the soil is the most toxic.
+  note: null
+- id: n071
+  type: other
+  order: 4793
+  cover: all
+  answer_spans:
+  - - doc: care/swiss-cheese-plant
+      text: 'Leaves without holes: too little light.'
+  note: null
+- id: t018
+  type: damaged
+  order: 4857
+  cover: all
+  answer_spans:
+  - - *id006
+  note: null
+- id: t005
+  type: returns
+  order: 4875
+  cover: all
+  answer_spans:
+  - - *id002
+  note: null
+- id: n185
+  type: other
+  order: null
+  cover: none
+  answer_spans: null
+  note: hook not included; whether it is sold not stated
+- id: n132
+  type: other
+  order: null
+  cover: all
+  answer_spans:
+  - - doc: products/plant-stand
+      text: Oiled oak, takes a pot up to 24 cm across.
+  note: null
+- id: t058
+  type: order
+  order: 4770
+  cover: part
+  answer_spans:
+  - - *id003
+  note: null
+- id: t146
+  type: shipping
+  order: null
+  cover: all
+  answer_spans:
+  - - *id004
+  note: null

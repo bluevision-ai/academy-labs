@@ -50,6 +50,20 @@ type per ticket.
 5. **Two requests in one email**: the type of the request the customer wants acted on
    first; if they carry equal weight, the one asked first.
 6. **A plant the customer simply no longer wants** is `returns`.
+7. **A plant that fails weeks later, a claim on the 30-day guarantee, is `other`.** It did
+   not arrive damaged or unhealthy, and the handbook keeps the guarantee apart from its
+   damage rule. "My fern arrived fine but died after three weeks" is `other`; "my fern
+   arrived with brown fronds" is `damaged`. *(Added 2026-12-26 while the key was labelled,
+   before it was frozen and before any search code: the three labellers had read this case
+   two ways.)*
+8. **Where 2.3 ends and 2.7 begins: one week.** A plant the customer says arrived unwell, or
+   that went wrong within seven days of delivery, is `damaged` (even a few yellow leaves the
+   handbook calls settling: the answer is then that sentence). A plant that arrived well and
+   went wrong after seven days is `other` under 2.7.
+9. **Which rule wins.** 2.1 before everything (an email that needs one order looked up is
+   `order`, even about payment or collection); then 2.3 (a damaged plant makes the email
+   `damaged`, even beside a faulty pot or another request); then 2.5. *(8 and 9 added
+   2026-12-26, same stage as 7, after the second reader found the rules gave two answers.)*
 
 ## Rule 3. The order number
 

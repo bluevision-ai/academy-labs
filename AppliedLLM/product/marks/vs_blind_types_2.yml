@@ -1,0 +1,126 @@
+# Blind sample 1, second draw: the TYPE of forty test tickets (session 03, 2026-12-25).
+# Forty tickets you have not seen, drawn at random from the test set, eight of each type,
+# in shuffled order; the set's own labels are not here. (The first draw,
+# vs_blind_types.yml, is kept as marked: the `order` option was missed, a slip in the form.)
+# Label each ticket from the rules alone: golden/rules_v1.md (Rules 1 and 2).
+# Please don't open golden/test.yml while marking.
+- id: t109
+  text: My order 4851 was placed on Thursday afternoon. When will the plants be dispatched?
+  type: order    # returns | shipping | damaged | order | other
+- id: t165
+  text: I'd like to cancel the order I placed this morning, please.
+  type:  order   # returns | shipping | damaged | order | other
+- id: t033
+  text: My hoya arrived this morning with brown, shrivelled leaves. Order number is 49 12.
+  type:  damaged   # returns | shipping | damaged | order | other
+- id: t019
+  text: Can I return a hanging planter I haven't used? It arrived last Tuesday. Order 4632.
+  type: returns    # returns | shipping | damaged | order | other
+- id: t158
+  text: The plant mister I ordered is fine but I've realised I already have one. Could I return it for a refund? It's still sealed. Order 4683.
+  type: returns    # returns | shipping | damaged | order | other
+- id: t035
+  text: The monstera I received today is damaged, and honestly I've gone off the idea anyway. Can I just send it back? Order 4838.
+  type:  returns   # returns | shipping | damaged | order | other
+- id: t011
+  text: If I order pots on a Friday, when will they be sent?
+  type: order    # returns | shipping | damaged | order | other
+- id: t159
+  text: Could you add a small saucer to order 4934? I only placed it this morning.
+  type: order    # returns | shipping | damaged | order | other
+- id: t017
+  text: Can I reserve a plant now and pay for it later?
+  type: order     # returns | shipping | damaged | order | other
+- id: t138
+  text: Do you do table plants for weddings?
+  type: other    # returns | shipping | damaged | order | other
+- id: t057
+  text: Do I have to pay the postage if I send back a pot I just don't like?
+  type: order    # returns | shipping | damaged | order | other
+- id: t072
+  text: The courier says order 4722 was delivered but I haven't received it.
+  type:  order   # returns | shipping | damaged | order | other
+- id: t065
+  text: My last delivery from you took 6 days to Truro. Is that how long it usually takes?
+  type:  shipping   # returns | shipping | damaged | order | other
+- id: t156
+  text: Do you offer gift wrapping?
+  type: other     # returns | shipping | damaged | order | other
+- id: t067
+  text: Hello, the spray bottle I ordered doesn't spray, the trigger is broken. Could I get a refund? Order 4697.
+  type:  damaged   # returns | shipping | damaged | order | other
+- id: t013
+  text: 'Return request please: a terracotta pot, unused. My order was number 46 93.'
+  type:  returns   # returns | shipping | damaged | order | other
+- id: t143
+  text: Do you take back empty plastic nursery pots for recycling?
+  type:  other   # returns | shipping | damaged | order | other
+- id: t042
+  text: Do you deliver to Wales?
+  type:   shipping  # returns | shipping | damaged | order | other
+- id: t020
+  text: The fiddle leaf fig I got this week is dropping leaves like crazy. Help!
+  type:  damaged   # returns | shipping | damaged | order | other
+- id: t130
+  text: Can you confirm you've received my order 4915? I didn't get a confirmation email.
+  type: order    # returns | shipping | damaged | order | other
+- id: t081
+  text: Is there a care guide for the string of hearts from my order, number four nine six one?
+  type:  other   # returns | shipping | damaged | order | other
+- id: t071
+  text: My order 4602 says it was left with a neighbour, but none of my neighbours have it.
+  type: shipping    # returns | shipping | damaged | order | other
+- id: t007
+  text: I'm in Aberdeen. How much is postage for one plant?
+  type: other    # returns | shipping | damaged | order | other
+- id: t022
+  text: Is it possible to return a peace lily? I bought it for my office and we're moving somewhere smaller. Order 4652.
+  type: returns    # returns | shipping | damaged | order | other
+- id: t095
+  text: My zz plant arrived with several stems snapped. It was delivered today. Order 4888.
+  type: damaged    # returns | shipping | damaged | order | other
+- id: t026
+  text: My order 4703 was meant to come in two parcels and only one has arrived. Is the other still on its way?
+  type:  shipping   # returns | shipping | damaged | order | other
+- id: t062
+  text: How often should I water a snake plant?
+  type: other    # returns | shipping | damaged | order | other
+- id: t136
+  text: The string of pearls arrived with most of the strands broken. Order 4624.
+  type:   damaged  # returns | shipping | damaged | order | other
+- id: t039
+  text: The peace lily came this morning and it's completely flopped over, the leaves are limp. Order 4872.
+  type: damaged    # returns | shipping | damaged | order | other
+- id: t004
+  text: I want to order a plant on Thursday. Will it be sent before the weekend?
+  type: order    # returns | shipping | damaged | order | other
+- id: t058
+  text: Please change the address on order 4 7 7 0 to my new flat in Bath.
+  type:  shipping   # returns | shipping | damaged | order | other
+- id: t052
+  text: How do I return garden tools? I bought a trowel set that I no longer need, and it's never been used.
+  type:  returns   # returns | shipping | damaged | order | other
+- id: t134
+  text: My pothos arrived yesterday and the leaves are yellow and soggy. Order 4826.
+  type: damaged    # returns | shipping | damaged | order | other
+- id: t078
+  text: The watering can (2 litre) arrived on the 9th but leaks at the seam. Refund please, order 4955.
+  type:   returns  # returns | shipping | damaged | order | other
+- id: t048
+  text: Hi, the cactus I ordered arrived squashed and broken in half. Order 4785. Photo attached.
+  type: damaged     # returns | shipping | damaged | order | other
+- id: t056
+  text: Has order 4878 left your warehouse yet?
+  type:  order   # returns | shipping | damaged | order | other
+- id: t061
+  text: Is a monstera safe for dogs?
+  type: other    # returns | shipping | damaged | order | other
+- id: t139
+  text: How much does delivery cost to Bristol?
+  type:  order   # returns | shipping | damaged | order | other
+- id: t137
+  text: If my basket is just under fifty pounds, will I pay for delivery?
+  type: order    # returns | shipping | damaged | order | other
+- id: t059
+  text: Is a 30cm pot big enough for a young olive tree?
+  type: other    # returns | shipping | damaged | order | other

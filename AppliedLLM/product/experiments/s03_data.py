@@ -74,7 +74,14 @@ for tid, reps in sorted(h.items()):
     if any(n != old_t for n in news):
         moved.append({"ticket": tid, "stored": old_t, "repeats": news, "key": dev[tid]["type"]})
 reply_moved = sum(any(r["reply"] != s02[int(t[1:])]["reply"] for r in reps) for t, reps in h.items())
-dump("s03_rerun", {"what": "v0.2 (form 1), temperature 0: the stored session-02 run beside three new runs",
+dev_view = {f: ticket_view(rows(path("marks", "dev", f))) for f in (1, 2)}
+dev_tickets = [{"ticket": t, "key": dev[t]["type"],
+                "stored": (s02[int(t[1:])]["record"] or {}).get("type"),
+                "form1": dev_view[1][t]["filed"], "form2": dev_view[2][t]["filed"]}
+               for t in sorted(dev)]
+dump("s03_rerun", {"dev": dev_tickets,
+                   "dev_type": {f: sum(dev_view[f][t]["type_right"] for t in dev) for f in (1, 2)},
+                   "what": "v0.2 (form 1), temperature 0: the stored session-02 run beside three new runs",
                    "tickets": len(h), "runs": 1 + 3, "type_moved": moved,
                    "type_moved_count": len(moved), "reply_text_changed": reply_moved})
 
@@ -214,6 +221,8 @@ for v in ("v0.0", "v0.1", "v0.2"):
     hc[v] = {"hand": sum(hand.values()), "judge": sum(jud.values()),
              "hand_by_cause": {c: hand[c] for c in ("order", "detail", "instruction")},
              "judge_by_cause": {c: jud[c] for c in ("order", "detail", "instruction")},
+             "tickets": [{"id": x["id"], "hand": x["hand"], "judge": x["judge"]}
+                         for x in sorted(js, key=lambda x: x["id"])],
              "hand_causes_marked": v != "v0.0",   # session 01 gave v0.0 no causes
              "differ": [{"ticket": x["id"], "hand": x["hand"], "judge": x["judge"]}
                         for x in js if x["hand"] != x["judge"]],
@@ -258,3 +267,14 @@ dump("s03_board", {
     "judge_check": "pending",   # filled from s03_judge_check once the blind replies are marked
     "passes": passes, "guard_fails": guard_fails,
     "verdict": "ships in v0.3" if passes and not guard_fails else "does not ship"})
+
+# ---------------------------------------------------------------- the golden set's grid (slide 12)
+grid = {ty: {"clear": 0, "hard": 0, "kinds": collections.Counter()} for ty in TYPES}
+for t in test.values():
+    g = grid[t["type"]]
+    g[t["difficulty"]] += 1
+    if t["hard"]:
+        g["kinds"][t["hard"]] += 1
+dump("s03_golden", {"test": len(test), "dev": len(dev), "rules": "golden/rules_v1.md",
+                    "grid": {ty: {"clear": g["clear"], "hard": g["hard"], "kinds": dict(g["kinds"])}
+                             for ty, g in grid.items()}})

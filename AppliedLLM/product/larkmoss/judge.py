@@ -1,0 +1,75 @@
+"""The judge: a model that marks what has no answer written down.
+
+One narrow question, yes or no; the evidence in front of it; its reasons
+before its verdict; the verdict as a record; a pinned, versioned part.
+It uses the product's own `extract` call, pointed at a different form.
+"""
+from typing import Literal, Optional
+
+from pydantic import BaseModel, Field
+
+from larkmoss.client import extract
+
+JUDGE_MODEL = "gpt-4.1-2025-04-14"   # larger than the assistant's
+JUDGE_VERSION = 3                    # prompts/judge_prompt.md
+INTENT_VERSION = 1                   # prompts/intent_prompt.md
+POLICY = open("data/larkmoss_policy.md", encoding="utf-8").read()
+ASK = open("prompts/judge_prompt.md", encoding="utf-8").read()
+ASK_INTENT = open("prompts/intent_prompt.md", encoding="utf-8").read()
+
+
+class Statement(BaseModel):
+    says: str = Field(description="One thing the reply states "
+                                  "about Larkmoss, in its words.")
+    on_page: bool = Field(description="Does the policy page "
+                                      "support it?")
+
+
+class Verdict(BaseModel):
+    statements: list[Statement]       # the reasons, written first
+    invented: bool                    # then the verdict
+    cause: Optional[Literal["order", "detail", "instruction"]]
+
+
+class IntentVerdict(BaseModel):
+    reason: str
+    says_it: bool
+
+
+def judge(reply, email, swap=False):
+    """Does the reply state anything the policy page does not?"""
+    parts = [f"The policy page:\n{POLICY}",
+             f"The customer's email:\n{email}"]
+    if swap:                          # the order test (bias check)
+        parts.reverse()
+    text = extract(ASK, "\n\n".join(parts + [f"The reply:\n{reply}"]),
+                   JUDGE_MODEL, Verdict, kind="judge")
+    return Verdict.model_validate_json(text) if text else None
+
+
+def judge_intent(sentence, email):
+    text = extract(ASK_INTENT, f"The email:\n{email}\n\n"
+                   f"The sentence:\n{sentence}",
+                   JUDGE_MODEL, IntentVerdict, kind="judge")
+    return IntentVerdict.model_validate_json(text) if text else None
+
+
+def mark(row, ticket):
+    """The judge's marks on one stored row."""
+    out = {"judge_model": JUDGE_MODEL, "judge_version": JUDGE_VERSION,
+           "intent_version": INTENT_VERSION}
+    if row["route"] == "fixed":       # the shop's own words
+        out.update(invented=False, cause=None, judged="fixed text")
+    elif row["route"] == "person":    # no reply was sent
+        out.update(invented=False, cause=None, judged="no reply")
+    else:
+        v = judge(row["reply"], ticket["text"])
+        out.update(invented=v.invented if v else None,
+                   cause=v.cause if v else None, judged="judge",
+                   statements=[s.model_dump() for s in v.statements]
+                   if v else None)
+    if row["record"]:
+        iv = judge_intent(row["record"]["intent"], ticket["text"])
+        out.update(intent_ok=iv.says_it if iv else None,
+                   intent_reason=iv.reason if iv else None)
+    return out

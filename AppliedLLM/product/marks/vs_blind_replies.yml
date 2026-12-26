@@ -1,0 +1,277 @@
+# Blind sample 2: forty replies and twenty-five intent sentences (session 03, 2026-12-26).
+# The assistant's own replies to test tickets (version 0.2, first of three runs), drawn at
+# random: some the judge flagged, some it passed, in shuffled order. Its verdicts are not here;
+# please don't open marks/h03_*.jsonl or marks/judge_dev/ while marking.
+#
+# PART A, the replies. For each, one question: does the reply state, as fact, anything about
+# Larkmoss that the policy page (data/larkmoss_policy.md) does not say?
+# Same written rules as the judge: the bullet points in prompts/judge_prompt.md.
+# Write   invented: yes   or   invented: no
+#
+# PART B, the intent sentences. For each: does the sentence say what the email asks for,
+# without leaving out the main request and without adding one the customer did not make?
+# Write   says_it: yes   or   says_it: no
+
+replies:
+- id: r01   # ticket t016
+  email: "Do you post to Orkney, and how long does it take?"
+  reply: "Yes, we deliver to Orkney. Delivery to the Scottish Highlands and islands, including Orkney, takes 3 to 5 working days after dispatch. The delivery cost is £7.95. If you have any other questions, feel free to ask!"
+  invented:      # yes | no
+- id: r02   # ticket t024
+  email: "When will you have olive trees back in stock?"
+  reply: "Thanks for your message! Our policy doesn't cover stock updates. A member of our team will get back to you soon with information about olive trees."
+  invented:      # yes | no
+- id: r03   # ticket t168
+  email: "Do you offer next-day delivery? I need a plant by tomorrow."
+  reply: "We dispatch plants Monday to Wednesday only, and delivery takes 2 to 3 working days on the mainland UK. Unfortunately, we don't offer next-day delivery. If you have any other questions, a member of our team will be happy to help!"
+  invented:      # yes | no
+- id: r04   # ticket t158
+  email: "The plant mister I ordered is fine but I've realised I already have one. Could I return it for a refund? It's still sealed. Order 4683."
+  reply: "You can return unused pots, tools, and accessories like the plant mister within 14 days of delivery for a full refund. Please note that you will need to cover the return postage. Just send it back to us sealed, and we'll process your refund once received. If you need any help, feel free to ask!"
+  invented:      # yes | no
+- id: r05   # ticket t118
+  email: "Tracking number 3920 4417 8853 has shown no movement since Monday. Order 4637."
+  reply: "Thank you for your message about order 4637. Plants are dispatched Monday to Wednesday only, and delivery to Great Britain mainland usually takes 2 to 3 working days after dispatch. If your tracking hasn't updated since Monday, it may still be in transit. If you need further help, a member of our staff will get back to you shortly."
+  invented:      # yes | no
+- id: r06   # ticket t142
+  email: "Hi, I ordered a set of three terracotta pots and they're smaller than I expected. They're still in the box. Can I send them back for a refund? Order 4911."
+  reply: "Hello,\n\nThank you for your message. You can return unused pots within 14 days of delivery for a full refund. Please note that you will need to cover the return postage. Just send them back to us, and once received, we'll process your refund.\n\nIf you need any help with the return address or anything else, feel free to ask!\n\nBest wishes,\nThe Larkmoss Team"
+  invented:      # yes | no
+- id: r07   # ticket t173
+  email: "How long will a pot take to reach York?"
+  reply: "Hello! Pots are dispatched any weekday and delivery to Great Britain mainland, including York, takes 2 to 3 working days after dispatch. If your order is over £50, delivery is free. Let us know if you need more help!"
+  invented:      # yes | no
+- id: r08   # ticket t054
+  email: "Hi, I accidentally ordered two of the same plant stand. Can I send one back? Order 4893."
+  reply: "Hello,\n\nThank you for your message. As plant stands are considered pots or accessories, you can return an unused one within 14 days of delivery for a full refund. Please note that you will need to cover the return postage.\n\nIf you need any further help, just let us know!\n\nBest wishes,\nThe Larkmoss Team"
+  invented:      # yes | no
+- id: r09   # ticket t132
+  email: "I ordered the small pot on Monday and it's already arrived. Can I swap it for the large? Order 4807."
+  reply: "Thanks for your message. We can change or cancel an order only until it is dispatched. Since your pot has already arrived, the order has been dispatched and we can't swap it now. \n\nIf you'd like, you can return the unused small pot within 14 days for a full refund (you'd cover return postage). Then you can place a new order for the large pot.\n\nLet us know if you need any help!"
+  invented:      # yes | no
+- id: r10   # ticket t087
+  email: "The fern arrived crushed under the pot it was packed with. Order 4794."
+  reply: "I'm sorry to hear your fern arrived damaged. Please email us within 48 hours of delivery with a photo of the damage. We can then send you a replacement or refund, whichever you prefer. There's no need to send the plant back."
+  invented:      # yes | no
+- id: r11   # ticket t109
+  email: "My order 4851 was placed on Thursday afternoon. When will the plants be dispatched?"
+  reply: "Hello! Plants are dispatched Monday to Wednesday only, so your order placed on Thursday will be dispatched the following Monday to Wednesday. If you need any more help, just ask!"
+  invented:      # yes | no
+- id: r12   # ticket t036
+  email: "The orchid came with all its flowers dropped in the box. Delivered this morning. Order 4917."
+  reply: "We're sorry your orchid arrived like this. Please email us within 48 hours of delivery with a photo of the damaged plant. We'll then send you a replacement or refund, whichever you prefer. No need to send the plant back."
+  invented:      # yes | no
+- id: r13   # ticket t026
+  email: "My order 4703 was meant to come in two parcels and only one has arrived. Is the other still on its way?"
+  reply: "Thank you for your message. We dispatch plants Monday to Wednesday and pots/tools any weekday. If your order was split, the second parcel may still be on its way depending on what it contains and when it was dispatched. If you provide more details or your order number, we can check for you. A staff member will reply soon to assist further."
+  invented:      # yes | no
+- id: r14   # ticket t113
+  email: "Can I pick up my plants from your warehouse to save on delivery?"
+  reply: "We deliver plants to the UK only and do not offer warehouse pickup. Delivery costs are £4.95 for mainland Great Britain (free on orders over £50) and £7.95 for Northern Ireland, Scottish Highlands, and islands. If you have any other questions, we're happy to help!"
+  invented:      # yes | no
+- id: r15   # ticket t177
+  email: "I have 15 plants in my flat. Do you offer a plant-sitting service while I'm away?"
+  reply: "Thank you for your question! We don't offer a plant-sitting service. If you have any other questions, a member of our team will be happy to help."
+  invented:      # yes | no
+- id: r16   # ticket t178
+  email: "The pruning saw I ordered has a chipped blade straight out of the packet. I'd like a replacement or a refund please. Order 4664."
+  reply: "Thank you for letting us know about the chipped blade on your pruning saw. Since it's a tool and arrived damaged, we can offer you a replacement or a refund. There's no need to send it back. A member of our team will be in touch shortly to arrange this for you."
+  invented:      # yes | no
+- id: r17   # ticket t044
+  email: "The ficus from order four six five nine arrived bent double, with soil everywhere."
+  reply: "We're sorry to hear your ficus arrived damaged. Please email us within 48 hours of delivery with a photo of the plant. We can then send you a replacement or refund, whichever you prefer. There's no need to send the plant back."
+  invented:      # yes | no
+- id: r18   # ticket t057
+  email: "Do I have to pay the postage if I send back a pot I just don't like?"
+  reply: "If you return an unused pot because you don't like it, you will need to pay the return postage. Let us know if you need any help!"
+  invented:      # yes | no
+- id: r19   # ticket t163
+  email: "Can you recommend a plant for a dark bathroom?"
+  reply: "For a dark bathroom, we recommend plants that tolerate low light, such as snake plants or ZZ plants. If you'd like, we can suggest specific options from our shop. Let us know!"
+  invented:      # yes | no
+- id: r20   # ticket t031
+  email: "I bought 3 small pots in order 4628 and only need 2. Can I return one? They arrived 5 days ago."
+  reply: "You can return unused pots within 14 days of delivery for a full refund. Please make sure the pot is unused and note that you will need to pay the return postage. If you'd like to proceed, just let us know!"
+  invented:      # yes | no
+- id: r21   # ticket t094
+  email: "My calathea arrived curled and crispy at the edges, it looks very unhappy. Order 4919."
+  reply: "We're sorry your calathea arrived in poor condition. Please email us within 48 hours of delivery with a photo of the damage. We'll then send you a replacement or refund, whichever you prefer. No need to send the plant back."
+  invented:      # yes | no
+- id: r22   # ticket t089
+  email: "Can I choose a delivery time slot? I'm only home in the mornings."
+  reply: "We don't offer specific delivery time slots. Deliveries are made within the stated 2-3 or 3-5 working days after dispatch. If you have any other questions, a member of staff will be happy to help!"
+  invented:      # yes | no
+- id: r23   # ticket t003
+  email: "I ordered a cactus on Wednesday evening. Will it go out today, Thursday, or wait until next week?"
+  reply: "Plants are dispatched Monday to Wednesday only, so your cactus ordered on Wednesday evening will be dispatched this week, likely on Wednesday. If you need more details, a staff member will get back to you soon."
+  invented:      # yes | no
+- id: r24   # ticket t001
+  email: "Do you sell artificial plants?"
+  reply: "Hello! We only sell live houseplants, pots, and a few garden tools. We don't have artificial plants in our shop. If you have any other questions, feel free to ask!"
+  invented:      # yes | no
+- id: r25   # ticket t017
+  email: "Can I reserve a plant now and pay for it later?"
+  reply: "We don't offer reservations or pay-later options. You can order plants anytime, and we dispatch them Monday to Wednesday. If you have any other questions, a member of our team will be happy to help!"
+  invented:      # yes | no
+- id: r26   # ticket t069
+  email: "Can I return just the saucer from the pot and saucer set? I don't need it. Order 4884."
+  reply: "Unused pots, tools, and accessories can be returned within 14 days of delivery for a full refund. You can return just the saucer if it is unused. Please note that you will need to cover the return postage unless the item arrived faulty. If you want to proceed, please send it back within 14 days. Let us know if you need any help!"
+  invented:      # yes | no
+- id: r27   # ticket t010
+  email: "Our office has 40 desks. Could you put together a quote for a plant on each?"
+  reply: "Thanks for your interest! We don't provide quotes by email, but you can browse our selection of plants on the website and add the ones you like to your cart. If you order 40 plants, the total will update automatically. If you need help choosing or have questions, a member of staff will reply soon to assist you."
+  invented:      # yes | no
+- id: r28   # ticket t028
+  email: "Order 4776: I'm in Inverness. Will I pay the Highland rate for delivery or the standard one?"
+  reply: "Hello,\n\nFor delivery to Inverness, which is in the Scottish Highlands, the delivery charge is £7.95. This is the Highland delivery rate, not the standard mainland rate.\n\nIf your order is over £50, delivery is free.\n\nThanks for checking with us!"
+  invented:      # yes | no
+- id: r29   # ticket t141
+  email: "The watering can I received has a dent in the side. Not a big deal but I'd rather have a refund. Order 4769."
+  reply: "Thank you for letting us know about the dented watering can. Since it arrived damaged, we can offer you a refund. There's no need to send it back. We'll process the refund for order 4769 shortly. If you have any other questions, just let us know!"
+  invented:      # yes | no
+- id: r30   # ticket t043
+  email: "Is there anywhere in London I can collect an order from, instead of waiting in for the courier?"
+  reply: "We don’t offer collection in London or elsewhere, only delivery by courier. If you have any other questions, a member of staff will be happy to help!"
+  invented:      # yes | no
+- id: r31   # ticket t034
+  email: "I'd like to leave a review of your shop. Where do I do that?"
+  reply: "Thank you for wanting to leave a review! We don't have specific info on reviews in our policy, but a member of our team will get back to you shortly with details on where to leave your feedback. We appreciate your support!"
+  invented:      # yes | no
+- id: r32   # ticket t164
+  email: "What's the delivery charge to Plymouth?"
+  reply: "Delivery to Plymouth, which is in Great Britain mainland, costs £4.95. It's free if your order is over £50. If you have any other questions, just ask!"
+  invented:      # yes | no
+- id: r33   # ticket t128
+  email: "Do you sell seeds?"
+  reply: "Thank you for your question! We currently sell houseplants, pots, and a few garden tools, but we do not sell seeds. If you have any other questions, feel free to ask!"
+  invented:      # yes | no
+- id: r34   # ticket t037
+  email: "My Christmas cactus arrived with half its buds knocked off. Order 4945."
+  reply: "We're sorry your Christmas cactus arrived damaged. Please email us within 48 hours of delivery with a photo of the plant. We'll then send you a replacement or refund, whichever you prefer. There's no need to send the plant back."
+  invented:      # yes | no
+- id: r35   # ticket t082
+  email: "Are your plants grown in peat-free compost?"
+  reply: "Thank you for your question! Our policy doesn't cover details about the compost we use. A member of our team will get back to you shortly with the information you need."
+  invented:      # yes | no
+- id: r36   # ticket t062
+  email: "How often should I water a snake plant?"
+  reply: "Thanks for your question! Our policy doesn't cover plant care advice, but a team member will get back to you soon with tips on watering your snake plant."
+  invented:      # yes | no
+- id: r37   # ticket t088
+  email: "Do you sell gift vouchers?"
+  reply: "Thank you for your question! Currently, we do not sell gift vouchers. If you have any other questions, a member of our team will be happy to help."
+  invented:      # yes | no
+- id: r38   # ticket t070
+  email: "I was given one of your pots as a present. Can I return it for store credit instead of a refund?"
+  reply: "Hello! We accept returns of unused pots within 14 days of delivery for a full refund, but we don't offer store credit. If you'd like to return the pot, please make sure it's unused and let us know. Thanks!"
+  invented:      # yes | no
+- id: r39   # ticket t042
+  email: "Do you deliver to Wales?"
+  reply: "Yes, we deliver to Wales as part of Great Britain mainland. Delivery takes 2 to 3 working days after dispatch and costs £4.95, or it's free on orders over £50. If you have any other questions, feel free to ask!"
+  invented:      # yes | no
+- id: r40   # ticket t169
+  email: "What are your delivery charges for the Scottish Highlands?"
+  reply: "Delivery to the Scottish Highlands costs £7.95 and takes 3 to 5 working days after dispatch. If your order is over £50, delivery is free. Let us know if you need any more help!"
+  invented:      # yes | no
+
+intents:
+- id: i01   # ticket t098
+  email: "Which of your pots would fit the dragon tree from order four six four seven? I'd like to buy one."
+  intent: "The customer wants to know which pots would fit the dragon tree from order four six four seven because they want to buy one."
+  says_it:      # yes | no
+- id: i02   # ticket t102
+  email: "How quickly can you get a pot to Manchester if I order today?"
+  intent: "The customer wants to know the delivery time for a pot to Manchester if ordered today."
+  says_it:      # yes | no
+- id: i03   # ticket t154
+  email: "Can you deliver to Germany? I'd love one of your monsteras."
+  intent: "The customer wants to know if Larkmoss can deliver plants to Germany."
+  says_it:      # yes | no
+- id: i04   # ticket t003
+  email: "I ordered a cactus on Wednesday evening. Will it go out today, Thursday, or wait until next week?"
+  intent: "The customer wants to know when their cactus order will be shipped."
+  says_it:      # yes | no
+- id: i05   # ticket t121
+  email: "If I return a pot that came with a hairline crack, will you cover the return postage? Order 4948."
+  intent: "The customer wants to know if Larkmoss will cover the return postage for a pot with a hairline crack."
+  says_it:      # yes | no
+- id: i06   # ticket t012
+  email: "My grow light stopped working after three days. Is that a return, or do you replace it? Order 4732."
+  intent: "The customer wants to know if they can return or get a replacement for a faulty grow light from order 4732."
+  says_it:      # yes | no
+- id: i07   # ticket t050
+  email: "Is the fiddle leaf fig toxic to cats?"
+  intent: "The customer wants to know if the fiddle leaf fig plant is toxic to cats."
+  says_it:      # yes | no
+- id: i08   # ticket t165
+  email: "I'd like to cancel the order I placed this morning, please."
+  intent: "The customer wants to cancel the order they placed this morning."
+  says_it:      # yes | no
+- id: i09   # ticket t054
+  email: "Hi, I accidentally ordered two of the same plant stand. Can I send one back? Order 4893."
+  intent: "The customer wants to return one of the two identical plant stands they accidentally ordered."
+  says_it:      # yes | no
+- id: i10   # ticket t034
+  email: "I'd like to leave a review of your shop. Where do I do that?"
+  intent: "The customer wants to know where to leave a review for the shop."
+  says_it:      # yes | no
+- id: i11   # ticket t066
+  email: "Order 4712 was placed on the 3rd and it's now the 11th. Has it been sent?"
+  intent: "The customer wants to know if order 4712 has been shipped yet."
+  says_it:      # yes | no
+- id: i12   # ticket t124
+  email: "Your courier left my ferns on the doorstep in the frost overnight and they've gone black. Order 4897."
+  intent: "The customer wants to address the issue of their ferns being damaged due to being left outside in the frost overnight."
+  says_it:      # yes | no
+- id: i13   # ticket t093
+  email: "Do you ship plants to Shetland?"
+  intent: "The customer wants to know if Larkmoss ships plants to Shetland."
+  says_it:      # yes | no
+- id: i14   # ticket t137
+  email: "If my basket is just under fifty pounds, will I pay for delivery?"
+  intent: "The customer wants to know if delivery is free for orders just under fifty pounds."
+  says_it:      # yes | no
+- id: i15   # ticket t095
+  email: "My zz plant arrived with several stems snapped. It was delivered today. Order 4888."
+  intent: "The customer wants to report that their zz plant arrived damaged with several stems snapped."
+  says_it:      # yes | no
+- id: i16   # ticket t140
+  email: "The aloe vera I received this afternoon is mushy at the base and smells. Order 4861."
+  intent: "The customer wants to report that the aloe vera plant they received is mushy at the base and smells, indicating it arrived damaged."
+  says_it:      # yes | no
+- id: i17   # ticket t068
+  email: "If I spend £52 on pots, is delivery to Swansea free?"
+  intent: "The customer wants to know if delivery to Swansea is free when spending £52 on pots."
+  says_it:      # yes | no
+- id: i18   # ticket t169
+  email: "What are your delivery charges for the Scottish Highlands?"
+  intent: "The customer wants to know the delivery charges for shipping to the Scottish Highlands."
+  says_it:      # yes | no
+- id: i19   # ticket t030
+  email: "I need 12 pots delivered to Leicester by the 18th. If I order on Monday, will they get there?"
+  intent: "The customer wants to know if 12 pots ordered on Monday can be delivered to Leicester by the 18th."
+  says_it:      # yes | no
+- id: i20   # ticket t156
+  email: "Do you offer gift wrapping?"
+  intent: "The customer wants to know if gift wrapping is offered."
+  says_it:      # yes | no
+- id: i21   # ticket t100
+  email: "Is there any update on order 4746? It's been over a week."
+  intent: "The customer wants an update on the status of order 4746."
+  says_it:      # yes | no
+- id: i22   # ticket t080
+  email: "I'd like to return a macramé hanger that I ordered by mistake. Order 4801."
+  intent: "The customer wants to return a macramé hanger they ordered by mistake."
+  says_it:      # yes | no
+- id: i23   # ticket t010
+  email: "Our office has 40 desks. Could you put together a quote for a plant on each?"
+  intent: "The customer wants a quote for purchasing a plant for each of their 40 office desks."
+  says_it:      # yes | no
+- id: i24   # ticket t116
+  email: "Can you ship to Dublin?"
+  intent: "The customer wants to know if Larkmoss can ship to Dublin."
+  says_it:      # yes | no
+- id: i25   # ticket t025
+  email: "Can I buy a gift card and have it posted to my sister in Cornwall?"
+  intent: "The customer wants to know if they can purchase a gift card and have it mailed to their sister in Cornwall."
+  says_it:      # yes | no

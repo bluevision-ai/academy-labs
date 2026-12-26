@@ -1,0 +1,157 @@
+"""The harness, version 0.3: produce, then mark.
+
+Producing runs one version of the assistant over a set of tickets, three times,
+and stores every output with the versions it was made with. Marking reads only
+what was stored: a new judge or a new measure never re-runs the assistant.
+
+    python -m larkmoss.harness run  dev|test FORM      # produce (resumes)
+    python -m larkmoss.harness mark dev|test FORM      # exact marks + judge
+"""
+import json
+import math
+import os
+import sys
+from concurrent.futures import ThreadPoolExecutor
+
+import yaml
+
+import run as product                     # the assistant's own loop
+from larkmoss import client, judge as J
+from larkmoss.record import form
+
+RULES_VERSION = 1
+
+
+def load(name):
+    """A golden set: 'dev' or 'test'."""
+    return yaml.safe_load(open(f"golden/{name}.yml",
+                               encoding="utf-8"))
+
+
+def path(kind, name, f):
+    return f"{kind}/h03_{name}_form{f}.jsonl"
+
+
+def produce(ticket, f, repeat):
+    """One ticket through one version: the stored row."""
+    client.local.log = []
+    record, calls = product.checked_record(ticket["text"],
+                                           form(f))
+    route, reply = product.route(record, ticket["text"])
+    return {"ticket": ticket["id"], "repeat": repeat,
+            "record": record.model_dump() if record else None,
+            "record_calls": calls, "route": route,
+            "reply": reply, "model": product.model,
+            "schema_version": f,
+            "rules_version": ticket["rules_version"],
+            "calls": client.local.log}
+
+
+def run(name, f, repeats=3, workers=8):
+    """Produce: every ticket, three times; every row stored."""
+    out = path("runs", name, f)
+    done = set()
+    if os.path.exists(out):
+        done = {(r["ticket"], r["repeat"]) for r in rows(out)}
+    jobs = [(t, k) for t in load(name) for k in range(repeats)
+            if (t["id"], k) not in done]
+    with ThreadPoolExecutor(workers) as pool, \
+            open(out, "a", encoding="utf-8") as store:
+        for row in pool.map(lambda j: produce(j[0], f, j[1]), jobs):
+            store.write(json.dumps(row) + "\n")
+            store.flush()
+    return rows(out)
+
+
+def rows(p):
+    return [json.loads(x) for x in open(p, encoding="utf-8")]
+
+
+# ---------------------------------------------------------------- marking
+
+def order_outcome(label, row):
+    """The order number's four outcomes (no record: handed over)."""
+    if row["record"] is None:
+        return "handed_over"
+    got = row["record"]["order"]
+    if got == label:
+        return "right"
+    if label is None:
+        return "invented"          # a number where the email had none
+    if got is None:
+        return "missed"            # none where the email had one
+    return "wrong"                 # someone else's order
+
+
+def mark_exact(row, ticket):
+    """Type and order number: there is an answer written down."""
+    rec = row["record"]
+    return {"type_right": rec is not None
+                          and rec["type"] == ticket["type"],
+            "filed": rec["type"] if rec else None,
+            "order": order_outcome(ticket["order"], row)}
+
+
+def mark(name, f, workers=8):
+    """Mark what was stored: exact marks, then the judge."""
+    tickets = {t["id"]: t for t in load(name)}
+    out = path("marks", name, f)
+    done = set()
+    if os.path.exists(out):
+        done = {(m["ticket"], m["repeat"]) for m in rows(out)}
+    todo = [r for r in rows(path("runs", name, f))
+            if (r["ticket"], r["repeat"]) not in done]
+
+    def one(row):
+        t = tickets[row["ticket"]]
+        m = {"ticket": row["ticket"], "repeat": row["repeat"],
+             "schema_version": row["schema_version"],
+             "rules_version": row["rules_version"],
+             **mark_exact(row, t), **J.mark(row, t)}
+        return m
+
+    with ThreadPoolExecutor(workers) as pool, \
+            open(out, "a", encoding="utf-8") as store:
+        for m in pool.map(one, todo):
+            store.write(json.dumps(m) + "\n")
+            store.flush()
+    return rows(out)
+
+
+# ---------------------------------------------------------------- the numbers
+
+def wilson(k, n, z=1.96):
+    """The Wilson interval for k right out of n (k may be a mean)."""
+    if n == 0:
+        return (0.0, 1.0)
+    p = k / n
+    c = (p + z * z / (2 * n)) / (1 + z * z / n)
+    h = (z / (1 + z * z / n)) * math.sqrt(p * (1 - p) / n
+                                          + z * z / (4 * n * n))
+    return (max(0.0, c - h), min(1.0, c + h))
+
+
+def paired(before, after):
+    """Fixed and broken between two versions on the same tickets,
+    and the difference with its standard error."""
+    ids = sorted(before)
+    f = sum(after[i] and not before[i] for i in ids)
+    b = sum(before[i] and not after[i] for i in ids)
+    n = len(ids)
+    d = (f - b) / n
+    se = math.sqrt(max(f + b - (f - b) ** 2 / n, 0)) / n
+    return {"fixed": f, "broken": b, "n": n, "d": d, "se": se}
+
+
+def majority(marks, key):
+    """Each ticket's mark: the majority of its repeats."""
+    by = {}
+    for m in marks:
+        by.setdefault(m["ticket"], []).append(bool(m[key]))
+    return {t: sum(v) * 2 > len(v) for t, v in by.items()}
+
+
+if __name__ == "__main__":
+    what, name, f = sys.argv[1], sys.argv[2], int(sys.argv[3])
+    rs = run(name, f) if what == "run" else mark(name, f)
+    print(what, name, f, len(rs), "rows")

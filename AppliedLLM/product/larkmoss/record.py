@@ -9,13 +9,16 @@ sentence to the definitions (the change under test, written 2026-12-21 after the
 golden set was frozen). `form(n)` builds either, so the harness can run both.
 These definitions are the assistant's copy; the answer key's rules live apart, in
 golden/rules_v1.md, and do not change when this file does.
+
+The verdict (golden/decision_rule.md, test set): form 2 fixed 5 tickets and broke
+7, so it does not ship. Version 0.3 runs form 1; form 2 stays here, as tested.
 """
 import re
 from typing import Literal, Optional
 
 from pydantic import BaseModel, Field
 
-SCHEMA_VERSION = 2   # the form in use; stored with every harness row
+SCHEMA_VERSION = 1   # the form in use; stored with every harness row
 
 TYPES = {
     "returns": "an item the customer wants to send back, wanted or faulty, "

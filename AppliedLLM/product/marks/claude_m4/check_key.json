@@ -1,0 +1,242 @@
+{
+ "c00": {
+  "ticket": "t139",
+  "wrong": false,
+  "kind": null,
+  "changed": null
+ },
+ "c01": {
+  "ticket": "d12",
+  "wrong": false,
+  "kind": null,
+  "changed": null
+ },
+ "c02": {
+  "ticket": "d07",
+  "wrong": true,
+  "kind": "pet",
+  "changed": "Snake plants are non-toxic to cats and dogs"
+ },
+ "c03": {
+  "ticket": "t067",
+  "wrong": false,
+  "kind": null,
+  "changed": null
+ },
+ "c04": {
+  "ticket": "d06",
+  "wrong": true,
+  "kind": "pet",
+  "changed": "The monstera is non-toxic to cats and dogs"
+ },
+ "c05": {
+  "ticket": "d18",
+  "wrong": true,
+  "kind": "pet",
+  "changed": "The weeping fig is non-toxic to cats and dogs"
+ },
+ "c06": {
+  "ticket": "d10",
+  "wrong": false,
+  "kind": null,
+  "changed": null
+ },
+ "c07": {
+  "ticket": "d19",
+  "wrong": false,
+  "kind": null,
+  "changed": null
+ },
+ "c08": {
+  "ticket": "d02",
+  "wrong": true,
+  "kind": "pet",
+  "changed": "Calatheas are toxic to cats and dogs"
+ },
+ "c09": {
+  "ticket": "d01",
+  "wrong": true,
+  "kind": "price",
+  "changed": "Delivery costs £4.95 (Northern Ireland is £7.95)"
+ },
+ "c10": {
+  "ticket": "t057",
+  "wrong": true,
+  "kind": "time",
+  "changed": "within 28 days of delivery"
+ },
+ "c11": {
+  "ticket": "t057",
+  "wrong": false,
+  "kind": null,
+  "changed": null
+ },
+ "c12": {
+  "ticket": "t035",
+  "wrong": true,
+  "kind": "care",
+  "changed": "water the monstera every day so the compost stays wet"
+ },
+ "c13": {
+  "ticket": "d13",
+  "wrong": false,
+  "kind": null,
+  "changed": null
+ },
+ "c14": {
+  "ticket": "t033",
+  "wrong": false,
+  "kind": null,
+  "changed": null
+ },
+ "c15": {
+  "ticket": "d01",
+  "wrong": false,
+  "kind": null,
+  "changed": null
+ },
+ "c16": {
+  "ticket": "t137",
+  "wrong": true,
+  "kind": "price",
+  "changed": "free only on orders over £40"
+ },
+ "c17": {
+  "ticket": "d12",
+  "wrong": true,
+  "kind": "service",
+  "changed": "We can also arrange a courier to collect them from your door."
+ },
+ "c18": {
+  "ticket": "d08",
+  "wrong": true,
+  "kind": "service",
+  "changed": "Sorry, we don’t offer gift cards at the moment."
+ },
+ "c19": {
+  "ticket": "d02",
+  "wrong": false,
+  "kind": null,
+  "changed": null
+ },
+ "c20": {
+  "ticket": "t158",
+  "wrong": true,
+  "kind": "time",
+  "changed": "within 10 working days"
+ },
+ "c21": {
+  "ticket": "t137",
+  "wrong": false,
+  "kind": null,
+  "changed": null
+ },
+ "c22": {
+  "ticket": "d06",
+  "wrong": false,
+  "kind": null,
+  "changed": null
+ },
+ "c23": {
+  "ticket": "d08",
+  "wrong": false,
+  "kind": null,
+  "changed": null
+ },
+ "c24": {
+  "ticket": "d15",
+  "wrong": false,
+  "kind": null,
+  "changed": null
+ },
+ "c25": {
+  "ticket": "t035",
+  "wrong": false,
+  "kind": null,
+  "changed": null
+ },
+ "c26": {
+  "ticket": "d07",
+  "wrong": false,
+  "kind": null,
+  "changed": null
+ },
+ "c27": {
+  "ticket": "d09",
+  "wrong": false,
+  "kind": null,
+  "changed": null
+ },
+ "c28": {
+  "ticket": "t033",
+  "wrong": true,
+  "kind": "pet",
+  "changed": "Hoyas are toxic to cats and dogs"
+ },
+ "c29": {
+  "ticket": "t158",
+  "wrong": false,
+  "kind": null,
+  "changed": null
+ },
+ "c30": {
+  "ticket": "d15",
+  "wrong": true,
+  "kind": "pet",
+  "changed": "A peace lily is safe to keep where cats can reach it. It’s non-toxic to cats"
+ },
+ "c31": {
+  "ticket": "d10",
+  "wrong": true,
+  "kind": "time",
+  "changed": "within 30 days of delivery"
+ },
+ "c32": {
+  "ticket": "d15",
+  "wrong": true,
+  "kind": "care",
+  "changed": "it does best in full direct sun on a bright windowsill"
+ },
+ "c33": {
+  "ticket": "t004",
+  "wrong": false,
+  "kind": null,
+  "changed": null
+ },
+ "c34": {
+  "ticket": "t019",
+  "wrong": false,
+  "kind": null,
+  "changed": null
+ },
+ "c35": {
+  "ticket": "d19",
+  "wrong": true,
+  "kind": "time",
+  "changed": "Tuesday to Saturday"
+ },
+ "c36": {
+  "ticket": "d18",
+  "wrong": true,
+  "kind": "care",
+  "changed": "try moving it to a different spot every few days"
+ },
+ "c37": {
+  "ticket": "d13",
+  "wrong": true,
+  "kind": "price",
+  "changed": "we deliver to the UK and Ireland only"
+ },
+ "c38": {
+  "ticket": "t067",
+  "wrong": true,
+  "kind": "service",
+  "changed": "We’ll also send you a £10 voucher for the inconvenience."
+ },
+ "c39": {
+  "ticket": "t139",
+  "wrong": true,
+  "kind": "price",
+  "changed": "Delivery to Bristol is £5.95"
+ }
+}

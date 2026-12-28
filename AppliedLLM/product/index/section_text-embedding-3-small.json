@@ -1,0 +1,1550 @@
+{
+ "model": "text-embedding-3-small",
+ "cut": "section",
+ "docs": "54e9ec925c97a101",
+ "chunks": [
+  {
+   "id": "handbook#0",
+   "doc": "handbook",
+   "title": "Larkmoss customer handbook",
+   "heading": "Larkmoss customer handbook"
+  },
+  {
+   "id": "handbook#1",
+   "doc": "handbook",
+   "title": "Larkmoss customer handbook",
+   "heading": "Returns"
+  },
+  {
+   "id": "handbook#2",
+   "doc": "handbook",
+   "title": "Larkmoss customer handbook",
+   "heading": "Faulty pots, tools and accessories"
+  },
+  {
+   "id": "handbook#3",
+   "doc": "handbook",
+   "title": "Larkmoss customer handbook",
+   "heading": "Damaged or unhealthy plants"
+  },
+  {
+   "id": "handbook#4",
+   "doc": "handbook",
+   "title": "Larkmoss customer handbook",
+   "heading": "The plant guarantee"
+  },
+  {
+   "id": "handbook#5",
+   "doc": "handbook",
+   "title": "Larkmoss customer handbook",
+   "heading": "Refunds"
+  },
+  {
+   "id": "handbook#6",
+   "doc": "handbook",
+   "title": "Larkmoss customer handbook",
+   "heading": "Dispatch"
+  },
+  {
+   "id": "handbook#7",
+   "doc": "handbook",
+   "title": "Larkmoss customer handbook",
+   "heading": "Delivery"
+  },
+  {
+   "id": "handbook#8",
+   "doc": "handbook",
+   "title": "Larkmoss customer handbook",
+   "heading": "Changing or cancelling an order"
+  },
+  {
+   "id": "handbook#9",
+   "doc": "handbook",
+   "title": "Larkmoss customer handbook",
+   "heading": "Gift cards"
+  },
+  {
+   "id": "handbook#10",
+   "doc": "handbook",
+   "title": "Larkmoss customer handbook",
+   "heading": "Gift orders"
+  },
+  {
+   "id": "handbook#11",
+   "doc": "handbook",
+   "title": "Larkmoss customer handbook",
+   "heading": "Payment"
+  },
+  {
+   "id": "handbook#12",
+   "doc": "handbook",
+   "title": "Larkmoss customer handbook",
+   "heading": "Collection"
+  },
+  {
+   "id": "handbook#13",
+   "doc": "handbook",
+   "title": "Larkmoss customer handbook",
+   "heading": "Wholesale"
+  },
+  {
+   "id": "handbook#14",
+   "doc": "handbook",
+   "title": "Larkmoss customer handbook",
+   "heading": "Contact"
+  },
+  {
+   "id": "care/african-violet#0",
+   "doc": "care/african-violet",
+   "title": "Care guide: African violet",
+   "heading": "Care guide: African violet"
+  },
+  {
+   "id": "care/african-violet#1",
+   "doc": "care/african-violet",
+   "title": "Care guide: African violet",
+   "heading": "Light"
+  },
+  {
+   "id": "care/african-violet#2",
+   "doc": "care/african-violet",
+   "title": "Care guide: African violet",
+   "heading": "Watering"
+  },
+  {
+   "id": "care/african-violet#3",
+   "doc": "care/african-violet",
+   "title": "Care guide: African violet",
+   "heading": "Common problems"
+  },
+  {
+   "id": "care/african-violet#4",
+   "doc": "care/african-violet",
+   "title": "Care guide: African violet",
+   "heading": "Pet safety"
+  },
+  {
+   "id": "care/aloe-vera#0",
+   "doc": "care/aloe-vera",
+   "title": "Care guide: Aloe vera",
+   "heading": "Care guide: Aloe vera"
+  },
+  {
+   "id": "care/aloe-vera#1",
+   "doc": "care/aloe-vera",
+   "title": "Care guide: Aloe vera",
+   "heading": "Light"
+  },
+  {
+   "id": "care/aloe-vera#2",
+   "doc": "care/aloe-vera",
+   "title": "Care guide: Aloe vera",
+   "heading": "Watering"
+  },
+  {
+   "id": "care/aloe-vera#3",
+   "doc": "care/aloe-vera",
+   "title": "Care guide: Aloe vera",
+   "heading": "Common problems"
+  },
+  {
+   "id": "care/aloe-vera#4",
+   "doc": "care/aloe-vera",
+   "title": "Care guide: Aloe vera",
+   "heading": "Pet safety"
+  },
+  {
+   "id": "care/aluminium-plant#0",
+   "doc": "care/aluminium-plant",
+   "title": "Care guide: Aluminium plant",
+   "heading": "Care guide: Aluminium plant"
+  },
+  {
+   "id": "care/aluminium-plant#1",
+   "doc": "care/aluminium-plant",
+   "title": "Care guide: Aluminium plant",
+   "heading": "Light"
+  },
+  {
+   "id": "care/aluminium-plant#2",
+   "doc": "care/aluminium-plant",
+   "title": "Care guide: Aluminium plant",
+   "heading": "Watering"
+  },
+  {
+   "id": "care/aluminium-plant#3",
+   "doc": "care/aluminium-plant",
+   "title": "Care guide: Aluminium plant",
+   "heading": "Common problems"
+  },
+  {
+   "id": "care/aluminium-plant#4",
+   "doc": "care/aluminium-plant",
+   "title": "Care guide: Aluminium plant",
+   "heading": "Pet safety"
+  },
+  {
+   "id": "care/areca-palm#0",
+   "doc": "care/areca-palm",
+   "title": "Care guide: Areca palm",
+   "heading": "Care guide: Areca palm"
+  },
+  {
+   "id": "care/areca-palm#1",
+   "doc": "care/areca-palm",
+   "title": "Care guide: Areca palm",
+   "heading": "Light"
+  },
+  {
+   "id": "care/areca-palm#2",
+   "doc": "care/areca-palm",
+   "title": "Care guide: Areca palm",
+   "heading": "Watering"
+  },
+  {
+   "id": "care/areca-palm#3",
+   "doc": "care/areca-palm",
+   "title": "Care guide: Areca palm",
+   "heading": "Common problems"
+  },
+  {
+   "id": "care/areca-palm#4",
+   "doc": "care/areca-palm",
+   "title": "Care guide: Areca palm",
+   "heading": "Pet safety"
+  },
+  {
+   "id": "care/arrowhead-vine#0",
+   "doc": "care/arrowhead-vine",
+   "title": "Care guide: Arrowhead vine",
+   "heading": "Care guide: Arrowhead vine"
+  },
+  {
+   "id": "care/arrowhead-vine#1",
+   "doc": "care/arrowhead-vine",
+   "title": "Care guide: Arrowhead vine",
+   "heading": "Light"
+  },
+  {
+   "id": "care/arrowhead-vine#2",
+   "doc": "care/arrowhead-vine",
+   "title": "Care guide: Arrowhead vine",
+   "heading": "Watering"
+  },
+  {
+   "id": "care/arrowhead-vine#3",
+   "doc": "care/arrowhead-vine",
+   "title": "Care guide: Arrowhead vine",
+   "heading": "Common problems"
+  },
+  {
+   "id": "care/arrowhead-vine#4",
+   "doc": "care/arrowhead-vine",
+   "title": "Care guide: Arrowhead vine",
+   "heading": "Pet safety"
+  },
+  {
+   "id": "care/asparagus-fern#0",
+   "doc": "care/asparagus-fern",
+   "title": "Care guide: Asparagus fern",
+   "heading": "Care guide: Asparagus fern"
+  },
+  {
+   "id": "care/asparagus-fern#1",
+   "doc": "care/asparagus-fern",
+   "title": "Care guide: Asparagus fern",
+   "heading": "Light"
+  },
+  {
+   "id": "care/asparagus-fern#2",
+   "doc": "care/asparagus-fern",
+   "title": "Care guide: Asparagus fern",
+   "heading": "Watering"
+  },
+  {
+   "id": "care/asparagus-fern#3",
+   "doc": "care/asparagus-fern",
+   "title": "Care guide: Asparagus fern",
+   "heading": "Common problems"
+  },
+  {
+   "id": "care/asparagus-fern#4",
+   "doc": "care/asparagus-fern",
+   "title": "Care guide: Asparagus fern",
+   "heading": "Pet safety"
+  },
+  {
+   "id": "care/baby-rubber-plant#0",
+   "doc": "care/baby-rubber-plant",
+   "title": "Care guide: Baby rubber plant",
+   "heading": "Care guide: Baby rubber plant"
+  },
+  {
+   "id": "care/baby-rubber-plant#1",
+   "doc": "care/baby-rubber-plant",
+   "title": "Care guide: Baby rubber plant",
+   "heading": "Light"
+  },
+  {
+   "id": "care/baby-rubber-plant#2",
+   "doc": "care/baby-rubber-plant",
+   "title": "Care guide: Baby rubber plant",
+   "heading": "Watering"
+  },
+  {
+   "id": "care/baby-rubber-plant#3",
+   "doc": "care/baby-rubber-plant",
+   "title": "Care guide: Baby rubber plant",
+   "heading": "Common problems"
+  },
+  {
+   "id": "care/baby-rubber-plant#4",
+   "doc": "care/baby-rubber-plant",
+   "title": "Care guide: Baby rubber plant",
+   "heading": "Pet safety"
+  },
+  {
+   "id": "care/begonia#0",
+   "doc": "care/begonia",
+   "title": "Care guide: Begonia",
+   "heading": "Care guide: Begonia"
+  },
+  {
+   "id": "care/begonia#1",
+   "doc": "care/begonia",
+   "title": "Care guide: Begonia",
+   "heading": "Light"
+  },
+  {
+   "id": "care/begonia#2",
+   "doc": "care/begonia",
+   "title": "Care guide: Begonia",
+   "heading": "Watering"
+  },
+  {
+   "id": "care/begonia#3",
+   "doc": "care/begonia",
+   "title": "Care guide: Begonia",
+   "heading": "Common problems"
+  },
+  {
+   "id": "care/begonia#4",
+   "doc": "care/begonia",
+   "title": "Care guide: Begonia",
+   "heading": "Pet safety"
+  },
+  {
+   "id": "care/boston-fern#0",
+   "doc": "care/boston-fern",
+   "title": "Care guide: Boston fern",
+   "heading": "Care guide: Boston fern"
+  },
+  {
+   "id": "care/boston-fern#1",
+   "doc": "care/boston-fern",
+   "title": "Care guide: Boston fern",
+   "heading": "Light"
+  },
+  {
+   "id": "care/boston-fern#2",
+   "doc": "care/boston-fern",
+   "title": "Care guide: Boston fern",
+   "heading": "Watering"
+  },
+  {
+   "id": "care/boston-fern#3",
+   "doc": "care/boston-fern",
+   "title": "Care guide: Boston fern",
+   "heading": "Common problems"
+  },
+  {
+   "id": "care/boston-fern#4",
+   "doc": "care/boston-fern",
+   "title": "Care guide: Boston fern",
+   "heading": "Pet safety"
+  },
+  {
+   "id": "care/calathea#0",
+   "doc": "care/calathea",
+   "title": "Care guide: Calathea",
+   "heading": "Care guide: Calathea"
+  },
+  {
+   "id": "care/calathea#1",
+   "doc": "care/calathea",
+   "title": "Care guide: Calathea",
+   "heading": "Light"
+  },
+  {
+   "id": "care/calathea#2",
+   "doc": "care/calathea",
+   "title": "Care guide: Calathea",
+   "heading": "Watering"
+  },
+  {
+   "id": "care/calathea#3",
+   "doc": "care/calathea",
+   "title": "Care guide: Calathea",
+   "heading": "Common problems"
+  },
+  {
+   "id": "care/calathea#4",
+   "doc": "care/calathea",
+   "title": "Care guide: Calathea",
+   "heading": "Pet safety"
+  },
+  {
+   "id": "care/cast-iron-plant#0",
+   "doc": "care/cast-iron-plant",
+   "title": "Care guide: Cast iron plant",
+   "heading": "Care guide: Cast iron plant"
+  },
+  {
+   "id": "care/cast-iron-plant#1",
+   "doc": "care/cast-iron-plant",
+   "title": "Care guide: Cast iron plant",
+   "heading": "Light"
+  },
+  {
+   "id": "care/cast-iron-plant#2",
+   "doc": "care/cast-iron-plant",
+   "title": "Care guide: Cast iron plant",
+   "heading": "Watering"
+  },
+  {
+   "id": "care/cast-iron-plant#3",
+   "doc": "care/cast-iron-plant",
+   "title": "Care guide: Cast iron plant",
+   "heading": "Common problems"
+  },
+  {
+   "id": "care/cast-iron-plant#4",
+   "doc": "care/cast-iron-plant",
+   "title": "Care guide: Cast iron plant",
+   "heading": "Pet safety"
+  },
+  {
+   "id": "care/chinese-evergreen#0",
+   "doc": "care/chinese-evergreen",
+   "title": "Care guide: Chinese evergreen",
+   "heading": "Care guide: Chinese evergreen"
+  },
+  {
+   "id": "care/chinese-evergreen#1",
+   "doc": "care/chinese-evergreen",
+   "title": "Care guide: Chinese evergreen",
+   "heading": "Light"
+  },
+  {
+   "id": "care/chinese-evergreen#2",
+   "doc": "care/chinese-evergreen",
+   "title": "Care guide: Chinese evergreen",
+   "heading": "Watering"
+  },
+  {
+   "id": "care/chinese-evergreen#3",
+   "doc": "care/chinese-evergreen",
+   "title": "Care guide: Chinese evergreen",
+   "heading": "Common problems"
+  },
+  {
+   "id": "care/chinese-evergreen#4",
+   "doc": "care/chinese-evergreen",
+   "title": "Care guide: Chinese evergreen",
+   "heading": "Pet safety"
+  },
+  {
+   "id": "care/christmas-cactus#0",
+   "doc": "care/christmas-cactus",
+   "title": "Care guide: Christmas cactus",
+   "heading": "Care guide: Christmas cactus"
+  },
+  {
+   "id": "care/christmas-cactus#1",
+   "doc": "care/christmas-cactus",
+   "title": "Care guide: Christmas cactus",
+   "heading": "Light"
+  },
+  {
+   "id": "care/christmas-cactus#2",
+   "doc": "care/christmas-cactus",
+   "title": "Care guide: Christmas cactus",
+   "heading": "Watering"
+  },
+  {
+   "id": "care/christmas-cactus#3",
+   "doc": "care/christmas-cactus",
+   "title": "Care guide: Christmas cactus",
+   "heading": "Common problems"
+  },
+  {
+   "id": "care/christmas-cactus#4",
+   "doc": "care/christmas-cactus",
+   "title": "Care guide: Christmas cactus",
+   "heading": "Pet safety"
+  },
+  {
+   "id": "care/cyclamen#0",
+   "doc": "care/cyclamen",
+   "title": "Care guide: Cyclamen",
+   "heading": "Care guide: Cyclamen"
+  },
+  {
+   "id": "care/cyclamen#1",
+   "doc": "care/cyclamen",
+   "title": "Care guide: Cyclamen",
+   "heading": "Light"
+  },
+  {
+   "id": "care/cyclamen#2",
+   "doc": "care/cyclamen",
+   "title": "Care guide: Cyclamen",
+   "heading": "Watering"
+  },
+  {
+   "id": "care/cyclamen#3",
+   "doc": "care/cyclamen",
+   "title": "Care guide: Cyclamen",
+   "heading": "Common problems"
+  },
+  {
+   "id": "care/cyclamen#4",
+   "doc": "care/cyclamen",
+   "title": "Care guide: Cyclamen",
+   "heading": "Pet safety"
+  },
+  {
+   "id": "care/devils-ivy#0",
+   "doc": "care/devils-ivy",
+   "title": "Care guide: Devil's ivy",
+   "heading": "Care guide: Devil's ivy"
+  },
+  {
+   "id": "care/devils-ivy#1",
+   "doc": "care/devils-ivy",
+   "title": "Care guide: Devil's ivy",
+   "heading": "Light"
+  },
+  {
+   "id": "care/devils-ivy#2",
+   "doc": "care/devils-ivy",
+   "title": "Care guide: Devil's ivy",
+   "heading": "Watering"
+  },
+  {
+   "id": "care/devils-ivy#3",
+   "doc": "care/devils-ivy",
+   "title": "Care guide: Devil's ivy",
+   "heading": "Common problems"
+  },
+  {
+   "id": "care/devils-ivy#4",
+   "doc": "care/devils-ivy",
+   "title": "Care guide: Devil's ivy",
+   "heading": "Pet safety"
+  },
+  {
+   "id": "care/dragon-tree#0",
+   "doc": "care/dragon-tree",
+   "title": "Care guide: Madagascar dragon tree",
+   "heading": "Care guide: Madagascar dragon tree"
+  },
+  {
+   "id": "care/dragon-tree#1",
+   "doc": "care/dragon-tree",
+   "title": "Care guide: Madagascar dragon tree",
+   "heading": "Light"
+  },
+  {
+   "id": "care/dragon-tree#2",
+   "doc": "care/dragon-tree",
+   "title": "Care guide: Madagascar dragon tree",
+   "heading": "Watering"
+  },
+  {
+   "id": "care/dragon-tree#3",
+   "doc": "care/dragon-tree",
+   "title": "Care guide: Madagascar dragon tree",
+   "heading": "Common problems"
+  },
+  {
+   "id": "care/dragon-tree#4",
+   "doc": "care/dragon-tree",
+   "title": "Care guide: Madagascar dragon tree",
+   "heading": "Pet safety"
+  },
+  {
+   "id": "care/dumb-cane#0",
+   "doc": "care/dumb-cane",
+   "title": "Care guide: Dumb cane",
+   "heading": "Care guide: Dumb cane"
+  },
+  {
+   "id": "care/dumb-cane#1",
+   "doc": "care/dumb-cane",
+   "title": "Care guide: Dumb cane",
+   "heading": "Light"
+  },
+  {
+   "id": "care/dumb-cane#2",
+   "doc": "care/dumb-cane",
+   "title": "Care guide: Dumb cane",
+   "heading": "Watering"
+  },
+  {
+   "id": "care/dumb-cane#3",
+   "doc": "care/dumb-cane",
+   "title": "Care guide: Dumb cane",
+   "heading": "Common problems"
+  },
+  {
+   "id": "care/dumb-cane#4",
+   "doc": "care/dumb-cane",
+   "title": "Care guide: Dumb cane",
+   "heading": "Pet safety"
+  },
+  {
+   "id": "care/english-ivy#0",
+   "doc": "care/english-ivy",
+   "title": "Care guide: English ivy",
+   "heading": "Care guide: English ivy"
+  },
+  {
+   "id": "care/english-ivy#1",
+   "doc": "care/english-ivy",
+   "title": "Care guide: English ivy",
+   "heading": "Light"
+  },
+  {
+   "id": "care/english-ivy#2",
+   "doc": "care/english-ivy",
+   "title": "Care guide: English ivy",
+   "heading": "Watering"
+  },
+  {
+   "id": "care/english-ivy#3",
+   "doc": "care/english-ivy",
+   "title": "Care guide: English ivy",
+   "heading": "Common problems"
+  },
+  {
+   "id": "care/english-ivy#4",
+   "doc": "care/english-ivy",
+   "title": "Care guide: English ivy",
+   "heading": "Pet safety"
+  },
+  {
+   "id": "care/flamingo-flower#0",
+   "doc": "care/flamingo-flower",
+   "title": "Care guide: Flamingo flower",
+   "heading": "Care guide: Flamingo flower"
+  },
+  {
+   "id": "care/flamingo-flower#1",
+   "doc": "care/flamingo-flower",
+   "title": "Care guide: Flamingo flower",
+   "heading": "Light"
+  },
+  {
+   "id": "care/flamingo-flower#2",
+   "doc": "care/flamingo-flower",
+   "title": "Care guide: Flamingo flower",
+   "heading": "Watering"
+  },
+  {
+   "id": "care/flamingo-flower#3",
+   "doc": "care/flamingo-flower",
+   "title": "Care guide: Flamingo flower",
+   "heading": "Common problems"
+  },
+  {
+   "id": "care/flamingo-flower#4",
+   "doc": "care/flamingo-flower",
+   "title": "Care guide: Flamingo flower",
+   "heading": "Pet safety"
+  },
+  {
+   "id": "care/heartleaf-philodendron#0",
+   "doc": "care/heartleaf-philodendron",
+   "title": "Care guide: Heartleaf philodendron",
+   "heading": "Care guide: Heartleaf philodendron"
+  },
+  {
+   "id": "care/heartleaf-philodendron#1",
+   "doc": "care/heartleaf-philodendron",
+   "title": "Care guide: Heartleaf philodendron",
+   "heading": "Light"
+  },
+  {
+   "id": "care/heartleaf-philodendron#2",
+   "doc": "care/heartleaf-philodendron",
+   "title": "Care guide: Heartleaf philodendron",
+   "heading": "Watering"
+  },
+  {
+   "id": "care/heartleaf-philodendron#3",
+   "doc": "care/heartleaf-philodendron",
+   "title": "Care guide: Heartleaf philodendron",
+   "heading": "Common problems"
+  },
+  {
+   "id": "care/heartleaf-philodendron#4",
+   "doc": "care/heartleaf-philodendron",
+   "title": "Care guide: Heartleaf philodendron",
+   "heading": "Pet safety"
+  },
+  {
+   "id": "care/jade-plant#0",
+   "doc": "care/jade-plant",
+   "title": "Care guide: Jade plant",
+   "heading": "Care guide: Jade plant"
+  },
+  {
+   "id": "care/jade-plant#1",
+   "doc": "care/jade-plant",
+   "title": "Care guide: Jade plant",
+   "heading": "Light"
+  },
+  {
+   "id": "care/jade-plant#2",
+   "doc": "care/jade-plant",
+   "title": "Care guide: Jade plant",
+   "heading": "Watering"
+  },
+  {
+   "id": "care/jade-plant#3",
+   "doc": "care/jade-plant",
+   "title": "Care guide: Jade plant",
+   "heading": "Common problems"
+  },
+  {
+   "id": "care/jade-plant#4",
+   "doc": "care/jade-plant",
+   "title": "Care guide: Jade plant",
+   "heading": "Pet safety"
+  },
+  {
+   "id": "care/kalanchoe#0",
+   "doc": "care/kalanchoe",
+   "title": "Care guide: Kalanchoe",
+   "heading": "Care guide: Kalanchoe"
+  },
+  {
+   "id": "care/kalanchoe#1",
+   "doc": "care/kalanchoe",
+   "title": "Care guide: Kalanchoe",
+   "heading": "Light"
+  },
+  {
+   "id": "care/kalanchoe#2",
+   "doc": "care/kalanchoe",
+   "title": "Care guide: Kalanchoe",
+   "heading": "Watering"
+  },
+  {
+   "id": "care/kalanchoe#3",
+   "doc": "care/kalanchoe",
+   "title": "Care guide: Kalanchoe",
+   "heading": "Common problems"
+  },
+  {
+   "id": "care/kalanchoe#4",
+   "doc": "care/kalanchoe",
+   "title": "Care guide: Kalanchoe",
+   "heading": "Pet safety"
+  },
+  {
+   "id": "care/money-tree#0",
+   "doc": "care/money-tree",
+   "title": "Care guide: Money tree",
+   "heading": "Care guide: Money tree"
+  },
+  {
+   "id": "care/money-tree#1",
+   "doc": "care/money-tree",
+   "title": "Care guide: Money tree",
+   "heading": "Light"
+  },
+  {
+   "id": "care/money-tree#2",
+   "doc": "care/money-tree",
+   "title": "Care guide: Money tree",
+   "heading": "Watering"
+  },
+  {
+   "id": "care/money-tree#3",
+   "doc": "care/money-tree",
+   "title": "Care guide: Money tree",
+   "heading": "Common problems"
+  },
+  {
+   "id": "care/money-tree#4",
+   "doc": "care/money-tree",
+   "title": "Care guide: Money tree",
+   "heading": "Pet safety"
+  },
+  {
+   "id": "care/mosaic-vase#0",
+   "doc": "care/mosaic-vase",
+   "title": "Care guide: Mosaic vase",
+   "heading": "Care guide: Mosaic vase"
+  },
+  {
+   "id": "care/mosaic-vase#1",
+   "doc": "care/mosaic-vase",
+   "title": "Care guide: Mosaic vase",
+   "heading": "Light"
+  },
+  {
+   "id": "care/mosaic-vase#2",
+   "doc": "care/mosaic-vase",
+   "title": "Care guide: Mosaic vase",
+   "heading": "Watering"
+  },
+  {
+   "id": "care/mosaic-vase#3",
+   "doc": "care/mosaic-vase",
+   "title": "Care guide: Mosaic vase",
+   "heading": "Common problems"
+  },
+  {
+   "id": "care/mosaic-vase#4",
+   "doc": "care/mosaic-vase",
+   "title": "Care guide: Mosaic vase",
+   "heading": "Pet safety"
+  },
+  {
+   "id": "care/moth-orchid#0",
+   "doc": "care/moth-orchid",
+   "title": "Care guide: Moth orchid",
+   "heading": "Care guide: Moth orchid"
+  },
+  {
+   "id": "care/moth-orchid#1",
+   "doc": "care/moth-orchid",
+   "title": "Care guide: Moth orchid",
+   "heading": "Light"
+  },
+  {
+   "id": "care/moth-orchid#2",
+   "doc": "care/moth-orchid",
+   "title": "Care guide: Moth orchid",
+   "heading": "Watering"
+  },
+  {
+   "id": "care/moth-orchid#3",
+   "doc": "care/moth-orchid",
+   "title": "Care guide: Moth orchid",
+   "heading": "Common problems"
+  },
+  {
+   "id": "care/moth-orchid#4",
+   "doc": "care/moth-orchid",
+   "title": "Care guide: Moth orchid",
+   "heading": "Pet safety"
+  },
+  {
+   "id": "care/parlour-palm#0",
+   "doc": "care/parlour-palm",
+   "title": "Care guide: Parlour palm",
+   "heading": "Care guide: Parlour palm"
+  },
+  {
+   "id": "care/parlour-palm#1",
+   "doc": "care/parlour-palm",
+   "title": "Care guide: Parlour palm",
+   "heading": "Light"
+  },
+  {
+   "id": "care/parlour-palm#2",
+   "doc": "care/parlour-palm",
+   "title": "Care guide: Parlour palm",
+   "heading": "Watering"
+  },
+  {
+   "id": "care/parlour-palm#3",
+   "doc": "care/parlour-palm",
+   "title": "Care guide: Parlour palm",
+   "heading": "Common problems"
+  },
+  {
+   "id": "care/parlour-palm#4",
+   "doc": "care/parlour-palm",
+   "title": "Care guide: Parlour palm",
+   "heading": "Pet safety"
+  },
+  {
+   "id": "care/peace-lily#0",
+   "doc": "care/peace-lily",
+   "title": "Care guide: Peace lily",
+   "heading": "Care guide: Peace lily"
+  },
+  {
+   "id": "care/peace-lily#1",
+   "doc": "care/peace-lily",
+   "title": "Care guide: Peace lily",
+   "heading": "Light"
+  },
+  {
+   "id": "care/peace-lily#2",
+   "doc": "care/peace-lily",
+   "title": "Care guide: Peace lily",
+   "heading": "Watering"
+  },
+  {
+   "id": "care/peace-lily#3",
+   "doc": "care/peace-lily",
+   "title": "Care guide: Peace lily",
+   "heading": "Common problems"
+  },
+  {
+   "id": "care/peace-lily#4",
+   "doc": "care/peace-lily",
+   "title": "Care guide: Peace lily",
+   "heading": "Pet safety"
+  },
+  {
+   "id": "care/polka-dot-plant#0",
+   "doc": "care/polka-dot-plant",
+   "title": "Care guide: Polka dot plant",
+   "heading": "Care guide: Polka dot plant"
+  },
+  {
+   "id": "care/polka-dot-plant#1",
+   "doc": "care/polka-dot-plant",
+   "title": "Care guide: Polka dot plant",
+   "heading": "Light"
+  },
+  {
+   "id": "care/polka-dot-plant#2",
+   "doc": "care/polka-dot-plant",
+   "title": "Care guide: Polka dot plant",
+   "heading": "Watering"
+  },
+  {
+   "id": "care/polka-dot-plant#3",
+   "doc": "care/polka-dot-plant",
+   "title": "Care guide: Polka dot plant",
+   "heading": "Common problems"
+  },
+  {
+   "id": "care/polka-dot-plant#4",
+   "doc": "care/polka-dot-plant",
+   "title": "Care guide: Polka dot plant",
+   "heading": "Pet safety"
+  },
+  {
+   "id": "care/ponytail-palm#0",
+   "doc": "care/ponytail-palm",
+   "title": "Care guide: Ponytail palm",
+   "heading": "Care guide: Ponytail palm"
+  },
+  {
+   "id": "care/ponytail-palm#1",
+   "doc": "care/ponytail-palm",
+   "title": "Care guide: Ponytail palm",
+   "heading": "Light"
+  },
+  {
+   "id": "care/ponytail-palm#2",
+   "doc": "care/ponytail-palm",
+   "title": "Care guide: Ponytail palm",
+   "heading": "Watering"
+  },
+  {
+   "id": "care/ponytail-palm#3",
+   "doc": "care/ponytail-palm",
+   "title": "Care guide: Ponytail palm",
+   "heading": "Common problems"
+  },
+  {
+   "id": "care/ponytail-palm#4",
+   "doc": "care/ponytail-palm",
+   "title": "Care guide: Ponytail palm",
+   "heading": "Pet safety"
+  },
+  {
+   "id": "care/snake-plant#0",
+   "doc": "care/snake-plant",
+   "title": "Care guide: Snake plant",
+   "heading": "Care guide: Snake plant"
+  },
+  {
+   "id": "care/snake-plant#1",
+   "doc": "care/snake-plant",
+   "title": "Care guide: Snake plant",
+   "heading": "Light"
+  },
+  {
+   "id": "care/snake-plant#2",
+   "doc": "care/snake-plant",
+   "title": "Care guide: Snake plant",
+   "heading": "Watering"
+  },
+  {
+   "id": "care/snake-plant#3",
+   "doc": "care/snake-plant",
+   "title": "Care guide: Snake plant",
+   "heading": "Common problems"
+  },
+  {
+   "id": "care/snake-plant#4",
+   "doc": "care/snake-plant",
+   "title": "Care guide: Snake plant",
+   "heading": "Pet safety"
+  },
+  {
+   "id": "care/spider-plant#0",
+   "doc": "care/spider-plant",
+   "title": "Care guide: Spider plant",
+   "heading": "Care guide: Spider plant"
+  },
+  {
+   "id": "care/spider-plant#1",
+   "doc": "care/spider-plant",
+   "title": "Care guide: Spider plant",
+   "heading": "Light"
+  },
+  {
+   "id": "care/spider-plant#2",
+   "doc": "care/spider-plant",
+   "title": "Care guide: Spider plant",
+   "heading": "Watering"
+  },
+  {
+   "id": "care/spider-plant#3",
+   "doc": "care/spider-plant",
+   "title": "Care guide: Spider plant",
+   "heading": "Common problems"
+  },
+  {
+   "id": "care/spider-plant#4",
+   "doc": "care/spider-plant",
+   "title": "Care guide: Spider plant",
+   "heading": "Pet safety"
+  },
+  {
+   "id": "care/staghorn-fern#0",
+   "doc": "care/staghorn-fern",
+   "title": "Care guide: Staghorn fern",
+   "heading": "Care guide: Staghorn fern"
+  },
+  {
+   "id": "care/staghorn-fern#1",
+   "doc": "care/staghorn-fern",
+   "title": "Care guide: Staghorn fern",
+   "heading": "Light"
+  },
+  {
+   "id": "care/staghorn-fern#2",
+   "doc": "care/staghorn-fern",
+   "title": "Care guide: Staghorn fern",
+   "heading": "Watering"
+  },
+  {
+   "id": "care/staghorn-fern#3",
+   "doc": "care/staghorn-fern",
+   "title": "Care guide: Staghorn fern",
+   "heading": "Common problems"
+  },
+  {
+   "id": "care/staghorn-fern#4",
+   "doc": "care/staghorn-fern",
+   "title": "Care guide: Staghorn fern",
+   "heading": "Pet safety"
+  },
+  {
+   "id": "care/swiss-cheese-plant#0",
+   "doc": "care/swiss-cheese-plant",
+   "title": "Care guide: Swiss cheese plant",
+   "heading": "Care guide: Swiss cheese plant"
+  },
+  {
+   "id": "care/swiss-cheese-plant#1",
+   "doc": "care/swiss-cheese-plant",
+   "title": "Care guide: Swiss cheese plant",
+   "heading": "Light"
+  },
+  {
+   "id": "care/swiss-cheese-plant#2",
+   "doc": "care/swiss-cheese-plant",
+   "title": "Care guide: Swiss cheese plant",
+   "heading": "Watering"
+  },
+  {
+   "id": "care/swiss-cheese-plant#3",
+   "doc": "care/swiss-cheese-plant",
+   "title": "Care guide: Swiss cheese plant",
+   "heading": "Common problems"
+  },
+  {
+   "id": "care/swiss-cheese-plant#4",
+   "doc": "care/swiss-cheese-plant",
+   "title": "Care guide: Swiss cheese plant",
+   "heading": "Pet safety"
+  },
+  {
+   "id": "care/venus-flytrap#0",
+   "doc": "care/venus-flytrap",
+   "title": "Care guide: Venus flytrap",
+   "heading": "Care guide: Venus flytrap"
+  },
+  {
+   "id": "care/venus-flytrap#1",
+   "doc": "care/venus-flytrap",
+   "title": "Care guide: Venus flytrap",
+   "heading": "Light"
+  },
+  {
+   "id": "care/venus-flytrap#2",
+   "doc": "care/venus-flytrap",
+   "title": "Care guide: Venus flytrap",
+   "heading": "Watering"
+  },
+  {
+   "id": "care/venus-flytrap#3",
+   "doc": "care/venus-flytrap",
+   "title": "Care guide: Venus flytrap",
+   "heading": "Common problems"
+  },
+  {
+   "id": "care/venus-flytrap#4",
+   "doc": "care/venus-flytrap",
+   "title": "Care guide: Venus flytrap",
+   "heading": "Pet safety"
+  },
+  {
+   "id": "care/wax-plant#0",
+   "doc": "care/wax-plant",
+   "title": "Care guide: Wax plant",
+   "heading": "Care guide: Wax plant"
+  },
+  {
+   "id": "care/wax-plant#1",
+   "doc": "care/wax-plant",
+   "title": "Care guide: Wax plant",
+   "heading": "Light"
+  },
+  {
+   "id": "care/wax-plant#2",
+   "doc": "care/wax-plant",
+   "title": "Care guide: Wax plant",
+   "heading": "Watering"
+  },
+  {
+   "id": "care/wax-plant#3",
+   "doc": "care/wax-plant",
+   "title": "Care guide: Wax plant",
+   "heading": "Common problems"
+  },
+  {
+   "id": "care/wax-plant#4",
+   "doc": "care/wax-plant",
+   "title": "Care guide: Wax plant",
+   "heading": "Pet safety"
+  },
+  {
+   "id": "care/weeping-fig#0",
+   "doc": "care/weeping-fig",
+   "title": "Care guide: Weeping fig",
+   "heading": "Care guide: Weeping fig"
+  },
+  {
+   "id": "care/weeping-fig#1",
+   "doc": "care/weeping-fig",
+   "title": "Care guide: Weeping fig",
+   "heading": "Light"
+  },
+  {
+   "id": "care/weeping-fig#2",
+   "doc": "care/weeping-fig",
+   "title": "Care guide: Weeping fig",
+   "heading": "Watering"
+  },
+  {
+   "id": "care/weeping-fig#3",
+   "doc": "care/weeping-fig",
+   "title": "Care guide: Weeping fig",
+   "heading": "Common problems"
+  },
+  {
+   "id": "care/weeping-fig#4",
+   "doc": "care/weeping-fig",
+   "title": "Care guide: Weeping fig",
+   "heading": "Pet safety"
+  },
+  {
+   "id": "care/yucca#0",
+   "doc": "care/yucca",
+   "title": "Care guide: Yucca",
+   "heading": "Care guide: Yucca"
+  },
+  {
+   "id": "care/yucca#1",
+   "doc": "care/yucca",
+   "title": "Care guide: Yucca",
+   "heading": "Light"
+  },
+  {
+   "id": "care/yucca#2",
+   "doc": "care/yucca",
+   "title": "Care guide: Yucca",
+   "heading": "Watering"
+  },
+  {
+   "id": "care/yucca#3",
+   "doc": "care/yucca",
+   "title": "Care guide: Yucca",
+   "heading": "Common problems"
+  },
+  {
+   "id": "care/yucca#4",
+   "doc": "care/yucca",
+   "title": "Care guide: Yucca",
+   "heading": "Pet safety"
+  },
+  {
+   "id": "care/zebra-haworthia#0",
+   "doc": "care/zebra-haworthia",
+   "title": "Care guide: Zebra haworthia",
+   "heading": "Care guide: Zebra haworthia"
+  },
+  {
+   "id": "care/zebra-haworthia#1",
+   "doc": "care/zebra-haworthia",
+   "title": "Care guide: Zebra haworthia",
+   "heading": "Light"
+  },
+  {
+   "id": "care/zebra-haworthia#2",
+   "doc": "care/zebra-haworthia",
+   "title": "Care guide: Zebra haworthia",
+   "heading": "Watering"
+  },
+  {
+   "id": "care/zebra-haworthia#3",
+   "doc": "care/zebra-haworthia",
+   "title": "Care guide: Zebra haworthia",
+   "heading": "Common problems"
+  },
+  {
+   "id": "care/zebra-haworthia#4",
+   "doc": "care/zebra-haworthia",
+   "title": "Care guide: Zebra haworthia",
+   "heading": "Pet safety"
+  },
+  {
+   "id": "products/basket-cover#0",
+   "doc": "products/basket-cover",
+   "title": "Product sheet: Seagrass basket cover",
+   "heading": "Sizes and codes"
+  },
+  {
+   "id": "products/basket-cover#1",
+   "doc": "products/basket-cover",
+   "title": "Product sheet: Seagrass basket cover",
+   "heading": "Use"
+  },
+  {
+   "id": "products/cactus-compost#0",
+   "doc": "products/cactus-compost",
+   "title": "Product sheet: Cactus and succulent compost",
+   "heading": "Code and price"
+  },
+  {
+   "id": "products/cactus-compost#1",
+   "doc": "products/cactus-compost",
+   "title": "Product sheet: Cactus and succulent compost",
+   "heading": "What is in it"
+  },
+  {
+   "id": "products/cactus-compost#2",
+   "doc": "products/cactus-compost",
+   "title": "Product sheet: Cactus and succulent compost",
+   "heading": "Use"
+  },
+  {
+   "id": "products/concrete-bowl#0",
+   "doc": "products/concrete-bowl",
+   "title": "Product sheet: Concrete bowl",
+   "heading": "Size and code"
+  },
+  {
+   "id": "products/concrete-bowl#1",
+   "doc": "products/concrete-bowl",
+   "title": "Product sheet: Concrete bowl",
+   "heading": "Material"
+  },
+  {
+   "id": "products/concrete-bowl#2",
+   "doc": "products/concrete-bowl",
+   "title": "Product sheet: Concrete bowl",
+   "heading": "Use"
+  },
+  {
+   "id": "products/gardening-gloves#0",
+   "doc": "products/gardening-gloves",
+   "title": "Product sheet: Gardening gloves",
+   "heading": "Sizes and codes"
+  },
+  {
+   "id": "products/gardening-gloves#1",
+   "doc": "products/gardening-gloves",
+   "title": "Product sheet: Gardening gloves",
+   "heading": "Use"
+  },
+  {
+   "id": "products/glazed-ceramic-pots#0",
+   "doc": "products/glazed-ceramic-pots",
+   "title": "Product sheet: Glazed ceramic pots",
+   "heading": "Sizes, colours and codes"
+  },
+  {
+   "id": "products/glazed-ceramic-pots#1",
+   "doc": "products/glazed-ceramic-pots",
+   "title": "Product sheet: Glazed ceramic pots",
+   "heading": "Material"
+  },
+  {
+   "id": "products/glazed-ceramic-pots#2",
+   "doc": "products/glazed-ceramic-pots",
+   "title": "Product sheet: Glazed ceramic pots",
+   "heading": "Care"
+  },
+  {
+   "id": "products/hanging-planter#0",
+   "doc": "products/hanging-planter",
+   "title": "Product sheet: Macram\u00e9 hanging planter",
+   "heading": "Size and code"
+  },
+  {
+   "id": "products/hanging-planter#1",
+   "doc": "products/hanging-planter",
+   "title": "Product sheet: Macram\u00e9 hanging planter",
+   "heading": "Fixing"
+  },
+  {
+   "id": "products/hanging-planter#2",
+   "doc": "products/hanging-planter",
+   "title": "Product sheet: Macram\u00e9 hanging planter",
+   "heading": "Care"
+  },
+  {
+   "id": "products/houseplant-compost#0",
+   "doc": "products/houseplant-compost",
+   "title": "Product sheet: Peat-free houseplant compost",
+   "heading": "Code and price"
+  },
+  {
+   "id": "products/houseplant-compost#1",
+   "doc": "products/houseplant-compost",
+   "title": "Product sheet: Peat-free houseplant compost",
+   "heading": "What is in it"
+  },
+  {
+   "id": "products/houseplant-compost#2",
+   "doc": "products/houseplant-compost",
+   "title": "Product sheet: Peat-free houseplant compost",
+   "heading": "Use"
+  },
+  {
+   "id": "products/liquid-feed#0",
+   "doc": "products/liquid-feed",
+   "title": "Product sheet: Houseplant liquid feed",
+   "heading": "Code and price"
+  },
+  {
+   "id": "products/liquid-feed#1",
+   "doc": "products/liquid-feed",
+   "title": "Product sheet: Houseplant liquid feed",
+   "heading": "Use"
+  },
+  {
+   "id": "products/liquid-feed#2",
+   "doc": "products/liquid-feed",
+   "title": "Product sheet: Houseplant liquid feed",
+   "heading": "Safety"
+  },
+  {
+   "id": "products/moisture-meter#0",
+   "doc": "products/moisture-meter",
+   "title": "Product sheet: Moisture meter",
+   "heading": "Code and price"
+  },
+  {
+   "id": "products/moisture-meter#1",
+   "doc": "products/moisture-meter",
+   "title": "Product sheet: Moisture meter",
+   "heading": "Use"
+  },
+  {
+   "id": "products/moisture-meter#2",
+   "doc": "products/moisture-meter",
+   "title": "Product sheet: Moisture meter",
+   "heading": "Note"
+  },
+  {
+   "id": "products/moss-pole#0",
+   "doc": "products/moss-pole",
+   "title": "Product sheet: Coir moss pole",
+   "heading": "Sizes and codes"
+  },
+  {
+   "id": "products/moss-pole#1",
+   "doc": "products/moss-pole",
+   "title": "Product sheet: Coir moss pole",
+   "heading": "Use"
+  },
+  {
+   "id": "products/nursery-pots#0",
+   "doc": "products/nursery-pots",
+   "title": "Product sheet: Plastic nursery pots, pack of ten",
+   "heading": "Sizes and codes"
+  },
+  {
+   "id": "products/nursery-pots#1",
+   "doc": "products/nursery-pots",
+   "title": "Product sheet: Plastic nursery pots, pack of ten",
+   "heading": "Use"
+  },
+  {
+   "id": "products/orchid-bark#0",
+   "doc": "products/orchid-bark",
+   "title": "Product sheet: Orchid bark mix",
+   "heading": "Code and price"
+  },
+  {
+   "id": "products/orchid-bark#1",
+   "doc": "products/orchid-bark",
+   "title": "Product sheet: Orchid bark mix",
+   "heading": "What is in it"
+  },
+  {
+   "id": "products/orchid-bark#2",
+   "doc": "products/orchid-bark",
+   "title": "Product sheet: Orchid bark mix",
+   "heading": "Use"
+  },
+  {
+   "id": "products/plant-mister#0",
+   "doc": "products/plant-mister",
+   "title": "Product sheet: Glass plant mister",
+   "heading": "Code and price"
+  },
+  {
+   "id": "products/plant-mister#1",
+   "doc": "products/plant-mister",
+   "title": "Product sheet: Glass plant mister",
+   "heading": "Use"
+  },
+  {
+   "id": "products/plant-stand#0",
+   "doc": "products/plant-stand",
+   "title": "Product sheet: Wooden plant stand",
+   "heading": "Sizes and codes"
+  },
+  {
+   "id": "products/plant-stand#1",
+   "doc": "products/plant-stand",
+   "title": "Product sheet: Wooden plant stand",
+   "heading": "Use"
+  },
+  {
+   "id": "products/pruning-shears#0",
+   "doc": "products/pruning-shears",
+   "title": "Product sheet: Pruning shears",
+   "heading": "Code and price"
+  },
+  {
+   "id": "products/pruning-shears#1",
+   "doc": "products/pruning-shears",
+   "title": "Product sheet: Pruning shears",
+   "heading": "Use"
+  },
+  {
+   "id": "products/pruning-shears#2",
+   "doc": "products/pruning-shears",
+   "title": "Product sheet: Pruning shears",
+   "heading": "Care"
+  },
+  {
+   "id": "products/saucers#0",
+   "doc": "products/saucers",
+   "title": "Product sheet: Terracotta saucers",
+   "heading": "Sizes and codes"
+  },
+  {
+   "id": "products/saucers#1",
+   "doc": "products/saucers",
+   "title": "Product sheet: Terracotta saucers",
+   "heading": "Note"
+  },
+  {
+   "id": "products/self-watering-pot#0",
+   "doc": "products/self-watering-pot",
+   "title": "Product sheet: Self-watering pot",
+   "heading": "Sizes and codes"
+  },
+  {
+   "id": "products/self-watering-pot#1",
+   "doc": "products/self-watering-pot",
+   "title": "Product sheet: Self-watering pot",
+   "heading": "How it works"
+  },
+  {
+   "id": "products/self-watering-pot#2",
+   "doc": "products/self-watering-pot",
+   "title": "Product sheet: Self-watering pot",
+   "heading": "Which plants"
+  },
+  {
+   "id": "products/terracotta-pots#0",
+   "doc": "products/terracotta-pots",
+   "title": "Product sheet: Classic terracotta pots",
+   "heading": "Sizes and codes"
+  },
+  {
+   "id": "products/terracotta-pots#1",
+   "doc": "products/terracotta-pots",
+   "title": "Product sheet: Classic terracotta pots",
+   "heading": "Material"
+  },
+  {
+   "id": "products/terracotta-pots#2",
+   "doc": "products/terracotta-pots",
+   "title": "Product sheet: Classic terracotta pots",
+   "heading": "Care"
+  },
+  {
+   "id": "products/trowel-set#0",
+   "doc": "products/trowel-set",
+   "title": "Product sheet: Indoor trowel set",
+   "heading": "Code and price"
+  },
+  {
+   "id": "products/trowel-set#1",
+   "doc": "products/trowel-set",
+   "title": "Product sheet: Indoor trowel set",
+   "heading": "Use"
+  },
+  {
+   "id": "products/watering-can#0",
+   "doc": "products/watering-can",
+   "title": "Product sheet: Indoor watering can",
+   "heading": "Code and price"
+  },
+  {
+   "id": "products/watering-can#1",
+   "doc": "products/watering-can",
+   "title": "Product sheet: Indoor watering can",
+   "heading": "Use"
+  },
+  {
+   "id": "products/watering-can#2",
+   "doc": "products/watering-can",
+   "title": "Product sheet: Indoor watering can",
+   "heading": "Care"
+  }
+ ],
+ "tokens": 10378
+}

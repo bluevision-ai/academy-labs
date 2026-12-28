@@ -1,0 +1,4 @@
+# The search index is rebuilt from the documents (python -m larkmoss.index; a paid embedding call).
+# Only the section table is kept: the 257 sections, their titles and the documents' fingerprint.
+index/*
+!index/section_text-embedding-3-small.json
